@@ -1,0 +1,4062 @@
+{
+  "files_count": 13,
+  "pages": {
+    "angarak-dosh-puja.html": {
+      "file": "angarak-dosh-puja.html",
+      "title": "अंगारक दोष निवारण पूजा उज्जैन - Angarak Dosh Puja in Ujjain | पंडित सौरभ जी",
+      "meta_desc": "कुंडली में मंगल-राहु की युति से उत्पन्न अंगारक दोष की शांति के लिए उज्जैन में शास्त्रीय पूजा विधि। पंडित सौरभ जी से संपर्क कर क्रोध व बाधाएं शांत करें।",
+      "meta_keywords": "angarak dosh puja ujjain, rahu mangal yuti shanti, best pandit in ujjain, ujjain puja booking, pandit sourabh, mangal shanti bhat puja",
+      "canonical": "https://mangaldoshpuja.co.in/angarak-dosh-puja.html",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/angarak-dosh-puja.html"
+        }
+      ],
+      "og_tags": {},
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "priceRange": "₹₹",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.1818,
+                "longitude": 75.7782
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Angarak Dosh Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "अंगारक दोष निवारण पूजा"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "अंगारक दोष क्या है और इसके प्रभाव?",
+        "पूजा विधि (Step-by-Step Vidhi)",
+        "आवश्यक पूजा सामग्री (Samagri List)"
+      ],
+      "h3_count": 2,
+      "images_count": 0,
+      "images_missing_alt": [],
+      "images_details": [],
+      "links_count": 24,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    \n    \n        पंडित सौरभ जी\n        वैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n    पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n              कॉल करें: +91 6265066857",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Angarak%20Dosh%20Puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pujas.html",
+          "text": "arrow_back\n          समस्त पूजा सेवाएं देखें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 1,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें (उदा. राहुल शर्मा)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें (उदा. भारद्वाज)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि / जन्म समय व स्थान",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना, प्रार्थना या संदेश जो आप शामिल करना चाहते हैं...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 1356,
+      "file_size_kb": 41.24
+    },
+    "grahan-dosh-puja.html": {
+      "file": "grahan-dosh-puja.html",
+      "title": "ग्रहण दोष निवारण पूजा उज्जैन - Grahan Dosh Puja in Ujjain | पंडित सौरभ जी",
+      "meta_desc": "जन्म कुंडली में सूर्य या चंद्र के साथ राहु-केतु की युति से उत्पन्न ग्रहण दोष की शांति के लिए उज्जैन में वैदिक पूजा। पंडित सौरभ जी द्वारा दोष शमन अनुष्ठान।",
+      "meta_keywords": "grahan dosh puja ujjain, surya chandra dosh shanti, best pandit in ujjain, ujjain puja booking, pandit sourabh, rahu ketu yuti puja",
+      "canonical": "https://mangaldoshpuja.co.in/grahan-dosh-puja.html",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/grahan-dosh-puja.html"
+        }
+      ],
+      "og_tags": {},
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "priceRange": "₹₹",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.1818,
+                "longitude": 75.7782
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Grahan Dosh Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "ग्रहण दोष निवारण पूजा"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "ग्रहण दोष क्या है और इसके प्रभाव?",
+        "पूजा विधि (Step-by-Step Vidhi)",
+        "आवश्यक पूजा सामग्री (Samagri List)"
+      ],
+      "h3_count": 2,
+      "images_count": 0,
+      "images_missing_alt": [],
+      "images_details": [],
+      "links_count": 24,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    \n    \n        पंडित सौरभ जी\n        वैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n    पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n              कॉल करें: +91 6265066857",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Grahan%20Dosh%20Puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pujas.html",
+          "text": "arrow_back\n          समस्त पूजा सेवाएं देखें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 1,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें (उदा. राहुल शर्मा)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें (उदा. भारद्वाज)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि / जन्म समय व स्थान",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना, प्रार्थना या संदेश जो आप शामिल करना चाहते हैं...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 1382,
+      "file_size_kb": 41.43
+    },
+    "guru-chandal-dosh-puja.html": {
+      "file": "guru-chandal-dosh-puja.html",
+      "title": "गुरु चांडाल दोष निवारण पूजा उज्जैन - Guru Chandal Dosh Puja | पंडित सौरभ जी",
+      "meta_desc": "बृहस्पति (गुरु) और राहु की अशुभ युति (गुरु चांडाल दोष) के निवारण के लिए उज्जैन में वैदिक पूजा। पंडित सौरभ जी द्वारा बुद्धि शुद्धि व ज्ञान वृद्धि अनुष्ठान।",
+      "meta_keywords": "guru chandal dosh puja ujjain, guru rahu yuti shanti, best pandit in ujjain, ujjain jyotish, pandit sourabh, guru shanti puja",
+      "canonical": "https://mangaldoshpuja.co.in/guru-chandal-dosh-puja.html",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/guru-chandal-dosh-puja.html"
+        }
+      ],
+      "og_tags": {},
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "priceRange": "₹₹",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.1818,
+                "longitude": 75.7782
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Guru Chandal Dosh Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "गुरु चांडाल दोष निवारण पूजा"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "गुरु चांडाल दोष क्या है और इसके प्रभाव?",
+        "पूजा विधि (Step-by-Step Vidhi)",
+        "आवश्यक पूजा सामग्री (Samagri List)"
+      ],
+      "h3_count": 2,
+      "images_count": 0,
+      "images_missing_alt": [],
+      "images_details": [],
+      "links_count": 24,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    \n    \n        पंडित सौरभ जी\n        वैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n    पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n              कॉल करें: +91 6265066857",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Guru%20Chandal%20Dosh%20Puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pujas.html",
+          "text": "arrow_back\n          समस्त पूजा सेवाएं देखें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 1,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें (उदा. राहुल शर्मा)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें (उदा. भारद्वाज)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि / जन्म समय व स्थान",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना, प्रार्थना या संदेश जो आप शामिल करना चाहते हैं...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 1335,
+      "file_size_kb": 40.89
+    },
+    "index.html": {
+      "file": "index.html",
+      "title": "पंडित सौरभ जी उज्जैन - Sourbh Pandit | Best Pandit in Ujjain for Kaal Sarp Dosh & Mangal Dosh PujaKaal Sarp Dosh Puja Ujjain Sourabh PanditNavgrah Shanti Puja Ujjain",
+      "meta_desc": "उज्जैन के प्रसिद्ध वैदिक ज्योतिषाचार्य पंडित सौरभ जी (Sourbh Pandit / Saurabh Pandit) से कालसर्प दोष, मंगल दोष पूजा, नवग्रह शांति और रुद्र अभिषेक करवाएं। Ujjain's best pandit for authentic Vedic pujas. Call/WhatsApp: +91-6265066857.",
+      "meta_keywords": "sourbh pandit, sourabh pandit, pandit in ujjain, ujjain pandit, best pandit in ujjain, pandit in ujjain contact number, sourabh pandit ujjain, kaal sarp dosh puja ujjain, mangal dosh puja ujjain, navgrah shanti ujjain, rudrabhishek ujjain, mahamrityunjay jaap ujjain, pandit for puja at home ujjain, ujjain pandit booking, puja booking ujjain, angarak dosh puja, guru chandal dosh puja, pandit ji ujjain madhya pradesh, vedic pandit ujjain, pandit sourabh ujjain, online puja booking ujjain, grah shanti puja ujjain, mahakal pandit ujjain, ujjain jyotish, pandit in ujjain contact number, ujjain best pandit list",
+      "canonical": "https://mangaldoshpuja.co.in/",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/"
+        }
+      ],
+      "og_tags": {
+        "og:title": "पंडित सौरभ जी उज्जैन - Sourbh Pandit | Best Pandit in Ujjain",
+        "og:description": "Authentic Vedic puja services in Ujjain by Pandit Sourbh Ji. Kaal Sarp Dosh Puja, Mangal Dosh Nivaran, Rudrabhishek & Kundali Analysis. Contact now.",
+        "og:image": "pandit-ji.png",
+        "og:url": "https://mangaldoshpuja.co.in/",
+        "og:type": "website"
+      },
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "priceRange": "₹₹",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.1818,
+                "longitude": 75.7782
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              },
+              "areaServed": {
+                "@type": "AdministrativeArea",
+                "name": "Ujjain, Madhya Pradesh, India"
+              },
+              "openingHoursSpecification": {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday",
+                  "Saturday",
+                  "Sunday"
+                ],
+                "opens": "06:00",
+                "closes": "21:00"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Kaal Sarp Dosh Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Mangal Dosh Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Navgrah Shanti Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Mahamrityunjay Jaap Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Angarak Dosh Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Guru Chandal Dosh Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Rudrabhishek Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "आपके जीवन की हर समस्या का वैदिक समाधान\n                      Vedic Solutions for Every Life Problem",
+        "कष्टों और बाधाओं से मुक्ति पाएं\n                      Get Relief from Sufferings & Obstacles",
+        "आपकी कुंडली आपको सबसे बेहतर जानती है\n                      Your Kundali Knows You Best"
+      ],
+      "h2_count": 10,
+      "h2_sample": [
+        "हमारी पूजा सेवाएं\n    Our Puja Services in Ujjain",
+        "दोष निवारण कैलकुलेटर | Astro Dosh Analyzer",
+        "पूजा की झलकियां",
+        "शुभ पूजा मुहूर्त 2026 | Auspicious Puja Dates",
+        "अपनी कुंडली बनवाएं\n                Get Your Kundali Made"
+      ],
+      "h3_count": 20,
+      "images_count": 27,
+      "images_missing_alt": [
+        ""
+      ],
+      "images_details": [
+        {
+          "src": "zodiac-wheel.png?v=1",
+          "alt": "Zodiac Wheel",
+          "loading": "",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "pandit-ji.png?v=2",
+          "alt": "उज्जैन के प्रसिद्ध पंडित सौरभ जी",
+          "loading": "",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "zodiac-wheel.png?v=1",
+          "alt": "Zodiac Wheel",
+          "loading": "",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "shiva-ji.png?v=4",
+          "alt": "भगवान शिव शंकर",
+          "loading": "",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "zodiac-wheel.png?v=1",
+          "alt": "Zodiac Wheel",
+          "loading": "",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "kundali-chart.png?v=2",
+          "alt": "जन्म कुंडली विश्लेषण",
+          "loading": "",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-1.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-2.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-3.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-4.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-5.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-6.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-7.png",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-8.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-9.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-1.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-2.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-3.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-4.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-5.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-6.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-7.png",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-8.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "gallery-9.jpg",
+          "alt": "Puja Ceremony by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "",
+          "alt": "",
+          "loading": "",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "kundali-chart.png?v=2",
+          "alt": "Kundali Chart by Sourabh Pandit Ujjain",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "diya.jpg",
+          "alt": "पंडित सौरभ जी द्वारा उज्जैन में पूजा के लिए प्रयुक्त पारंपरिक पूजा दीया",
+          "loading": "lazy",
+          "width": "",
+          "height": ""
+        }
+      ],
+      "links_count": 83,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    \n    \n        पंडित सौरभ जी\n        वैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "#pujas",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n    पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "#pujas",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "पूजा बुक करें\n                          Book Puja\n                          arrow_forward",
+          "rel": ""
+        },
+        {
+          "href": "#pujas",
+          "text": "सभी पूजाएं देखें\n                          View All Pujas",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "अभी बुक करें\n                          Book Now\n                          arrow_forward",
+          "rel": ""
+        },
+        {
+          "href": "#pujas",
+          "text": "और जानें\n                          Learn More",
+          "rel": ""
+        },
+        {
+          "href": "#kundali",
+          "text": "कुंडली बनवाएं\n                          Get Kundali\n                          arrow_forward",
+          "rel": ""
+        },
+        {
+          "href": "#about",
+          "text": "परामर्श लें\n                          Get Consultation",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "विवरण देखें\n    View Details",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Kaal%20Sarp%20Dosh%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें\n    Book Now",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "विवरण देखें\n    View Details",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Mangal%20Dosh%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें\n    Book Now",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "navgrah-shanti-puja.html",
+          "text": "विवरण देखें\n    View Details",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Navgrah%20Shanti%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें\n    Book Now",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "mahamrityunjay-jaap.html",
+          "text": "विवरण देखें\n    View Details",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Mahamrityunjay%20Jaap%20krwani%20hai",
+          "text": "अभी बुक करें\n    Book Now",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "angarak-dosh-puja.html",
+          "text": "विवरण देखें\n    View Details",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Angarak%20Dosh%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें\n    Book Now",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "guru-chandal-dosh-puja.html",
+          "text": "विवरण देखें\n    View Details",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Guru%20Chandal%20Dosh%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें\n    Book Now",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "rudrabhishek.html",
+          "text": "विवरण देखें\n    View Details",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Rudrabhishek%20krwani%20hai",
+          "text": "अभी बुक करें\n    Book Now",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "vastu-shanti-puja.html",
+          "text": "विवरण देखें\n    View Details",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Vastu%20Shanti%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें\n    Book Now",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pitri-dosh-puja.html",
+          "text": "विवरण देखें\n    View Details",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Pitri%20Dosh%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें\n    Book Now",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "grahan-dosh-puja.html",
+          "text": "विवरण देखें\n    View Details",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Grahan%20Dosh%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें\n    Book Now",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "kundali-vishleshan.html",
+          "text": "विवरण देखें\n  View Details",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Kundali%20Vishleshan%20karwana%20hai",
+          "text": "अभी बुक करें\n  Book Now",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pujas.html",
+          "text": "संपूर्ण पूजा सूची देखें\n    View Complete Puja List\n    chevron_right",
+          "rel": ""
+        },
+        {
+          "href": "",
+          "text": "पंडित जी से व्हाट्सएप पर उपाय जानें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%2021%20June%20Kaal%20Sarp%20Dosh%20Puja%20muhurat%20book%20krna%20hai",
+          "text": "यह मुहूर्त बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%2007%20July%20Mangal%20Dosh%20Puja%20muhurat%20book%20krna%20hai",
+          "text": "यह मुहूर्त बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%2013%20July%20Rudrabhishek%20muhurat%20book%20krna%20hai",
+          "text": "यह मुहूर्त बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%2018%20August%20Kaal%20Sarp%20Dosh%20Puja%20Nagpanchami%20muhurat%20book%20krna%20hai",
+          "text": "यह मुहूर्त बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%2015%20Sept%20Mangal%20Dosh%20Puja%20muhurat%20book%20krna%20hai",
+          "text": "यह मुहूर्त बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%2026%20Oct%20Rudrabhishek%20muhurat%20book%20krna%20hai",
+          "text": "यह मुहूर्त बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "",
+          "text": "व्हाट्सएप पर पूरी कुंडली रिपोर्ट पाएं\n                            Get Full Kundali Report on WhatsApp",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                \n                \n                    \n                        कॉल करें\n                        Call Us\n                    \n                    +91 62650 66857\n                    \n                        पंडित सौरभ जी से सीधे चर्चा करें\n                        Discuss directly with Pandit Sourabh Ji",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mail\n                \n                \n                    \n                        ईमेल भेजें\n                        Email Us\n                    \n                    monuuguruujn@gmail.com\n                    \n                        पूजा प्रश्नों एवं विवरण हेतु\n                        For puja queries and details",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                कॉल करें\n                Call Us",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp चैट\n                WhatsApp Chat",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "R\n              \n                Raghuveer Singh Rajput\n                ★★★★★\n              \n            \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            जय श्री महाकाल। सौरभ शर्मा जी ने काफी अच्छे से पूजा की...\n            Jai Shree Mahakal. Sourabh Sharma Ji performed the puja very well...",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "R\n              \n                Raghu Mewada\n                ★★★★★\n              \n            \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            Jai Shree mahakal I really appreciate the service and...\n            Jai Shree mahakal I really appreciate the service and...",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "A\n              \n                Aviator Win\n                ★★★★★\n              \n            \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            Most experienced pujnjiye gurudev\n            Most experienced pujnjiye gurudev",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "D\n              \n                Devisingh Mewada\n                ★★★★★\n              \n            \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            जय श्री महाकालपंडित जी\n            Jai Shree Mahakal Pandit Ji",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "S\n              \n                Sumit chaubey\n                ★★★★★\n              \n            \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            Bahut achha laga pandit ji aap se pujjan kara ke. Jay shree mahakal pandit ji\n            Bahut achha laga pandit ji aap se pujjan kara ke. Jay shree mahakal pandit ji",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "R\n              \n                Raghuveer Singh Rajput\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            जय श्री महाकाल। सौरभ शर्मा जी ने काफी अच्छे से पूजा की...\n            Jai Shree Mahakal. Sourabh Sharma Ji performed the puja very well...",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "R\n              \n                Raghu Mewada\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            Jai Shree mahakal I really appreciate the service and...\n            Jai Shree mahakal I really appreciate the service and...",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "A\n              \n                Aviator Win\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            Most experienced pujnjiye gurudev\n            Most experienced pujnjiye gurudev",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "D\n              \n                Devisingh Mewada\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            जय श्री महाकालपंडित जी\n            Jai Shree Mahakal Pandit Ji",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "S\n              \n                Sumit chaubey\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            Bahut achha laga pandit ji aap se pujjan kara ke. Jay shree mahakal pandit ji\n            Bahut achha laga pandit ji aap se pujjan kara ke. Jay shree mahakal pandit ji",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "A\n              \n                Abhishek Mewada\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            Jai Shree Mahakal pandit ji bahut acha lga puja krwa kr\n            Jai Shree Mahakal pandit ji bahut acha lga puja krwa kr",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "K\n              \n                Kishore Kumar\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            जय श्री महाकाल गुरु जी चरण स्पर्श\n            Jai Shree Mahakal Guru Ji Charan Sparsh",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "J\n              \n                Jitendra mewada\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            Jay Shri Mahakal\n            Jay Shri Mahakal",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "A\n              \n                Abhi Vaishnav\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            हमने पूजा कराई थी और हमारे भाई की शादी हो गईगुरु जी की कृपा से\n            We got the puja done and my brother got married by Guru Ji's blessings",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "R\n              \n                Rohit Sharma\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            Jay shree mahakal guru ji\n            Jay shree mahakal guru ji",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "A\n              \n                Abhishek Mewada\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            Jai Shree Mahakal pandit ji bahut acha lga puja krwa kr\n            Jai Shree Mahakal pandit ji bahut acha lga puja krwa kr",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "K\n              \n                Kishore Kumar\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            जय श्री महाकाल गुरु जी चरण स्पर्श\n            Jai Shree Mahakal Guru Ji Charan Sparsh",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "J\n              \n                Jitendra mewada\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            Jay Shri Mahakal\n            Jay Shri Mahakal",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "A\n              \n                Abhi Vaishnav\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            हमने पूजा कराई थी और हमारे भाई की शादी हो गईगुरु जी की कृपा से\n            We got the puja done and my brother got married by Guru Ji's blessings",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "R\n              \n                Rohit Sharma\n                ★★★★★\n              \n            \n            \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            Jay shree mahakal guru ji\n            Jay shree mahakal guru ji",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "https://g.page/r/CQLc8jV0ei3mEAE/review",
+          "text": "rate_review\n      रिव्यू जोड़ें | Add Review\n      Write a Review",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 2,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "name": "",
+          "id": "",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "name": "",
+          "id": "",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "name": "",
+          "id": "",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "name": "",
+          "id": "",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "name": "",
+          "id": "",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "name": "",
+          "id": "",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "name": "",
+          "id": "",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "name": "",
+          "id": "",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "kundali-name",
+          "required": false,
+          "placeholder": "अपना पूरा नाम",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "tel",
+          "name": "",
+          "id": "kundali-phone",
+          "required": false,
+          "placeholder": "मोबाइल नंबर",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "",
+          "id": "kundali-email",
+          "required": false,
+          "placeholder": "ईमेल एड्रेस",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "date",
+          "name": "",
+          "id": "kundali-dob",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "time",
+          "name": "",
+          "id": "kundali-tob",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "kundali-pob",
+          "required": false,
+          "placeholder": "जन्म स्थान / शहर",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "kundali-gender",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें (उदा. राहुल शर्मा)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें (उदा. भारद्वाज)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि / जन्म समय व स्थान",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना, प्रार्थना या संदेश जो आप शामिल करना चाहते हैं...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 9729,
+      "file_size_kb": 248.58
+    },
+    "kaal-sarp-dosh-puja.html": {
+      "file": "kaal-sarp-dosh-puja.html",
+      "title": "कालसर्प दोष निवारण पूजा उज्जैन - Kaal Sarp Dosh Puja in Ujjain | पंडित सौरभ जी",
+      "meta_desc": "उज्जैन में कालसर्प दोष पूजा की प्रामाणिक विधि, शुभ मुहूर्त व आवश्यक सामग्री। पंडित सौरभ जी द्वारा शिप्रा नदी के पावन तट पर शास्त्रीय विधि से पूजा अनुष्ठान।",
+      "meta_keywords": "kaal sarp dosh puja ujjain, kaal sarp dosh nivaran, best pandit for kaal sarp dosh ujjain, ujjain puja booking, pandit sourabh, shiv abhishek ujjain",
+      "canonical": "https://mangaldoshpuja.co.in/kaal-sarp-dosh-puja.html",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/kaal-sarp-dosh-puja.html"
+        }
+      ],
+      "og_tags": {},
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "priceRange": "₹₹",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.1818,
+                "longitude": 75.7782
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Kaal Sarp Dosh Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "कालसर्प दोष निवारण पूजा"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "कालसर्प दोष क्या है और इसके प्रभाव?",
+        "पूजा विधि (Step-by-Step Vidhi)",
+        "आवश्यक पूजा सामग्री (Samagri List)"
+      ],
+      "h3_count": 2,
+      "images_count": 0,
+      "images_missing_alt": [],
+      "images_details": [],
+      "links_count": 24,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    \n    \n        पंडित सौरभ जी\n        वैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n    पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n              कॉल करें: +91 6265066857",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Kaal%20Sarp%20Dosh%20Puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pujas.html",
+          "text": "arrow_back\n          समस्त पूजा सेवाएं देखें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 1,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें (उदा. राहुल शर्मा)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें (उदा. भारद्वाज)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि / जन्म समय व स्थान",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना, प्रार्थना या संदेश जो आप शामिल करना चाहते हैं...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 1367,
+      "file_size_kb": 41.89
+    },
+    "kundali-vishleshan.html": {
+      "file": "kundali-vishleshan.html",
+      "title": "कुण्डली विश्लेषण और जन्म पत्रिका फलादेश - Horoscope & Kundali Analysis | पंडित सौरभ जी",
+      "meta_desc": "उज्जैन के प्रसिद्ध ज्योतिषाचार्य पंडित सौरभ जी महाराज द्वारा जन्म कुण्डली विश्लेषण, जन्म पत्रिका फलादेश, वर्षफल, कुंडली मिलान, और ग्रहों के अशुभ प्रभाव दूर करने के सटीक वैदिक उपाय।",
+      "meta_keywords": "kundali vishleshan, kundali matching, horoscope reading ujjain, best astrologer in ujjain, janampatri faladesh, kundali milan, pandit sourabh sharma ujjain",
+      "canonical": "https://mangaldoshpuja.co.in/kundali-vishleshan.html",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/kundali-vishleshan.html"
+        }
+      ],
+      "og_tags": {},
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "priceRange": "₹₹",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.1818,
+                "longitude": 75.7782
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Kundali Vishleshan - Horoscope Analysis Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "कुण्डली विश्लेषण एवं जन्मपत्रिका फलादेश"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "कुण्डली विश्लेषण क्या है और इसके लाभ?",
+        "विश्लेषण की चरणबद्ध प्रक्रिया (Consultation Process)",
+        "कुण्डली के लिए आवश्यक विवरण (Required Details)"
+      ],
+      "h3_count": 2,
+      "images_count": 0,
+      "images_missing_alt": [],
+      "images_details": [],
+      "links_count": 23,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    \n    \n        पंडित सौरभ जी\n        वैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n    पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n              कॉल करें: +91 6265066857",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "arrow_back\n          समस्त पूजा सेवाएं देखें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Kundali%20Vishleshan%20karwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 1,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें (उदा. राहुल शर्मा)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें (उदा. भारद्वाज)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि / जन्म समय व स्थान",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना, प्रार्थना या संदेश जो आप शामिल करना चाहते हैं...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 1370,
+      "file_size_kb": 41.21
+    },
+    "mahamrityunjay-jaap.html": {
+      "file": "mahamrityunjay-jaap.html",
+      "title": "महामृत्युंजय जाप उज्जैन - Mahamrityunjay Jaap in Ujjain | पंडित सौरभ जी",
+      "meta_desc": "उज्जैन में महामृत्युंजय मंत्र जाप से स्वास्थ्य लाभ, दीर्घायु, असाध्य रोगों से मुक्ति और अकाल मृत्यु से रक्षा पाएं। पंडित सौरभ जी द्वारा वैदिक मंत्र जाप। Call/WhatsApp: +91-6265066857.",
+      "meta_keywords": "mahamrityunjay jaap ujjain, mahamrityunjay mantra jaap, best pandit in ujjain, ujjain puja booking, pandit sourabh, mrityunjay mantra path, mahakal ujjain jaap",
+      "canonical": "https://mangaldoshpuja.co.in/mahamrityunjay-jaap.html",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/mahamrityunjay-jaap.html"
+        }
+      ],
+      "og_tags": {},
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Mahamrityunjay Jaap Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "महामृत्युंजय मंत्र जाप"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "महामृत्युंजय जाप क्या है और इसके लाभ?",
+        "पूजा विधि (Step-by-Step Vidhi)",
+        "आवश्यक पूजा सामग्री (Samagri List)"
+      ],
+      "h3_count": 2,
+      "images_count": 0,
+      "images_missing_alt": [],
+      "images_details": [],
+      "links_count": 24,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    पंडित सौरभ जीवैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "callपूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "callपूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "callकॉल करें: +91 6265066857",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Mahamrityunjay%20Jaap%20krwana%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pujas.html",
+          "text": "arrow_backसमस्त पूजा सेवाएं देखें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 1,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना या प्रार्थना...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 1140,
+      "file_size_kb": 33.45
+    },
+    "mangal-dosh-puja.html": {
+      "file": "mangal-dosh-puja.html",
+      "title": "मंगल दोष निवारण भात पूजा उज्जैन - Mangal Dosh Bhat Puja Ujjain | पंडित सौरभ जी",
+      "meta_desc": "उज्जैन के प्रसिद्ध मंगलनाथ मंदिर में मंगल दोष भात पूजा की शास्त्रीय विधि, शुभ मुहूर्त व सामग्री। पंडित सौरभ जी से परामर्श कर करवाएं मंगल शांति पूजा।",
+      "meta_keywords": "mangal dosh bhat puja ujjain, mangalnath temple ujjain, bhat puja ujjain best pandit, mangal dosh nivaran, ujjain puja booking, pandit sourabh",
+      "canonical": "https://mangaldoshpuja.co.in/mangal-dosh-puja.html",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/mangal-dosh-puja.html"
+        }
+      ],
+      "og_tags": {},
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "priceRange": "₹₹",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.1818,
+                "longitude": 75.7782
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Mangal Dosh Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "मंगल दोष भात पूजा"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "मंगल दोष क्या है और इसके प्रभाव?",
+        "पूजा विधि (Step-by-Step Vidhi)",
+        "आवश्यक पूजा सामग्री (Samagri List)"
+      ],
+      "h3_count": 2,
+      "images_count": 0,
+      "images_missing_alt": [],
+      "images_details": [],
+      "links_count": 24,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    \n    \n        पंडित सौरभ जी\n        वैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n    पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n              कॉल करें: +91 6265066857",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Mangal%20Dosh%20Puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pujas.html",
+          "text": "arrow_back\n          समस्त पूजा सेवाएं देखें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 1,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें (उदा. राहुल शर्मा)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें (उदा. भारद्वाज)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि / जन्म समय व स्थान",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना, प्रार्थना या संदेश जो आप शामिल करना चाहते हैं...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 1354,
+      "file_size_kb": 41.51
+    },
+    "navgrah-shanti-puja.html": {
+      "file": "navgrah-shanti-puja.html",
+      "title": "नवग्रह शांति पूजा उज्जैन - Navgrah Shanti Puja in Ujjain | पंडित सौरभ जी",
+      "meta_desc": "जीवन में सुख, शांति और व्यापार में आ रही बाधाओं के निवारण के लिए नवग्रह शांति पूजा की प्रामाणिक विधि, मुहूर्त और आवश्यक सामग्री। उज्जैन में वैदिक अनुष्ठान।",
+      "meta_keywords": "navgrah shanti puja ujjain, 9 grah shanti, best pandit ujjain, ujjain puja booking, pandit sourabh, navgrah mandal puja",
+      "canonical": "https://mangaldoshpuja.co.in/navgrah-shanti-puja.html",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/navgrah-shanti-puja.html"
+        }
+      ],
+      "og_tags": {},
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "priceRange": "₹₹",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.1818,
+                "longitude": 75.7782
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Navgrah Shanti Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "नवग्रह शांति पूजा"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "नवग्रह दोष क्या है और इसके प्रभाव?",
+        "पूजा विधि (Step-by-Step Vidhi)",
+        "आवश्यक पूजा सामग्री (Samagri List)"
+      ],
+      "h3_count": 2,
+      "images_count": 0,
+      "images_missing_alt": [],
+      "images_details": [],
+      "links_count": 24,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    \n    \n        पंडित सौरभ जी\n        वैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n    पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n              कॉल करें: +91 6265066857",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Navgrah%20Shanti%20Puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pujas.html",
+          "text": "arrow_back\n          समस्त पूजा सेवाएं देखें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 1,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें (उदा. राहुल शर्मा)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें (उदा. भारद्वाज)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि / जन्म समय व स्थान",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना, प्रार्थना या संदेश जो आप शामिल करना चाहते हैं...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 1342,
+      "file_size_kb": 41.48
+    },
+    "pitri-dosh-puja.html": {
+      "file": "pitri-dosh-puja.html",
+      "title": "पितृ दोष निवारण पूजा उज्जैन - Pitri Dosh Puja Siddhavat Ujjain | पंडित सौरभ जी",
+      "meta_desc": "उज्जैन के प्रसिद्ध सिद्धवट घाट पर पितृ दोष निवारण पूजा, नारायण बलि व त्रिपिंडी श्राद्ध। पितरों की तृप्ति, मोक्ष और वंश वृद्धि के लिए वैदिक अनुष्ठान।",
+      "meta_keywords": "pitri dosh puja ujjain, siddhavat pind daan, best pandit in ujjain, narayan bali ujjain, tripindi shraadh cost ujjain, pandit sourabh",
+      "canonical": "https://mangaldoshpuja.co.in/pitri-dosh-puja.html",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/pitri-dosh-puja.html"
+        }
+      ],
+      "og_tags": {},
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "priceRange": "₹₹",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.1818,
+                "longitude": 75.7782
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Pitri Dosh Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "पितृ दोष निवारण पूजा"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "पितृ दोष क्या है और इसके लक्षण?",
+        "पूजा विधि (Step-by-Step Vidhi)",
+        "आवश्यक पूजा सामग्री (Samagri List)"
+      ],
+      "h3_count": 2,
+      "images_count": 0,
+      "images_missing_alt": [],
+      "images_details": [],
+      "links_count": 24,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    \n    \n        पंडित सौरभ जी\n        वैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n    पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n              कॉल करें: +91 6265066857",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Pitri%20Dosh%20Puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pujas.html",
+          "text": "arrow_back\n          समस्त पूजा सेवाएं देखें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 1,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें (उदा. राहुल शर्मा)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें (उदा. भारद्वाज)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि / जन्म समय व स्थान",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना, प्रार्थना या संदेश जो आप शामिल करना चाहते हैं...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 1351,
+      "file_size_kb": 41.27
+    },
+    "pujas.html": {
+      "file": "pujas.html",
+      "title": "सभी पूजा सेवाएं उज्जैन - All Puja Services in Ujjain | पंडित सौरभ जी",
+      "meta_desc": "उज्जैन में पंडित सौरभ जी द्वारा कालसर्प दोष, मंगल दोष, नवग्रह शांति, रुद्र अभिषेक, महामृत्युंजय जाप, वास्तु शांति और अन्य सभी वैदिक पूजा सेवाओं की पूरी सूची।",
+      "meta_keywords": "puja services ujjain, all pujas in ujjain, best pandit in ujjain, ujjain puja list, pandit sourabh services, vedic puja ujjain, kaal sarp dosh puja, mangal dosh puja",
+      "canonical": "https://mangaldoshpuja.co.in/pujas.html",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/pujas.html"
+        }
+      ],
+      "og_tags": {},
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "priceRange": "₹₹",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.1818,
+                "longitude": 75.7782
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "ItemList",
+              "name": "All Puja Services by Pandit Sourabh Ji in Ujjain",
+              "description": "Complete list of Vedic puja services offered by Pandit Sourabh Ji in Ujjain",
+              "numberOfItems": 10,
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "कालसर्प दोष पूजा (Kaal Sarp Dosh Puja)",
+                  "url": "https://mangaldoshpuja.co.in/kaal-sarp-dosh-puja.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "मंगल दोष पूजा (Mangal Dosh Puja)",
+                  "url": "https://mangaldoshpuja.co.in/mangal-dosh-puja.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "नव ग्रह शांति पूजा (Navgrah Shanti Puja)",
+                  "url": "https://mangaldoshpuja.co.in/navgrah-shanti-puja.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "महामृत्युंजय जाप (Mahamrityunjay Jaap)",
+                  "url": "https://mangaldoshpuja.co.in/mahamrityunjay-jaap.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 5,
+                  "name": "अंगारक दोष पूजा (Angarak Dosh Puja)",
+                  "url": "https://mangaldoshpuja.co.in/angarak-dosh-puja.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 6,
+                  "name": "गुरु चांडाल दोष पूजा (Guru Chandal Dosh Puja)",
+                  "url": "https://mangaldoshpuja.co.in/guru-chandal-dosh-puja.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 7,
+                  "name": "शिव पूजन एवं रुद्र अभिषेक (Rudrabhishek)",
+                  "url": "https://mangaldoshpuja.co.in/rudrabhishek.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 8,
+                  "name": "वैदिक वास्तु शांति (Vedic Vastu Shanti)",
+                  "url": "https://mangaldoshpuja.co.in/vastu-shanti-puja.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 9,
+                  "name": "पितृ दोष पूजा (Pitri Dosh Puja)",
+                  "url": "https://mangaldoshpuja.co.in/pitri-dosh-puja.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 10,
+                  "name": "ग्रहण दोष पूजा (Grahan Dosh Puja)",
+                  "url": "https://mangaldoshpuja.co.in/grahan-dosh-puja.html"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "हमारी सभी पूजा सेवाएं"
+      ],
+      "h2_count": 1,
+      "h2_sample": [
+        "हमारी पूजा सेवाएं | Our Puja Services in Ujjain"
+      ],
+      "h3_count": 13,
+      "images_count": 0,
+      "images_missing_alt": [],
+      "images_details": [],
+      "links_count": 44,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    \n    \n        पंडित सौरभ जी\n        वैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n    पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "विवरण देखें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Kaal%20Sarp%20Dosh%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "विवरण देखें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Mangal%20Dosh%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "navgrah-shanti-puja.html",
+          "text": "विवरण देखें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Navgrah%20Shanti%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "mahamrityunjay-jaap.html",
+          "text": "विवरण देखें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Mahamrityunjay%20Jaap%20krwana%20hai",
+          "text": "अभी बुक करें",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "angarak-dosh-puja.html",
+          "text": "विवरण देखें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Angarak%20Dosh%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "guru-chandal-dosh-puja.html",
+          "text": "विवरण देखें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Guru%20Chandal%20Dosh%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "rudrabhishek.html",
+          "text": "विवरण देखें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Rudrabhishek%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "vastu-shanti-puja.html",
+          "text": "विवरण देखें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Vastu%20Shanti%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pitri-dosh-puja.html",
+          "text": "विवरण देखें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Pitri%20Dosh%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "grahan-dosh-puja.html",
+          "text": "विवरण देखें",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Grahan%20Dosh%20Puja%20krwani%20hai",
+          "text": "अभी बुक करें",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "kundali-vishleshan.html",
+          "text": "विवरण देखें\n  View Details",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Kundali%20Vishleshan%20karwana%20hai",
+          "text": "अभी बुक करें\n  Book Now",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "index.html",
+          "text": "arrow_back\n      होम पेज पर वापस जाएं",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 1,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें (उदा. राहुल शर्मा)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें (उदा. भारद्वाज)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि / जन्म समय व स्थान",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना, प्रार्थना या संदेश जो आप शामिल करना चाहते हैं...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 1509,
+      "file_size_kb": 54.56
+    },
+    "rudrabhishek.html": {
+      "file": "rudrabhishek.html",
+      "title": "रुद्र अभिषेक पूजा उज्जैन - Rudrabhishek Puja in Ujjain | पंडित सौरभ जी",
+      "meta_desc": "उज्जैन में शिवलिंग पर रुद्र अभिषेक पूजा से सभी कष्टों का नाश, ऋण मुक्ति, और परम कल्याण पाएं। पंडित सौरभ जी द्वारा पंचामृत, गंगाजल, बेलपत्र से अभिषेक।",
+      "meta_keywords": "rudrabhishek ujjain, rudra abhishek puja, shiv puja ujjain, best pandit in ujjain, ujjain puja booking, pandit sourabh, mahakal rudrabhishek",
+      "canonical": "https://mangaldoshpuja.co.in/rudrabhishek.html",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/rudrabhishek.html"
+        }
+      ],
+      "og_tags": {},
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "priceRange": "₹₹",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.1818,
+                "longitude": 75.7782
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Rudrabhishek Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "शिव पूजन एवं रुद्र अभिषेक"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "रुद्र अभिषेक क्या है और इसके लाभ?",
+        "पूजा विधि (Step-by-Step Vidhi)",
+        "आवश्यक पूजा सामग्री (Samagri List)"
+      ],
+      "h3_count": 2,
+      "images_count": 0,
+      "images_missing_alt": [],
+      "images_details": [],
+      "links_count": 24,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    \n    \n        पंडित सौरभ जी\n        वैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n    पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n              कॉल करें: +91 6265066857",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Rudrabhishek%20Puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pujas.html",
+          "text": "arrow_back\n          समस्त पूजा सेवाएं देखें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 1,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें (उदा. राहुल शर्मा)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें (उदा. भारद्वाज)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि / जन्म समय व स्थान",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना, प्रार्थना या संदेश जो आप शामिल करना चाहते हैं...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 1319,
+      "file_size_kb": 41.25
+    },
+    "vastu-shanti-puja.html": {
+      "file": "vastu-shanti-puja.html",
+      "title": "वास्तु शांति पूजा उज्जैन - Vastu Shanti Puja in Ujjain | पंडित सौरभ जी",
+      "meta_desc": "नवीन गृह प्रवेश या व्यावसायिक स्थल पर वास्तु दोष निवारण के लिए उज्जैन में वैदिक वास्तु शांति पूजा। पंडित सौरभ जी द्वारा सुख-समृद्धि हेतु वास्तु यज्ञ।",
+      "meta_keywords": "vastu shanti puja ujjain, vastu dosh nivaran, griha pravesh puja ujjain, best pandit in ujjain, ujjain puja booking, pandit sourabh, vastu puja vidhi",
+      "canonical": "https://mangaldoshpuja.co.in/vastu-shanti-puja.html",
+      "hreflang": [
+        {
+          "hreflang": "hi",
+          "href": "https://mangaldoshpuja.co.in/vastu-shanti-puja.html"
+        }
+      ],
+      "og_tags": {},
+      "schemas": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "LocalBusiness",
+              "@id": "https://mangaldoshpuja.co.in/#localbusiness",
+              "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
+              "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+              "url": "https://mangaldoshpuja.co.in/",
+              "telephone": "+91-6265066857",
+              "email": "monuuguruujn@gmail.com",
+              "priceRange": "₹₹",
+              "image": "https://mangaldoshpuja.co.in/pandit-ji.png",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 23.1818,
+                "longitude": 75.7782
+              },
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.9",
+                "reviewCount": "582"
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Near Mahakaleshwar Temple, Jaisinghpura",
+                "addressLocality": "Ujjain",
+                "addressRegion": "Madhya Pradesh",
+                "postalCode": "456001",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "Service",
+              "name": "Vastu Shanti Puja Ujjain",
+              "provider": {
+                "@type": "LocalBusiness",
+                "@id": "https://mangaldoshpuja.co.in/#localbusiness"
+              }
+            }
+          ]
+        }
+      ],
+      "h1": [
+        "वैदिक वास्तु शांति पूजा"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "वास्तु दोष क्या है और इसके प्रभाव?",
+        "पूजा विधि (Step-by-Step Vidhi)",
+        "आवश्यक पूजा सामग्री (Samagri List)"
+      ],
+      "h3_count": 2,
+      "images_count": 0,
+      "images_missing_alt": [],
+      "images_details": [],
+      "links_count": 24,
+      "links": [
+        {
+          "href": "index.html",
+          "text": "ॐ\n    \n    \n        पंडित सौरभ जी\n        वैदिक ज्योतिषी",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n    पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "index.html",
+          "text": "होम",
+          "rel": ""
+        },
+        {
+          "href": "kaal-sarp-dosh-puja.html",
+          "text": "कालसर्प पूजा",
+          "rel": ""
+        },
+        {
+          "href": "mangal-dosh-puja.html",
+          "text": "मंगल दोष पूजा",
+          "rel": ""
+        },
+        {
+          "href": "pujas.html",
+          "text": "पूजा सेवाएं",
+          "rel": ""
+        },
+        {
+          "href": "javascript:void(0)",
+          "text": "ऑनलाइन पूजा",
+          "rel": ""
+        },
+        {
+          "href": "index.html#contact",
+          "text": "संपर्क करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n                पूजा बुक करें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call\n              कॉल करें: +91 6265066857",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Vastu%20Shanti%20Puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "href": "pujas.html",
+          "text": "arrow_back\n          समस्त पूजा सेवाएं देखें",
+          "rel": ""
+        },
+        {
+          "href": "tel:+916265066857",
+          "text": "call+91 62650 66857",
+          "rel": ""
+        },
+        {
+          "href": "mailto:monuuguruujn@gmail.com",
+          "text": "mailmonuuguruujn@gmail.com",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "गोपनीयता नीति",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "सेवा की शर्तें",
+          "rel": ""
+        },
+        {
+          "href": "#",
+          "text": "अस्वीकरण",
+          "rel": ""
+        },
+        {
+          "href": "https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai",
+          "text": "WhatsApp बुकिंग",
+          "rel": "noopener noreferrer"
+        }
+      ],
+      "has_tailwind_cdn": true,
+      "has_gtag": true,
+      "forms_count": 1,
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-name",
+          "required": true,
+          "placeholder": "अपना पूरा नाम लिखें (उदा. राहुल शर्मा)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-gotra",
+          "required": false,
+          "placeholder": "गोत्र लिखें (उदा. भारद्वाज)",
+          "aria_label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "",
+          "id": "op-dob",
+          "required": false,
+          "placeholder": "उदा. मकर राशि / जन्म समय व स्थान",
+          "aria_label": ""
+        },
+        {
+          "tag": "select",
+          "type": "text",
+          "name": "",
+          "id": "op-puja",
+          "required": false,
+          "placeholder": "",
+          "aria_label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "text",
+          "name": "",
+          "id": "op-message",
+          "required": false,
+          "placeholder": "कोई विशेष मनोकामना, प्रार्थना या संदेश जो आप शामिल करना चाहते हैं...",
+          "aria_label": ""
+        }
+      ],
+      "word_count": 1349,
+      "file_size_kb": 41.34
+    }
+  },
+  "sitemap_urls": [
+    "https://mangaldoshpuja.co.in/",
+    "https://mangaldoshpuja.co.in/pujas.html",
+    "https://mangaldoshpuja.co.in/kaal-sarp-dosh-puja.html",
+    "https://mangaldoshpuja.co.in/mangal-dosh-puja.html",
+    "https://mangaldoshpuja.co.in/navgrah-shanti-puja.html",
+    "https://mangaldoshpuja.co.in/mahamrityunjay-jaap.html",
+    "https://mangaldoshpuja.co.in/angarak-dosh-puja.html",
+    "https://mangaldoshpuja.co.in/guru-chandal-dosh-puja.html",
+    "https://mangaldoshpuja.co.in/rudrabhishek.html",
+    "https://mangaldoshpuja.co.in/vastu-shanti-puja.html",
+    "https://mangaldoshpuja.co.in/pitri-dosh-puja.html",
+    "https://mangaldoshpuja.co.in/grahan-dosh-puja.html"
+  ],
+  "robots_txt": "User-agent: *\nAllow: /\n\nSitemap: https://mangaldoshpuja.co.in/sitemap.xml\n"
+}

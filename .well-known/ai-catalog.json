@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "Pandit Sourbh Ji - Vedic Puja & Astrology Services Ujjain",
+  "description": "Authentic Vedic Hindu ritual services in Ujjain including Kaal Sarp Dosh Puja, Mangal Dosh Bhat Puja, Pitri Dosh Nivaran, Mahamrityunjay Jaap, and Kundali Vishleshan.",
+  "url": "https://mangaldoshpuja.co.in/",
+  "contact": {
+    "name": "Pandit Sourbh Ji (Vedic Jyotishacharya)",
+    "phone": "+91-6265066857",
+    "whatsapp": "https://wa.me/916265066857",
+    "email": "monuuguruujn@gmail.com",
+    "address": "Mahakal Mandir Parisar, Ujjain, Madhya Pradesh 456001, India"
+  },
+  "protocols": {
+    "llms_txt": "https://mangaldoshpuja.co.in/llms.txt",
+    "llms_full_txt": "https://mangaldoshpuja.co.in/llms-full.txt",
+    "sitemap": "https://mangaldoshpuja.co.in/sitemap.xml",
+    "robots": "https://mangaldoshpuja.co.in/robots.txt"
+  },
+  "services": [
+    {
+      "name": "Mangal Dosh Bhat Puja",
+      "url": "https://mangaldoshpuja.co.in/mangal-dosh-puja.html",
+      "temple": "Mangalnath Mandir, Ujjain",
+      "duration": "2 to 3 hours",
+      "price_range_inr": "2,100 - 11,000",
+      "mode": ["In-Person", "Online Sankalp via Video Call"]
+    },
+    {
+      "name": "Kaal Sarp Dosh Puja",
+      "url": "https://mangaldoshpuja.co.in/kaal-sarp-dosh-puja.html",
+      "temple": "Mahakaleshwar Dham / Ramghat, Ujjain",
+      "duration": "2 to 3 hours",
+      "price_range_inr": "2,100 - 11,000",
+      "mode": ["In-Person", "Online Sankalp via Video Call"]
+    },
+    {
+      "name": "Pitri Dosh Shanti & Tarpan",
+      "url": "https://mangaldoshpuja.co.in/pitri-dosh-puja.html",
+      "temple": "Siddhavat / Ramghat, Ujjain",
+      "duration": "2 to 3 hours",
+      "price_range_inr": "2,100 - 11,000",
+      "mode": ["In-Person", "Online Sankalp via Video Call"]
+    },
+    {
+      "name": "Mahamrityunjay Jaap Anushthan",
+      "url": "https://mangaldoshpuja.co.in/mahamrityunjay-jaap.html",
+      "temple": "Mahakaleshwar Dham, Ujjain",
+      "duration": "5 to 7 days (125,000 mantras)",
+      "price_range_inr": "11,000 - 51,000",
+      "mode": ["In-Person", "Online Sankalp via Video Call"]
+    },
+    {
+      "name": "Rudrabhishek Puja",
+      "url": "https://mangaldoshpuja.co.in/rudrabhishek.html",
+      "temple": "Mahakaleshwar Jyotirlinga Dham, Ujjain",
+      "duration": "1.5 to 2 hours",
+      "price_range_inr": "2,100 - 7,100",
+      "mode": ["In-Person", "Online Sankalp via Video Call"]
+    },
+    {
+      "name": "Kundali Vishleshan & Jyotish Consultation",
+      "url": "https://mangaldoshpuja.co.in/kundali-vishleshan.html",
+      "duration": "30 to 45 minutes",
+      "price_range_inr": "501 - 2,100",
+      "mode": ["Phone Call", "WhatsApp Audio/Video"]
+    }
+  ]
+}

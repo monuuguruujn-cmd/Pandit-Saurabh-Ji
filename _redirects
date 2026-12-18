@@ -1,0 +1,34 @@
+# Netlify Redirects & Rewrites
+
+# Resource Center Directory Index Rewrites
+/resources                 /resources/index.html                     200
+/resources/                /resources/index.html                     200
+/resources/guides          /resources/guides/index.html              200
+/resources/guides/         /resources/guides/index.html              200
+/resources/comparisons     /resources/comparisons/index.html         200
+/resources/comparisons/    /resources/comparisons/index.html         200
+
+# Resource Center Article Clean URLs
+/resources/guides/mangal-dosh-puja-cost       /resources/guides/mangal-dosh-puja-cost.html       200
+/resources/comparisons/mangal-vs-angarak-dosh /resources/comparisons/mangal-vs-angarak-dosh.html 200
+/use-cases/online-sankalp-puja                /use-cases/online-sankalp-puja.html                200
+
+# Core Service Pages Clean URLs
+/mangal-dosh-puja          /mangal-dosh-puja.html          200
+/kaal-sarp-dosh-puja       /kaal-sarp-dosh-puja.html       200
+/importance-of-ujjain      /importance-of-ujjain.html      200
+/ujjain                    /importance-of-ujjain.html      200
+/why-ujjain-is-important   /importance-of-ujjain.html      200
+/navgrah-shanti-puja       /navgrah-shanti-puja.html       200
+/mahamrityunjay-jaap       /mahamrityunjay-jaap.html       200
+/angarak-dosh-puja         /angarak-dosh-puja.html         200
+/guru-chandal-dosh-puja    /guru-chandal-dosh-puja.html    200
+/rudrabhishek              /rudrabhishek.html              200
+/vastu-shanti-puja         /vastu-shanti-puja.html         200
+/pitri-dosh-puja           /pitri-dosh-puja.html           200
+/grahan-dosh-puja          /grahan-dosh-puja.html          200
+/kundali-vishleshan        /kundali-vishleshan.html        200
+/pujas                     /pujas.html                     200
+
+# Fallback 404 Handler
+/*                         /404.html                       404

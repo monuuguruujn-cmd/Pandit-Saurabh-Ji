@@ -1,0 +1,2337 @@
+{
+  "url": "http://localhost:8089/",
+  "generatedAt": "2026-10-25T18:21:49.748Z",
+  "crawledPages": 10,
+  "maxPages": 10,
+  "scoring": {
+    "foundationalScore": 100,
+    "heuristicIntelligenceScore": 76,
+    "provisionalScore": 88,
+    "provisionalGrade": "A-",
+    "note": "provisionalScore uses a deterministic heuristic for the intelligence half. The agent should replace heuristicIntelligenceScore with its own 6-dimension LLM evaluation, then compute finalScore = round(0.5*foundationalScore + 0.5*llmIntelligenceScore)."
+  },
+  "checks": [
+    {
+      "id": "title",
+      "label": "Clear page title",
+      "points": 10,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "meta-description",
+      "label": "Meta description",
+      "points": 10,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "canonical",
+      "label": "Canonical URL",
+      "points": 8,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "h1",
+      "label": "Single H1 heading",
+      "points": 8,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "schema",
+      "label": "Structured data present",
+      "points": 8,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "schema-types",
+      "label": "Schema types identified",
+      "points": 8,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "og",
+      "label": "Open Graph basics",
+      "points": 8,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "internal-links",
+      "label": "Internal linking",
+      "points": 10,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "image-alt",
+      "label": "Image alt coverage",
+      "points": 8,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "text-depth",
+      "label": "Readable content depth",
+      "points": 12,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "indexability",
+      "label": "Indexable for discovery",
+      "points": 10,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "ai-meta-tags",
+      "label": "AI-accessible meta tags",
+      "points": 6,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "heading-hierarchy",
+      "label": "Content structure",
+      "points": 6,
+      "passed": true,
+      "details": "10/10 pages passed this check."
+    },
+    {
+      "id": "llms-txt",
+      "label": "llms.txt valid",
+      "passed": true,
+      "points": 10,
+      "details": "Valid llms.txt (5420 chars) + llms-full.txt."
+    },
+    {
+      "id": "ai-bot-access",
+      "label": "AI bot access",
+      "passed": true,
+      "points": 12,
+      "details": "No AI bots blocked in robots.txt."
+    },
+    {
+      "id": "rss-feed",
+      "label": "RSS/Atom feed",
+      "passed": true,
+      "points": 8,
+      "details": "RSS or Atom feed detected."
+    }
+  ],
+  "coverage": [
+    {
+      "pageType": "other",
+      "pages": 9,
+      "avgScore": 100
+    },
+    {
+      "pageType": "home",
+      "pages": 1,
+      "avgScore": 100
+    }
+  ],
+  "prioritizedFixes": [
+    {
+      "title": "Create a docs/knowledge section for product facts",
+      "impact": "Medium",
+      "effort": "Medium",
+      "why": "A stable docs corpus helps agents extract precise answers."
+    }
+  ],
+  "worstPages": [
+    {
+      "url": "http://localhost:8089/",
+      "score": 112,
+      "maxScore": 112,
+      "pageType": "home"
+    },
+    {
+      "url": "http://localhost:8089/kaal-sarp-dosh-puja.html",
+      "score": 112,
+      "maxScore": 112,
+      "pageType": "other"
+    },
+    {
+      "url": "http://localhost:8089/navgrah-shanti-puja.html",
+      "score": 112,
+      "maxScore": 112,
+      "pageType": "other"
+    },
+    {
+      "url": "http://localhost:8089/index.html",
+      "score": 112,
+      "maxScore": 112,
+      "pageType": "other"
+    },
+    {
+      "url": "http://localhost:8089/mangal-dosh-puja.html",
+      "score": 112,
+      "maxScore": 112,
+      "pageType": "other"
+    }
+  ],
+  "diagnostics": {
+    "crawlMs": 513,
+    "robotsFound": true,
+    "robotsBlockedCount": 0,
+    "discoveredFromSitemap": 0,
+    "failedPages": 0
+  },
+  "robots": {
+    "found": true,
+    "aiBotBlocked": [],
+    "sitemapCount": 0
+  },
+  "llmsTxt": {
+    "found": true,
+    "hasH1": true,
+    "hasLink": true,
+    "contentLength": 5420,
+    "fullTxtFound": true
+  },
+  "rssFeed": true,
+  "heuristicIntelligenceSignals": [
+    {
+      "id": "freshness",
+      "signal": "Freshness",
+      "score": 50,
+      "rationale": "Date signals, update timestamps, and active maintenance indicators.",
+      "keyFinding": "0% pages have date signals; RSS feed found.",
+      "status": "Weak",
+      "fixPriority": "High ROI"
+    },
+    {
+      "id": "answer-readiness",
+      "signal": "Answer Readiness",
+      "score": 64,
+      "rationale": "Does the content lead with direct answers to questions agents get asked?",
+      "keyFinding": "80% pages have Q&A-style headings; 0% lead with definitions.",
+      "status": "Moderate",
+      "fixPriority": "High ROI"
+    },
+    {
+      "id": "evidence-density",
+      "signal": "Evidence Density",
+      "score": 75,
+      "rationale": "Density of statistics, data points, named sources, and in-text citations.",
+      "keyFinding": "100% pages include numeric evidence; 0% have author attribution.",
+      "status": "Moderate",
+      "fixPriority": "Quick Win"
+    },
+    {
+      "id": "quotability",
+      "signal": "Quotability",
+      "score": 81,
+      "rationale": "Can an agent extract clean, self-contained passages to quote as citations?",
+      "keyFinding": "100% pages have rich headings; 100% meet depth threshold.",
+      "status": "Strong",
+      "fixPriority": "Quick Win"
+    },
+    {
+      "id": "content-depth",
+      "signal": "Content Depth",
+      "score": 85,
+      "rationale": "Substantive long-form content that covers topics with depth and breadth.",
+      "keyFinding": "100% pages meet depth threshold across 2 template types.",
+      "status": "Strong",
+      "fixPriority": "Monitor"
+    },
+    {
+      "id": "structural-clarity",
+      "signal": "Structural Clarity",
+      "score": 100,
+      "rationale": "Clean semantic HTML structure that survives extraction to markdown.",
+      "keyFinding": "100% clean heading hierarchy; 100% have single H1.",
+      "status": "Strong",
+      "fixPriority": "Monitor"
+    }
+  ],
+  "pagesForReview": [
+    {
+      "url": "http://localhost:8089/",
+      "pageType": "home",
+      "score": 112,
+      "maxScore": 112,
+      "aiView": {
+        "title": "पंडित सौरभ जी उज्जैन - Sourbh Pandit | Best Pandit in Ujjain for Kaal Sarp Dosh &amp; Mangal Dosh Puja",
+        "metaDescription": "उज्जैन के प्रसिद्ध वैदिक ज्योतिषाचार्य पंडित सौरभ जी (Sourbh Pandit / Saurabh Pandit) से कालसर्प दोष, मंगल दोष पूजा, नवग्रह शांति और रुद्र अभिषेक करवाएं। Ujjain's best pandit for authentic Vedic pujas. Call/WhatsApp: +91-6265066857.",
+        "h1": [
+          "आपके जीवन की हर समस्या का वैदिक समाधान Vedic Solutions for Every Life Problem"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "कष्टों और बाधाओं से मुक्ति पाएं Get Relief from Sufferings &amp; Obstacles",
+          "आपकी कुंडली आपको सबसे बेहतर जानती है Your Kundali Knows You Best",
+          "हमारी पूजा सेवाएं Our Puja Services in Ujjain",
+          "कालसर्प दोष पूजा Kaal Sarp Dosh Puja",
+          "मंगल दोष पूजा Mangal Dosh Puja",
+          "नवग्रह शांति पूजा Navgrah Shanti Puja",
+          "महामृत्युंजय जाप Mahamrityunjay Jaap",
+          "अंगारक दोष पूजा Angarak Dosh Puja",
+          "गुरु चांडाल दोष Guru Chandal Dosh Puja",
+          "रुद्राभिषेक Rudrabhishek",
+          "वैदिक वास्तु शांति Vedic Vastu Shanti",
+          "पितृ दोष पूजा Pitri Dosh Puja",
+          "ग्रहण दोष पूजा Grahan Dosh Puja",
+          "कुण्डली विश्लेषण Kundali Analysis",
+          "ऑनलाइन पूजा बुकिंग Online Puja Booking",
+          "दोष निवारण कैलकुलेटर | Astro Dosh Analyzer"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "Person",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Kaal Sarp Dosh Puja Ujjain\n@type=Service | name=Mangal Dosh Puja Ujjain\n@type=Service | name=Navgrah Shanti Puja Ujjain\n@type=Service | name=Mahamrityunjay Jaap Ujjain",
+        "internalLinkCount": 17,
+        "textExcerpt": "flare ✦ वैदिक पूजा विशेषज्ञ ✦ Vedic Ritual Specialist आपके जीवन की हर समस्या का वैदिक समाधान Vedic Solutions for Every Life Problem उज्जैन के प्रसिद्ध पंडित सौरभ जी से पूजा बुक करें Book Puja with Ujjain's Renowned Pandit Sourabh Ji पूजा बुक करें Book Puja arrow_forward सभी पूजाएं देखें View All Pujas task_alt 500+ पूजाएं संपन्न 500+ Pujas Completed history_edu 10+ वर्षों का अनुभव 10+ Years Experience thumb_up 98% संतुष्ट ग्राहक 98% Satisfied Clients flare ✦ शिव आराधना एवं रुद्राभिषेक ✦ Shiva Worship & Rudrabhishek कष्टों और बाधाओं से मुक्ति पाएं Get Relief from Sufferings & Obstacles महादेव की कृपा से जीवन में सुख, शांति और समृद्धि प्राप्त करें Attain peace, happiness, and prosperity by the grace of Lord Shiva अभी बुक करें Book Now arrow_forward और जानें Learn More local_fire_department महामृत्युंजय मंत्र जाप Mahamrityunjay Mantra Jaap auto_awesome दिव्य महादेव आशीर्वाद Divine Shiva Blessings flare ✦ जन्म कुंडली ✦ Birth Horoscope आपकी कुंडली आपको सबसे बेहतर जानती है Your Kundali Knows You Best जन्म कुंडली से जानें जीवन, करियर, विवाह और भविष्य की सटीक जानकारी Discover accurate details about your life, career, marriage, and future from your birth chart कुंडली बनवाएं Get Kundali arrow_forward परामर्श लें Get Consultation local_fire_department हमारी पूजा सेवाएं Our Puja Services in Ujjain हर शुभ अवसर के लिए तैयार हमारे प्रामाणिक वैदिक अनुष्ठानों की श्रृंखला देखें। Explore our range of authentic Vedic rituals prepared for every auspicious occasion. मुख्य सेवा Featured Service कालसर्प दोष पूजा Kaal Sarp Dosh Puja Kaal Sarp Dosh Puja कालसर्प दोष के नकारात्मक प्रभावों को दूर कर जीवन में सुख, शांति और बार-बार आने वाली बाधाओं से मुक्ति दिलाती है। Mitigates the negative impacts of Kaal Sarp Dosh, bringing happiness, peace, and relief from recurring obstacles in life. विवरण देखें View Details अभी बुक करें Book Now मुख्य सेवा Featured Service मंगल दोष पूजा Mangal Dosh Puja Mangal Dosh Puja कुंडली में मंगल दोष के प्रभाव को शांत कर विवाह में आ रही बाधाओं, वैवाहिक विलंब और दांपत्य",
+        "bodyWordCount": 3318,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/",
+        "hasOg": true,
+        "imgCount": 27,
+        "imgsWithAlt": 27,
+        "headingLevels": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "url": "http://localhost:8089/kaal-sarp-dosh-puja.html",
+      "pageType": "other",
+      "score": 112,
+      "maxScore": 112,
+      "aiView": {
+        "title": "कालसर्प दोष निवारण पूजा उज्जैन - Kaal Sarp Dosh Puja in Ujjain | पंडित सौरभ जी",
+        "metaDescription": "उज्जैन में कालसर्प दोष पूजा की प्रामाणिक विधि, शुभ मुहूर्त व आवश्यक सामग्री। पंडित सौरभ जी द्वारा शिप्रा नदी के पावन तट पर शास्त्रीय विधि से पूजा अनुष्ठान।",
+        "h1": [
+          "कालसर्प दोष निवारण पूजा"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "कालसर्प दोष क्या है और इसके प्रभाव?",
+          "उज्जैन में पूजा का महत्व:",
+          "पूजा विधि (Step-by-Step Vidhi)",
+          "आवश्यक पूजा सामग्री (Samagri List)",
+          "तत्काल पूजा बुकिंग",
+          "calendar_month शुभ पूजा मुहूर्त 2026",
+          "ऑनलाइन संकल्प पूजा सुविधा",
+          "help अक्सर पूछे जाने वाले प्रश्न (FAQ - कालसर्प दोष निवारण पूजा उज्जैन)",
+          "auto_stories संबंधित वैदिक पूजाएं एवं अनुष्ठान (Related Vedic Pujas)",
+          "temple_hindu महामृत्युंजय जाप",
+          "temple_hindu रुद्राभिषेक पूजा",
+          "temple_hindu मंगल दोष भात पूजा",
+          "ऑनलाइन पूजा बुकिंग"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Kaal Sarp Dosh Puja Ujjain | description=उज्जैन में कालसर्प दोष पूजा महाकालेश्वर मंदिर व पावन शिप्रा नदी के तट पर संपन्न की जाने वाली प्रमुख \n@type=BreadcrumbList\n@type=FAQPage",
+        "internalLinkCount": 15,
+        "textExcerpt": "flare ✦ वैदिक अनुष्ठान विवरण कालसर्प दोष निवारण पूजा महाकाल की पावन नगरी उज्जैन में शास्त्रों में वर्णित विधि से राहु-केतु दोष का निवारण ✦ कालसर्प दोष निवारण पूजा (सार संक्षेप): उज्जैन में कालसर्प दोष पूजा महाकालेश्वर मंदिर व पावन शिप्रा नदी के तट पर संपन्न की जाने वाली प्रमुख वैदिक शांति पूजा है। जब कुंडली में सभी ग्रह राहु और केतु के मध्य आ जाते हैं, तब वैदिक ब्राह्मणों द्वारा चांदी के नाग-नागिन जोड़े की प्रतिष्ठा, महामृत्युंजय मंत्र एवं नवग्रह आहुति से इस दोष का संपूर्ण निवारण किया जाता है। कालसर्प दोष क्या है और इसके प्रभाव? ज्योतिष शास्त्र के अनुसार, जब जन्मकुंडली में सभी सात मुख्य ग्रह (सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र और शनि) राहु और केतु के मध्य आ जाते हैं, तब 'कालसर्प योग' या 'कालसर्प दोष' का निर्माण होता है। इस दोष के कारण जातक के जीवन में मानसिक अशांति, वैवाहिक जीवन में कलह, संतान प्राप्ति में बाधा, करियर में बार-बार रुकावटें और स्वास्थ्य संबंधी समस्याएं आती हैं। उज्जैन शिप्रा नदी के पावन तट और महाकाल की छत्रछाया में इस दोष का निवारण करने से इसके सभी नकारात्मक प्रभाव समाप्त हो जाते हैं और जीवन में समृद्धि का उदय होता है। उज्जैन में पूजा का महत्व: उज्जैन को मंगल और राहु-केतु का ज्योतिषीय केंद्र माना गया है। भगवान महाकालेश्वर काल के स्वामी हैं और शिप्रा नदी पापों का शमन करने वाली है, इसलिए यहाँ की गई कालसर्प दोष पूजा का फल शीघ्र और अचूक होता है। पूजा विधि (Step-by-Step Vidhi) 1 शिप्रा स्नान व शुद्धि: यजमान पूजा से पूर्व पावन शिप्रा नदी में स्नान कर पवित्र होते हैं। 2 संकल्प: गोत्र, नाम और मनोकामना के साथ पूजा का संकल्प लिया जाता है। 3 गणेश-गौरी पूजन: सभी विघ्नों के नाश के लिए आदिदेव गणेश और माता गौरी का षोडशोपचार पूजन। 4 नवग्रह पूजन: नौ ग्रहों की शांति और अनुकूलता के लिए ध्यान व अर्घ्य अर्पण। 5 राहू-केतु एवं सर्प देव पूजन: सोने, चांदी या तांबे के नाग-नागिन के जोड़े का पूजन। 6 महाकाल रुद्र अभिषेक: शिवलिंग पर दूध, जल व शहद से अभिषेक। 7 हवन व पूर्णाहुति: सर्प सूक्त मंत्रों से यज्ञ में आहुति देना। 8 विसर्जन: नाग-नागिन के जोड़े का शिप्रा नदी में विसर्जन। आवश्यक पूजा सामग्री (Samagri List) flare स्वर्ण, रजत या तांबे के नाग-नागिन का जोड़ा (1 जोड़ा) flare काले ",
+        "bodyWordCount": 929,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/kaal-sarp-dosh-puja.html",
+        "hasOg": true,
+        "imgCount": 0,
+        "imgsWithAlt": 0,
+        "headingLevels": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "url": "http://localhost:8089/navgrah-shanti-puja.html",
+      "pageType": "other",
+      "score": 112,
+      "maxScore": 112,
+      "aiView": {
+        "title": "नवग्रह शांति पूजा उज्जैन - Navgrah Shanti Puja in Ujjain | पंडित सौरभ जी",
+        "metaDescription": "जीवन में सुख, शांति और व्यापार में आ रही बाधाओं के निवारण के लिए नवग्रह शांति पूजा की प्रामाणिक विधि, मुहूर्त और आवश्यक सामग्री। उज्जैन में वैदिक अनुष्ठान।",
+        "h1": [
+          "नवग्रह शांति पूजा"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "नवग्रह दोष क्या है और इसके प्रभाव?",
+          "उज्जैन में पूजा का महत्व:",
+          "पूजा विधि (Step-by-Step Vidhi)",
+          "आवश्यक पूजा सामग्री (Samagri List)",
+          "तत्काल पूजा बुकिंग",
+          "calendar_month शुभ पूजा मुहूर्त 2026",
+          "ऑनलाइन संकल्प पूजा सुविधा",
+          "help अक्सर पूछे जाने वाले प्रश्न (FAQ - नवग्रह शांति एवं जप पूजा उज्जैन)",
+          "auto_stories संबंधित वैदिक पूजाएं एवं अनुष्ठान (Related Vedic Pujas)",
+          "temple_hindu मंगल दोष भात पूजा",
+          "temple_hindu वास्तु शांति पूजा",
+          "temple_hindu गुरु चांडाल दोष पूजा",
+          "ऑनलाइन पूजा बुकिंग"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Navgrah Shanti Puja Ujjain | description=उज्जैन में नवग्रह शांति पूजा सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु के अनिष्ट प्रभा\n@type=BreadcrumbList\n@type=FAQPage",
+        "internalLinkCount": 15,
+        "textExcerpt": "flare ✦ वैदिक अनुष्ठान विवरण नवग्रह शांति पूजा नौ ग्रहों के अरिष्ट प्रभावों को शांत कर जीवन में सुख, शांति और सौभाग्य की प्राप्ति ✦ नवग्रह शांति पूजा (सार संक्षेप): उज्जैन में नवग्रह शांति पूजा सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु के अनिष्ट प्रभावों को शांत करने हेतु की जाती है। नवग्रह समिधा, विशिष्ट वैदिक मंत्रों और हवन के माध्यम से नवग्रहों की अनुकूलता प्राप्त होती है, जिससे जीवन के सभी क्षेत्रों में सफलता मिलती है। नवग्रह दोष क्या है और इसके प्रभाव? मानव जीवन पर नौ ग्रहों (सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु) की चाल और स्थिति का सीधा प्रभाव पड़ता है। जब कुंडली में एक या एक से अधिक ग्रह नीच, पीड़ित या शत्रु राशि में होते हैं, तो वे जातक को पारिवारिक कष्ट, आर्थिक हानि, मानसिक तनाव और रोगों से ग्रसित करते हैं। नवग्रह शांति पूजा के माध्यम से सभी नौ ग्रहों के आराध्य देवों का पूजन कर उनके बीज मंत्रों का जाप किया जाता है, जिससे ग्रहों के नकारात्मक प्रभाव शांत होते हैं और वे शुभ फल देने लगते हैं। उज्जैन में पूजा का महत्व: उज्जैन ज्योतिष शास्त्र और खगोल विज्ञान की ऐतिहासिक राजधानी रहा है। यहाँ नवग्रहों के प्राचीन सिद्ध मंदिर स्थापित हैं, जिससे यहाँ किया गया नवग्रह पूजन अत्यधिक प्रभावशाली होता है। पूजा विधि (Step-by-Step Vidhi) 1 शुद्धि व संकल्प: यजमान द्वारा नाम, गोत्र उच्चारित कर ग्रहों की अनुकूलता का संकल्प। 2 गणपति व गौरी पूजन: समस्त विघ्न-बाधाओं की शांति के लिए गणेश-गौरी पूजन। 3 कलश स्थापना: तीर्थ जलों से पूरित वरुण कलश की स्थापना। 4 नवग्रह मंडल पूजन: 9 ग्रहों की विशेष पीठ बनाकर अक्षत व पुष्पों से आह्वान व स्थापन। 5 ग्रह मंत्र जाप: प्रत्येक ग्रह के अधिष्ठाता देव के वैदिक या तांत्रिक मंत्रों का जाप। 6 नवग्रह हवन: नवग्रहों की विशेष समिधाओं (जैसे आक, पलाश, खैर, अपामार्ग) से आहुति देना। 7 आरती व दान: आरती के उपरांत प्रत्येक ग्रह से संबंधित वस्तुओं (अनाज, वस्त्र, धातु) का दान। आवश्यक पूजा सामग्री (Samagri List) flare नवग्रह मंडल वस्त्र (9 रंग के सूती कपड़े) flare 9 प्रकार के साबुत अनाज (गेहूं, चावल, मसूर, मूंग, चना, तिल आदि) flare नवग्रह समिधा (लकड़ी का पैकेट) flare जौ, काले तिल, शुद्ध घी, हवन सामग्री flare पंचामृत सामग्री (दूध, दही, ",
+        "bodyWordCount": 880,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/navgrah-shanti-puja.html",
+        "hasOg": true,
+        "imgCount": 0,
+        "imgsWithAlt": 0,
+        "headingLevels": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "url": "http://localhost:8089/index.html",
+      "pageType": "other",
+      "score": 112,
+      "maxScore": 112,
+      "aiView": {
+        "title": "पंडित सौरभ जी उज्जैन - Sourbh Pandit | Best Pandit in Ujjain for Kaal Sarp Dosh &amp; Mangal Dosh Puja",
+        "metaDescription": "उज्जैन के प्रसिद्ध वैदिक ज्योतिषाचार्य पंडित सौरभ जी (Sourbh Pandit / Saurabh Pandit) से कालसर्प दोष, मंगल दोष पूजा, नवग्रह शांति और रुद्र अभिषेक करवाएं। Ujjain's best pandit for authentic Vedic pujas. Call/WhatsApp: +91-6265066857.",
+        "h1": [
+          "आपके जीवन की हर समस्या का वैदिक समाधान Vedic Solutions for Every Life Problem"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "कष्टों और बाधाओं से मुक्ति पाएं Get Relief from Sufferings &amp; Obstacles",
+          "आपकी कुंडली आपको सबसे बेहतर जानती है Your Kundali Knows You Best",
+          "हमारी पूजा सेवाएं Our Puja Services in Ujjain",
+          "कालसर्प दोष पूजा Kaal Sarp Dosh Puja",
+          "मंगल दोष पूजा Mangal Dosh Puja",
+          "नवग्रह शांति पूजा Navgrah Shanti Puja",
+          "महामृत्युंजय जाप Mahamrityunjay Jaap",
+          "अंगारक दोष पूजा Angarak Dosh Puja",
+          "गुरु चांडाल दोष Guru Chandal Dosh Puja",
+          "रुद्राभिषेक Rudrabhishek",
+          "वैदिक वास्तु शांति Vedic Vastu Shanti",
+          "पितृ दोष पूजा Pitri Dosh Puja",
+          "ग्रहण दोष पूजा Grahan Dosh Puja",
+          "कुण्डली विश्लेषण Kundali Analysis",
+          "ऑनलाइन पूजा बुकिंग Online Puja Booking",
+          "दोष निवारण कैलकुलेटर | Astro Dosh Analyzer"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "Person",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Kaal Sarp Dosh Puja Ujjain\n@type=Service | name=Mangal Dosh Puja Ujjain\n@type=Service | name=Navgrah Shanti Puja Ujjain\n@type=Service | name=Mahamrityunjay Jaap Ujjain",
+        "internalLinkCount": 17,
+        "textExcerpt": "flare ✦ वैदिक पूजा विशेषज्ञ ✦ Vedic Ritual Specialist आपके जीवन की हर समस्या का वैदिक समाधान Vedic Solutions for Every Life Problem उज्जैन के प्रसिद्ध पंडित सौरभ जी से पूजा बुक करें Book Puja with Ujjain's Renowned Pandit Sourabh Ji पूजा बुक करें Book Puja arrow_forward सभी पूजाएं देखें View All Pujas task_alt 500+ पूजाएं संपन्न 500+ Pujas Completed history_edu 10+ वर्षों का अनुभव 10+ Years Experience thumb_up 98% संतुष्ट ग्राहक 98% Satisfied Clients flare ✦ शिव आराधना एवं रुद्राभिषेक ✦ Shiva Worship & Rudrabhishek कष्टों और बाधाओं से मुक्ति पाएं Get Relief from Sufferings & Obstacles महादेव की कृपा से जीवन में सुख, शांति और समृद्धि प्राप्त करें Attain peace, happiness, and prosperity by the grace of Lord Shiva अभी बुक करें Book Now arrow_forward और जानें Learn More local_fire_department महामृत्युंजय मंत्र जाप Mahamrityunjay Mantra Jaap auto_awesome दिव्य महादेव आशीर्वाद Divine Shiva Blessings flare ✦ जन्म कुंडली ✦ Birth Horoscope आपकी कुंडली आपको सबसे बेहतर जानती है Your Kundali Knows You Best जन्म कुंडली से जानें जीवन, करियर, विवाह और भविष्य की सटीक जानकारी Discover accurate details about your life, career, marriage, and future from your birth chart कुंडली बनवाएं Get Kundali arrow_forward परामर्श लें Get Consultation local_fire_department हमारी पूजा सेवाएं Our Puja Services in Ujjain हर शुभ अवसर के लिए तैयार हमारे प्रामाणिक वैदिक अनुष्ठानों की श्रृंखला देखें। Explore our range of authentic Vedic rituals prepared for every auspicious occasion. मुख्य सेवा Featured Service कालसर्प दोष पूजा Kaal Sarp Dosh Puja Kaal Sarp Dosh Puja कालसर्प दोष के नकारात्मक प्रभावों को दूर कर जीवन में सुख, शांति और बार-बार आने वाली बाधाओं से मुक्ति दिलाती है। Mitigates the negative impacts of Kaal Sarp Dosh, bringing happiness, peace, and relief from recurring obstacles in life. विवरण देखें View Details अभी बुक करें Book Now मुख्य सेवा Featured Service मंगल दोष पूजा Mangal Dosh Puja Mangal Dosh Puja कुंडली में मंगल दोष के प्रभाव को शांत कर विवाह में आ रही बाधाओं, वैवाहिक विलंब और दांपत्य",
+        "bodyWordCount": 3318,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/",
+        "hasOg": true,
+        "imgCount": 27,
+        "imgsWithAlt": 27,
+        "headingLevels": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "url": "http://localhost:8089/mangal-dosh-puja.html",
+      "pageType": "other",
+      "score": 112,
+      "maxScore": 112,
+      "aiView": {
+        "title": "मंगल दोष निवारण भात पूजा उज्जैन - Mangal Dosh Bhat Puja Ujjain | पंडित सौरभ जी",
+        "metaDescription": "उज्जैन के प्रसिद्ध मंगलनाथ मंदिर में मंगल दोष भात पूजा की शास्त्रीय विधि, शुभ मुहूर्त व सामग्री। पंडित सौरभ जी से परामर्श कर करवाएं मंगल शांति पूजा।",
+        "h1": [
+          "मंगल दोष भात पूजा"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "मंगल दोष क्या है और इसके प्रभाव?",
+          "उज्जैन में पूजा का महत्व:",
+          "पूजा विधि (Step-by-Step Vidhi)",
+          "आवश्यक पूजा सामग्री (Samagri List)",
+          "तत्काल पूजा बुकिंग",
+          "calendar_month शुभ पूजा मुहूर्त 2026",
+          "ऑनलाइन संकल्प पूजा सुविधा",
+          "help अक्सर पूछे जाने वाले प्रश्न (FAQ - मंगल दोष भात पूजा उज्जैन)",
+          "auto_stories संबंधित वैदिक पूजाएं एवं अनुष्ठान (Related Vedic Pujas)",
+          "temple_hindu अंगारक दोष पूजा",
+          "temple_hindu कालसर्प दोष पूजा",
+          "temple_hindu नवग्रह शांति पूजा",
+          "ऑनलाइन पूजा बुकिंग"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Mangal Dosh Puja Ujjain | description=उज्जैन स्थित प्राचीन मंगलनाथ मंदिर को मत्स्य पुराण के अनुसार मंगल ग्रह का जन्मस्थान माना जाता है। यह\n@type=BreadcrumbList\n@type=FAQPage",
+        "internalLinkCount": 15,
+        "textExcerpt": "flare ✦ वैदिक अनुष्ठान विवरण मंगल दोष भात पूजा विश्व के एकमात्र मंगल जन्मस्थान मंगलनाथ मंदिर, उज्जैन में मंगल दोष निवारण भात पूजा ✦ मंगल दोष निवारण पूजा (सार संक्षेप): उज्जैन स्थित प्राचीन मंगलनाथ मंदिर को मत्स्य पुराण के अनुसार मंगल ग्रह का जन्मस्थान माना जाता है। यहाँ शिवलिंग पर की जाने वाली विशेष वैदिक 'भात पूजा' (चावल पूजा) से कुंडली का प्रबल मांगलिक दोष, विवाह में बाधा, वैवाहिक कलह और रक्त संबंधी विकार पूर्णतः शांत होते हैं। मंगल दोष क्या है और इसके प्रभाव? कुंडली में जब मंगल ग्रह प्रथम, चतुर्थ, सप्तम, अष्टम या द्वादश भाव में स्थित होता है, तो 'मंगल दोष' (जिसे मांगलिक दोष भी कहते हैं) का निर्माण होता है। इस दोष के कारण जातक के विवाह में अत्यधिक विलंब होता है, वैवाहिक जीवन में कलह, तलाक या जीवनसाथी के स्वास्थ्य में भारी समस्याएं आती हैं। इसके अतिरिक्त जातक में उग्रता, क्रोध और रक्त संबंधी विकार देखे जाते हैं। उज्जैन के अति प्राचीन मंगलनाथ मंदिर में होने वाली भात (पके हुए चावल) पूजा के माध्यम से मंगल देव की तपन को शांत किया जाता है जिससे मांगलिक दोष के कुप्रभाव समाप्त होते हैं। उज्जैन में पूजा का महत्व: उज्जैन का मंगलनाथ मंदिर संपूर्ण ब्रह्मांड में मंगल देव का जन्मस्थान माना जाता है। यहाँ पर कर्क रेखा ठीक शिवलिंग के ऊपर से गुजरती है, जिससे यहाँ की भौगोलिक और ब्रह्मांडीय ऊर्जा मंगल शांति के लिए विश्व में सर्वश्रेष्ठ मानी गई है। पूजा विधि (Step-by-Step Vidhi) 1 मंगलनाथ आगमन व संकल्प: मंगल देव के गर्भगृह में मंगल शांति का संकल्प। 2 गणपति व कलश पूजन: मंगल कलश की स्थापना व षोडशोपचार पूजन। 3 शिवलिंग अभिषेक: पंचामृत व जलाभिषेक द्वारा शुद्धिकरण। 4 भात पूजन (प्रमुख चरण): पके हुए भात (चावल) से शिवलिंग को पूरी तरह ढककर श्रृंगार करना। 5 दही-शक्कर लेपन: भात पर दही व बूरा (शक्कर) का लेप करना (ठंडक प्रदान करने हेतु)। 6 आरती व मंगल स्तोत्र: आरती कर मंगल देव से आशीर्वाद मांगना। 7 विसर्जन: पूजा के उपरांत भात का शास्त्रीय नियमों से विसर्जन। आवश्यक पूजा सामग्री (Samagri List) flare पके हुए शुद्ध बासमती चावल (भात पूजा हेतु) flare ताजा दही, पीसी हुई शक्कर या बूरा flare लाल चंदन, कुमकुम, सिंदूर, गुलाल, हल्दी flare लाल कनेर के पुष्प, गुलाब की माला, दूर्वा flare लाल वस्त्र (भगवान के आसन ",
+        "bodyWordCount": 934,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/mangal-dosh-puja.html",
+        "hasOg": true,
+        "imgCount": 0,
+        "imgsWithAlt": 0,
+        "headingLevels": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    }
+  ],
+  "pageAudits": [
+    {
+      "url": "http://localhost:8089/",
+      "score": 112,
+      "maxScore": 112,
+      "summary": "Strong for AI agents. Improve a few weak signals to harden performance.",
+      "checks": [
+        {
+          "id": "title",
+          "label": "Clear page title",
+          "passed": true,
+          "points": 10,
+          "details": "Found title (102 chars)."
+        },
+        {
+          "id": "meta-description",
+          "label": "Meta description",
+          "passed": true,
+          "points": 10,
+          "details": "Found description (232 chars)."
+        },
+        {
+          "id": "canonical",
+          "label": "Canonical URL",
+          "passed": true,
+          "points": 8,
+          "details": "Canonical: https://mangaldoshpuja.co.in/"
+        },
+        {
+          "id": "h1",
+          "label": "Single H1 heading",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 h1 tag(s)."
+        },
+        {
+          "id": "schema",
+          "label": "Structured data present",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 JSON-LD block(s)."
+        },
+        {
+          "id": "schema-types",
+          "label": "Schema types identified",
+          "passed": true,
+          "points": 8,
+          "details": "Types: LocalBusiness, Person, FAQPage"
+        },
+        {
+          "id": "og",
+          "label": "Open Graph basics",
+          "passed": true,
+          "points": 8,
+          "details": "og:title and og:description found."
+        },
+        {
+          "id": "internal-links",
+          "label": "Internal linking",
+          "passed": true,
+          "points": 10,
+          "details": "Found 17 internal links."
+        },
+        {
+          "id": "image-alt",
+          "label": "Image alt coverage",
+          "passed": true,
+          "points": 8,
+          "details": "27/27 images include alt text."
+        },
+        {
+          "id": "text-depth",
+          "label": "Readable content depth",
+          "passed": true,
+          "points": 12,
+          "details": "Estimated 3318 words in body text."
+        },
+        {
+          "id": "indexability",
+          "label": "Indexable for discovery",
+          "passed": true,
+          "points": 10,
+          "details": "No noindex directive found."
+        },
+        {
+          "id": "ai-meta-tags",
+          "label": "AI-accessible meta tags",
+          "passed": true,
+          "points": 6,
+          "details": "No restrictive AI meta tags."
+        },
+        {
+          "id": "heading-hierarchy",
+          "label": "Content structure",
+          "passed": true,
+          "points": 6,
+          "details": "Clean heading structure (3 levels) — easy for AI agents to chunk and cite."
+        }
+      ],
+      "aiView": {
+        "title": "पंडित सौरभ जी उज्जैन - Sourbh Pandit | Best Pandit in Ujjain for Kaal Sarp Dosh &amp; Mangal Dosh Puja",
+        "metaDescription": "उज्जैन के प्रसिद्ध वैदिक ज्योतिषाचार्य पंडित सौरभ जी (Sourbh Pandit / Saurabh Pandit) से कालसर्प दोष, मंगल दोष पूजा, नवग्रह शांति और रुद्र अभिषेक करवाएं। Ujjain's best pandit for authentic Vedic pujas. Call/WhatsApp: +91-6265066857.",
+        "h1": [
+          "आपके जीवन की हर समस्या का वैदिक समाधान Vedic Solutions for Every Life Problem"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "कष्टों और बाधाओं से मुक्ति पाएं Get Relief from Sufferings &amp; Obstacles",
+          "आपकी कुंडली आपको सबसे बेहतर जानती है Your Kundali Knows You Best",
+          "हमारी पूजा सेवाएं Our Puja Services in Ujjain",
+          "कालसर्प दोष पूजा Kaal Sarp Dosh Puja",
+          "मंगल दोष पूजा Mangal Dosh Puja",
+          "नवग्रह शांति पूजा Navgrah Shanti Puja",
+          "महामृत्युंजय जाप Mahamrityunjay Jaap",
+          "अंगारक दोष पूजा Angarak Dosh Puja",
+          "गुरु चांडाल दोष Guru Chandal Dosh Puja",
+          "रुद्राभिषेक Rudrabhishek",
+          "वैदिक वास्तु शांति Vedic Vastu Shanti",
+          "पितृ दोष पूजा Pitri Dosh Puja",
+          "ग्रहण दोष पूजा Grahan Dosh Puja",
+          "कुण्डली विश्लेषण Kundali Analysis",
+          "ऑनलाइन पूजा बुकिंग Online Puja Booking",
+          "दोष निवारण कैलकुलेटर | Astro Dosh Analyzer"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "Person",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Kaal Sarp Dosh Puja Ujjain\n@type=Service | name=Mangal Dosh Puja Ujjain\n@type=Service | name=Navgrah Shanti Puja Ujjain\n@type=Service | name=Mahamrityunjay Jaap Ujjain",
+        "internalLinkCount": 17,
+        "textExcerpt": "flare ✦ वैदिक पूजा विशेषज्ञ ✦ Vedic Ritual Specialist आपके जीवन की हर समस्या का वैदिक समाधान Vedic Solutions for Every Life Problem उज्जैन के प्रसिद्ध पंडित सौरभ जी से पूजा बुक करें Book Puja with Ujjain's Renowned Pandit Sourabh Ji पूजा बुक करें Book Puja arrow_forward सभी पूजाएं देखें View All Pujas task_alt 500+ पूजाएं संपन्न 500+ Pujas Completed history_edu 10+ वर्षों का अनुभव 10+ Years Experience thumb_up 98% संतुष्ट ग्राहक 98% Satisfied Clients flare ✦ शिव आराधना एवं रुद्राभिषेक ✦ Shiva Worship & Rudrabhishek कष्टों और बाधाओं से मुक्ति पाएं Get Relief from Sufferings & Obstacles महादेव की कृपा से जीवन में सुख, शांति और समृद्धि प्राप्त करें Attain peace, happiness, and prosperity by the grace of Lord Shiva अभी बुक करें Book Now arrow_forward और जानें Learn More local_fire_department महामृत्युंजय मंत्र जाप Mahamrityunjay Mantra Jaap auto_awesome दिव्य महादेव आशीर्वाद Divine Shiva Blessings flare ✦ जन्म कुंडली ✦ Birth Horoscope आपकी कुंडली आपको सबसे बेहतर जानती है Your Kundali Knows You Best जन्म कुंडली से जानें जीवन, करियर, विवाह और भविष्य की सटीक जानकारी Discover accurate details about your life, career, marriage, and future from your birth chart कुंडली बनवाएं Get Kundali arrow_forward परामर्श लें Get Consultation local_fire_department हमारी पूजा सेवाएं Our Puja Services in Ujjain हर शुभ अवसर के लिए तैयार हमारे प्रामाणिक वैदिक अनुष्ठानों की श्रृंखला देखें। Explore our range of authentic Vedic rituals prepared for every auspicious occasion. मुख्य सेवा Featured Service कालसर्प दोष पूजा Kaal Sarp Dosh Puja Kaal Sarp Dosh Puja कालसर्प दोष के नकारात्मक प्रभावों को दूर कर जीवन में सुख, शांति और बार-बार आने वाली बाधाओं से मुक्ति दिलाती है। Mitigates the negative impacts of Kaal Sarp Dosh, bringing happiness, peace, and relief from recurring obstacles in life. विवरण देखें View Details अभी बुक करें Book Now मुख्य सेवा Featured Service मंगल दोष पूजा Mangal Dosh Puja Mangal Dosh Puja कुंडली में मंगल दोष के प्रभाव को शांत कर विवाह में आ रही बाधाओं, वैवाहिक विलंब और दांपत्य",
+        "bodyWordCount": 3318,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/",
+        "hasOg": true,
+        "imgCount": 27,
+        "imgsWithAlt": 27,
+        "headingLevels": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "pageType": "home"
+    },
+    {
+      "url": "http://localhost:8089/kaal-sarp-dosh-puja.html",
+      "score": 112,
+      "maxScore": 112,
+      "summary": "Strong for AI agents. Improve a few weak signals to harden performance.",
+      "checks": [
+        {
+          "id": "title",
+          "label": "Clear page title",
+          "passed": true,
+          "points": 10,
+          "details": "Found title (78 chars)."
+        },
+        {
+          "id": "meta-description",
+          "label": "Meta description",
+          "passed": true,
+          "points": 10,
+          "details": "Found description (155 chars)."
+        },
+        {
+          "id": "canonical",
+          "label": "Canonical URL",
+          "passed": true,
+          "points": 8,
+          "details": "Canonical: https://mangaldoshpuja.co.in/kaal-sarp-dosh-puja.html"
+        },
+        {
+          "id": "h1",
+          "label": "Single H1 heading",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 h1 tag(s)."
+        },
+        {
+          "id": "schema",
+          "label": "Structured data present",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 JSON-LD block(s)."
+        },
+        {
+          "id": "schema-types",
+          "label": "Schema types identified",
+          "passed": true,
+          "points": 8,
+          "details": "Types: LocalBusiness, BreadcrumbList, FAQPage"
+        },
+        {
+          "id": "og",
+          "label": "Open Graph basics",
+          "passed": true,
+          "points": 8,
+          "details": "og:title and og:description found."
+        },
+        {
+          "id": "internal-links",
+          "label": "Internal linking",
+          "passed": true,
+          "points": 10,
+          "details": "Found 15 internal links."
+        },
+        {
+          "id": "image-alt",
+          "label": "Image alt coverage",
+          "passed": true,
+          "points": 8,
+          "details": "No images on page."
+        },
+        {
+          "id": "text-depth",
+          "label": "Readable content depth",
+          "passed": true,
+          "points": 12,
+          "details": "Estimated 929 words in body text."
+        },
+        {
+          "id": "indexability",
+          "label": "Indexable for discovery",
+          "passed": true,
+          "points": 10,
+          "details": "No noindex directive found."
+        },
+        {
+          "id": "ai-meta-tags",
+          "label": "AI-accessible meta tags",
+          "passed": true,
+          "points": 6,
+          "details": "No restrictive AI meta tags."
+        },
+        {
+          "id": "heading-hierarchy",
+          "label": "Content structure",
+          "passed": true,
+          "points": 6,
+          "details": "Clean heading structure (3 levels) — easy for AI agents to chunk and cite."
+        }
+      ],
+      "aiView": {
+        "title": "कालसर्प दोष निवारण पूजा उज्जैन - Kaal Sarp Dosh Puja in Ujjain | पंडित सौरभ जी",
+        "metaDescription": "उज्जैन में कालसर्प दोष पूजा की प्रामाणिक विधि, शुभ मुहूर्त व आवश्यक सामग्री। पंडित सौरभ जी द्वारा शिप्रा नदी के पावन तट पर शास्त्रीय विधि से पूजा अनुष्ठान।",
+        "h1": [
+          "कालसर्प दोष निवारण पूजा"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "कालसर्प दोष क्या है और इसके प्रभाव?",
+          "उज्जैन में पूजा का महत्व:",
+          "पूजा विधि (Step-by-Step Vidhi)",
+          "आवश्यक पूजा सामग्री (Samagri List)",
+          "तत्काल पूजा बुकिंग",
+          "calendar_month शुभ पूजा मुहूर्त 2026",
+          "ऑनलाइन संकल्प पूजा सुविधा",
+          "help अक्सर पूछे जाने वाले प्रश्न (FAQ - कालसर्प दोष निवारण पूजा उज्जैन)",
+          "auto_stories संबंधित वैदिक पूजाएं एवं अनुष्ठान (Related Vedic Pujas)",
+          "temple_hindu महामृत्युंजय जाप",
+          "temple_hindu रुद्राभिषेक पूजा",
+          "temple_hindu मंगल दोष भात पूजा",
+          "ऑनलाइन पूजा बुकिंग"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Kaal Sarp Dosh Puja Ujjain | description=उज्जैन में कालसर्प दोष पूजा महाकालेश्वर मंदिर व पावन शिप्रा नदी के तट पर संपन्न की जाने वाली प्रमुख \n@type=BreadcrumbList\n@type=FAQPage",
+        "internalLinkCount": 15,
+        "textExcerpt": "flare ✦ वैदिक अनुष्ठान विवरण कालसर्प दोष निवारण पूजा महाकाल की पावन नगरी उज्जैन में शास्त्रों में वर्णित विधि से राहु-केतु दोष का निवारण ✦ कालसर्प दोष निवारण पूजा (सार संक्षेप): उज्जैन में कालसर्प दोष पूजा महाकालेश्वर मंदिर व पावन शिप्रा नदी के तट पर संपन्न की जाने वाली प्रमुख वैदिक शांति पूजा है। जब कुंडली में सभी ग्रह राहु और केतु के मध्य आ जाते हैं, तब वैदिक ब्राह्मणों द्वारा चांदी के नाग-नागिन जोड़े की प्रतिष्ठा, महामृत्युंजय मंत्र एवं नवग्रह आहुति से इस दोष का संपूर्ण निवारण किया जाता है। कालसर्प दोष क्या है और इसके प्रभाव? ज्योतिष शास्त्र के अनुसार, जब जन्मकुंडली में सभी सात मुख्य ग्रह (सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र और शनि) राहु और केतु के मध्य आ जाते हैं, तब 'कालसर्प योग' या 'कालसर्प दोष' का निर्माण होता है। इस दोष के कारण जातक के जीवन में मानसिक अशांति, वैवाहिक जीवन में कलह, संतान प्राप्ति में बाधा, करियर में बार-बार रुकावटें और स्वास्थ्य संबंधी समस्याएं आती हैं। उज्जैन शिप्रा नदी के पावन तट और महाकाल की छत्रछाया में इस दोष का निवारण करने से इसके सभी नकारात्मक प्रभाव समाप्त हो जाते हैं और जीवन में समृद्धि का उदय होता है। उज्जैन में पूजा का महत्व: उज्जैन को मंगल और राहु-केतु का ज्योतिषीय केंद्र माना गया है। भगवान महाकालेश्वर काल के स्वामी हैं और शिप्रा नदी पापों का शमन करने वाली है, इसलिए यहाँ की गई कालसर्प दोष पूजा का फल शीघ्र और अचूक होता है। पूजा विधि (Step-by-Step Vidhi) 1 शिप्रा स्नान व शुद्धि: यजमान पूजा से पूर्व पावन शिप्रा नदी में स्नान कर पवित्र होते हैं। 2 संकल्प: गोत्र, नाम और मनोकामना के साथ पूजा का संकल्प लिया जाता है। 3 गणेश-गौरी पूजन: सभी विघ्नों के नाश के लिए आदिदेव गणेश और माता गौरी का षोडशोपचार पूजन। 4 नवग्रह पूजन: नौ ग्रहों की शांति और अनुकूलता के लिए ध्यान व अर्घ्य अर्पण। 5 राहू-केतु एवं सर्प देव पूजन: सोने, चांदी या तांबे के नाग-नागिन के जोड़े का पूजन। 6 महाकाल रुद्र अभिषेक: शिवलिंग पर दूध, जल व शहद से अभिषेक। 7 हवन व पूर्णाहुति: सर्प सूक्त मंत्रों से यज्ञ में आहुति देना। 8 विसर्जन: नाग-नागिन के जोड़े का शिप्रा नदी में विसर्जन। आवश्यक पूजा सामग्री (Samagri List) flare स्वर्ण, रजत या तांबे के नाग-नागिन का जोड़ा (1 जोड़ा) flare काले ",
+        "bodyWordCount": 929,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/kaal-sarp-dosh-puja.html",
+        "hasOg": true,
+        "imgCount": 0,
+        "imgsWithAlt": 0,
+        "headingLevels": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "pageType": "other"
+    },
+    {
+      "url": "http://localhost:8089/navgrah-shanti-puja.html",
+      "score": 112,
+      "maxScore": 112,
+      "summary": "Strong for AI agents. Improve a few weak signals to harden performance.",
+      "checks": [
+        {
+          "id": "title",
+          "label": "Clear page title",
+          "passed": true,
+          "points": 10,
+          "details": "Found title (72 chars)."
+        },
+        {
+          "id": "meta-description",
+          "label": "Meta description",
+          "passed": true,
+          "points": 10,
+          "details": "Found description (155 chars)."
+        },
+        {
+          "id": "canonical",
+          "label": "Canonical URL",
+          "passed": true,
+          "points": 8,
+          "details": "Canonical: https://mangaldoshpuja.co.in/navgrah-shanti-puja.html"
+        },
+        {
+          "id": "h1",
+          "label": "Single H1 heading",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 h1 tag(s)."
+        },
+        {
+          "id": "schema",
+          "label": "Structured data present",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 JSON-LD block(s)."
+        },
+        {
+          "id": "schema-types",
+          "label": "Schema types identified",
+          "passed": true,
+          "points": 8,
+          "details": "Types: LocalBusiness, BreadcrumbList, FAQPage"
+        },
+        {
+          "id": "og",
+          "label": "Open Graph basics",
+          "passed": true,
+          "points": 8,
+          "details": "og:title and og:description found."
+        },
+        {
+          "id": "internal-links",
+          "label": "Internal linking",
+          "passed": true,
+          "points": 10,
+          "details": "Found 15 internal links."
+        },
+        {
+          "id": "image-alt",
+          "label": "Image alt coverage",
+          "passed": true,
+          "points": 8,
+          "details": "No images on page."
+        },
+        {
+          "id": "text-depth",
+          "label": "Readable content depth",
+          "passed": true,
+          "points": 12,
+          "details": "Estimated 880 words in body text."
+        },
+        {
+          "id": "indexability",
+          "label": "Indexable for discovery",
+          "passed": true,
+          "points": 10,
+          "details": "No noindex directive found."
+        },
+        {
+          "id": "ai-meta-tags",
+          "label": "AI-accessible meta tags",
+          "passed": true,
+          "points": 6,
+          "details": "No restrictive AI meta tags."
+        },
+        {
+          "id": "heading-hierarchy",
+          "label": "Content structure",
+          "passed": true,
+          "points": 6,
+          "details": "Clean heading structure (3 levels) — easy for AI agents to chunk and cite."
+        }
+      ],
+      "aiView": {
+        "title": "नवग्रह शांति पूजा उज्जैन - Navgrah Shanti Puja in Ujjain | पंडित सौरभ जी",
+        "metaDescription": "जीवन में सुख, शांति और व्यापार में आ रही बाधाओं के निवारण के लिए नवग्रह शांति पूजा की प्रामाणिक विधि, मुहूर्त और आवश्यक सामग्री। उज्जैन में वैदिक अनुष्ठान।",
+        "h1": [
+          "नवग्रह शांति पूजा"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "नवग्रह दोष क्या है और इसके प्रभाव?",
+          "उज्जैन में पूजा का महत्व:",
+          "पूजा विधि (Step-by-Step Vidhi)",
+          "आवश्यक पूजा सामग्री (Samagri List)",
+          "तत्काल पूजा बुकिंग",
+          "calendar_month शुभ पूजा मुहूर्त 2026",
+          "ऑनलाइन संकल्प पूजा सुविधा",
+          "help अक्सर पूछे जाने वाले प्रश्न (FAQ - नवग्रह शांति एवं जप पूजा उज्जैन)",
+          "auto_stories संबंधित वैदिक पूजाएं एवं अनुष्ठान (Related Vedic Pujas)",
+          "temple_hindu मंगल दोष भात पूजा",
+          "temple_hindu वास्तु शांति पूजा",
+          "temple_hindu गुरु चांडाल दोष पूजा",
+          "ऑनलाइन पूजा बुकिंग"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Navgrah Shanti Puja Ujjain | description=उज्जैन में नवग्रह शांति पूजा सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु के अनिष्ट प्रभा\n@type=BreadcrumbList\n@type=FAQPage",
+        "internalLinkCount": 15,
+        "textExcerpt": "flare ✦ वैदिक अनुष्ठान विवरण नवग्रह शांति पूजा नौ ग्रहों के अरिष्ट प्रभावों को शांत कर जीवन में सुख, शांति और सौभाग्य की प्राप्ति ✦ नवग्रह शांति पूजा (सार संक्षेप): उज्जैन में नवग्रह शांति पूजा सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु के अनिष्ट प्रभावों को शांत करने हेतु की जाती है। नवग्रह समिधा, विशिष्ट वैदिक मंत्रों और हवन के माध्यम से नवग्रहों की अनुकूलता प्राप्त होती है, जिससे जीवन के सभी क्षेत्रों में सफलता मिलती है। नवग्रह दोष क्या है और इसके प्रभाव? मानव जीवन पर नौ ग्रहों (सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि, राहु और केतु) की चाल और स्थिति का सीधा प्रभाव पड़ता है। जब कुंडली में एक या एक से अधिक ग्रह नीच, पीड़ित या शत्रु राशि में होते हैं, तो वे जातक को पारिवारिक कष्ट, आर्थिक हानि, मानसिक तनाव और रोगों से ग्रसित करते हैं। नवग्रह शांति पूजा के माध्यम से सभी नौ ग्रहों के आराध्य देवों का पूजन कर उनके बीज मंत्रों का जाप किया जाता है, जिससे ग्रहों के नकारात्मक प्रभाव शांत होते हैं और वे शुभ फल देने लगते हैं। उज्जैन में पूजा का महत्व: उज्जैन ज्योतिष शास्त्र और खगोल विज्ञान की ऐतिहासिक राजधानी रहा है। यहाँ नवग्रहों के प्राचीन सिद्ध मंदिर स्थापित हैं, जिससे यहाँ किया गया नवग्रह पूजन अत्यधिक प्रभावशाली होता है। पूजा विधि (Step-by-Step Vidhi) 1 शुद्धि व संकल्प: यजमान द्वारा नाम, गोत्र उच्चारित कर ग्रहों की अनुकूलता का संकल्प। 2 गणपति व गौरी पूजन: समस्त विघ्न-बाधाओं की शांति के लिए गणेश-गौरी पूजन। 3 कलश स्थापना: तीर्थ जलों से पूरित वरुण कलश की स्थापना। 4 नवग्रह मंडल पूजन: 9 ग्रहों की विशेष पीठ बनाकर अक्षत व पुष्पों से आह्वान व स्थापन। 5 ग्रह मंत्र जाप: प्रत्येक ग्रह के अधिष्ठाता देव के वैदिक या तांत्रिक मंत्रों का जाप। 6 नवग्रह हवन: नवग्रहों की विशेष समिधाओं (जैसे आक, पलाश, खैर, अपामार्ग) से आहुति देना। 7 आरती व दान: आरती के उपरांत प्रत्येक ग्रह से संबंधित वस्तुओं (अनाज, वस्त्र, धातु) का दान। आवश्यक पूजा सामग्री (Samagri List) flare नवग्रह मंडल वस्त्र (9 रंग के सूती कपड़े) flare 9 प्रकार के साबुत अनाज (गेहूं, चावल, मसूर, मूंग, चना, तिल आदि) flare नवग्रह समिधा (लकड़ी का पैकेट) flare जौ, काले तिल, शुद्ध घी, हवन सामग्री flare पंचामृत सामग्री (दूध, दही, ",
+        "bodyWordCount": 880,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/navgrah-shanti-puja.html",
+        "hasOg": true,
+        "imgCount": 0,
+        "imgsWithAlt": 0,
+        "headingLevels": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "pageType": "other"
+    },
+    {
+      "url": "http://localhost:8089/index.html",
+      "score": 112,
+      "maxScore": 112,
+      "summary": "Strong for AI agents. Improve a few weak signals to harden performance.",
+      "checks": [
+        {
+          "id": "title",
+          "label": "Clear page title",
+          "passed": true,
+          "points": 10,
+          "details": "Found title (102 chars)."
+        },
+        {
+          "id": "meta-description",
+          "label": "Meta description",
+          "passed": true,
+          "points": 10,
+          "details": "Found description (232 chars)."
+        },
+        {
+          "id": "canonical",
+          "label": "Canonical URL",
+          "passed": true,
+          "points": 8,
+          "details": "Canonical: https://mangaldoshpuja.co.in/"
+        },
+        {
+          "id": "h1",
+          "label": "Single H1 heading",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 h1 tag(s)."
+        },
+        {
+          "id": "schema",
+          "label": "Structured data present",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 JSON-LD block(s)."
+        },
+        {
+          "id": "schema-types",
+          "label": "Schema types identified",
+          "passed": true,
+          "points": 8,
+          "details": "Types: LocalBusiness, Person, FAQPage"
+        },
+        {
+          "id": "og",
+          "label": "Open Graph basics",
+          "passed": true,
+          "points": 8,
+          "details": "og:title and og:description found."
+        },
+        {
+          "id": "internal-links",
+          "label": "Internal linking",
+          "passed": true,
+          "points": 10,
+          "details": "Found 17 internal links."
+        },
+        {
+          "id": "image-alt",
+          "label": "Image alt coverage",
+          "passed": true,
+          "points": 8,
+          "details": "27/27 images include alt text."
+        },
+        {
+          "id": "text-depth",
+          "label": "Readable content depth",
+          "passed": true,
+          "points": 12,
+          "details": "Estimated 3318 words in body text."
+        },
+        {
+          "id": "indexability",
+          "label": "Indexable for discovery",
+          "passed": true,
+          "points": 10,
+          "details": "No noindex directive found."
+        },
+        {
+          "id": "ai-meta-tags",
+          "label": "AI-accessible meta tags",
+          "passed": true,
+          "points": 6,
+          "details": "No restrictive AI meta tags."
+        },
+        {
+          "id": "heading-hierarchy",
+          "label": "Content structure",
+          "passed": true,
+          "points": 6,
+          "details": "Clean heading structure (3 levels) — easy for AI agents to chunk and cite."
+        }
+      ],
+      "aiView": {
+        "title": "पंडित सौरभ जी उज्जैन - Sourbh Pandit | Best Pandit in Ujjain for Kaal Sarp Dosh &amp; Mangal Dosh Puja",
+        "metaDescription": "उज्जैन के प्रसिद्ध वैदिक ज्योतिषाचार्य पंडित सौरभ जी (Sourbh Pandit / Saurabh Pandit) से कालसर्प दोष, मंगल दोष पूजा, नवग्रह शांति और रुद्र अभिषेक करवाएं। Ujjain's best pandit for authentic Vedic pujas. Call/WhatsApp: +91-6265066857.",
+        "h1": [
+          "आपके जीवन की हर समस्या का वैदिक समाधान Vedic Solutions for Every Life Problem"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "कष्टों और बाधाओं से मुक्ति पाएं Get Relief from Sufferings &amp; Obstacles",
+          "आपकी कुंडली आपको सबसे बेहतर जानती है Your Kundali Knows You Best",
+          "हमारी पूजा सेवाएं Our Puja Services in Ujjain",
+          "कालसर्प दोष पूजा Kaal Sarp Dosh Puja",
+          "मंगल दोष पूजा Mangal Dosh Puja",
+          "नवग्रह शांति पूजा Navgrah Shanti Puja",
+          "महामृत्युंजय जाप Mahamrityunjay Jaap",
+          "अंगारक दोष पूजा Angarak Dosh Puja",
+          "गुरु चांडाल दोष Guru Chandal Dosh Puja",
+          "रुद्राभिषेक Rudrabhishek",
+          "वैदिक वास्तु शांति Vedic Vastu Shanti",
+          "पितृ दोष पूजा Pitri Dosh Puja",
+          "ग्रहण दोष पूजा Grahan Dosh Puja",
+          "कुण्डली विश्लेषण Kundali Analysis",
+          "ऑनलाइन पूजा बुकिंग Online Puja Booking",
+          "दोष निवारण कैलकुलेटर | Astro Dosh Analyzer"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "Person",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Kaal Sarp Dosh Puja Ujjain\n@type=Service | name=Mangal Dosh Puja Ujjain\n@type=Service | name=Navgrah Shanti Puja Ujjain\n@type=Service | name=Mahamrityunjay Jaap Ujjain",
+        "internalLinkCount": 17,
+        "textExcerpt": "flare ✦ वैदिक पूजा विशेषज्ञ ✦ Vedic Ritual Specialist आपके जीवन की हर समस्या का वैदिक समाधान Vedic Solutions for Every Life Problem उज्जैन के प्रसिद्ध पंडित सौरभ जी से पूजा बुक करें Book Puja with Ujjain's Renowned Pandit Sourabh Ji पूजा बुक करें Book Puja arrow_forward सभी पूजाएं देखें View All Pujas task_alt 500+ पूजाएं संपन्न 500+ Pujas Completed history_edu 10+ वर्षों का अनुभव 10+ Years Experience thumb_up 98% संतुष्ट ग्राहक 98% Satisfied Clients flare ✦ शिव आराधना एवं रुद्राभिषेक ✦ Shiva Worship & Rudrabhishek कष्टों और बाधाओं से मुक्ति पाएं Get Relief from Sufferings & Obstacles महादेव की कृपा से जीवन में सुख, शांति और समृद्धि प्राप्त करें Attain peace, happiness, and prosperity by the grace of Lord Shiva अभी बुक करें Book Now arrow_forward और जानें Learn More local_fire_department महामृत्युंजय मंत्र जाप Mahamrityunjay Mantra Jaap auto_awesome दिव्य महादेव आशीर्वाद Divine Shiva Blessings flare ✦ जन्म कुंडली ✦ Birth Horoscope आपकी कुंडली आपको सबसे बेहतर जानती है Your Kundali Knows You Best जन्म कुंडली से जानें जीवन, करियर, विवाह और भविष्य की सटीक जानकारी Discover accurate details about your life, career, marriage, and future from your birth chart कुंडली बनवाएं Get Kundali arrow_forward परामर्श लें Get Consultation local_fire_department हमारी पूजा सेवाएं Our Puja Services in Ujjain हर शुभ अवसर के लिए तैयार हमारे प्रामाणिक वैदिक अनुष्ठानों की श्रृंखला देखें। Explore our range of authentic Vedic rituals prepared for every auspicious occasion. मुख्य सेवा Featured Service कालसर्प दोष पूजा Kaal Sarp Dosh Puja Kaal Sarp Dosh Puja कालसर्प दोष के नकारात्मक प्रभावों को दूर कर जीवन में सुख, शांति और बार-बार आने वाली बाधाओं से मुक्ति दिलाती है। Mitigates the negative impacts of Kaal Sarp Dosh, bringing happiness, peace, and relief from recurring obstacles in life. विवरण देखें View Details अभी बुक करें Book Now मुख्य सेवा Featured Service मंगल दोष पूजा Mangal Dosh Puja Mangal Dosh Puja कुंडली में मंगल दोष के प्रभाव को शांत कर विवाह में आ रही बाधाओं, वैवाहिक विलंब और दांपत्य",
+        "bodyWordCount": 3318,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/",
+        "hasOg": true,
+        "imgCount": 27,
+        "imgsWithAlt": 27,
+        "headingLevels": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "pageType": "other"
+    },
+    {
+      "url": "http://localhost:8089/mangal-dosh-puja.html",
+      "score": 112,
+      "maxScore": 112,
+      "summary": "Strong for AI agents. Improve a few weak signals to harden performance.",
+      "checks": [
+        {
+          "id": "title",
+          "label": "Clear page title",
+          "passed": true,
+          "points": 10,
+          "details": "Found title (78 chars)."
+        },
+        {
+          "id": "meta-description",
+          "label": "Meta description",
+          "passed": true,
+          "points": 10,
+          "details": "Found description (148 chars)."
+        },
+        {
+          "id": "canonical",
+          "label": "Canonical URL",
+          "passed": true,
+          "points": 8,
+          "details": "Canonical: https://mangaldoshpuja.co.in/mangal-dosh-puja.html"
+        },
+        {
+          "id": "h1",
+          "label": "Single H1 heading",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 h1 tag(s)."
+        },
+        {
+          "id": "schema",
+          "label": "Structured data present",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 JSON-LD block(s)."
+        },
+        {
+          "id": "schema-types",
+          "label": "Schema types identified",
+          "passed": true,
+          "points": 8,
+          "details": "Types: LocalBusiness, BreadcrumbList, FAQPage"
+        },
+        {
+          "id": "og",
+          "label": "Open Graph basics",
+          "passed": true,
+          "points": 8,
+          "details": "og:title and og:description found."
+        },
+        {
+          "id": "internal-links",
+          "label": "Internal linking",
+          "passed": true,
+          "points": 10,
+          "details": "Found 15 internal links."
+        },
+        {
+          "id": "image-alt",
+          "label": "Image alt coverage",
+          "passed": true,
+          "points": 8,
+          "details": "No images on page."
+        },
+        {
+          "id": "text-depth",
+          "label": "Readable content depth",
+          "passed": true,
+          "points": 12,
+          "details": "Estimated 934 words in body text."
+        },
+        {
+          "id": "indexability",
+          "label": "Indexable for discovery",
+          "passed": true,
+          "points": 10,
+          "details": "No noindex directive found."
+        },
+        {
+          "id": "ai-meta-tags",
+          "label": "AI-accessible meta tags",
+          "passed": true,
+          "points": 6,
+          "details": "No restrictive AI meta tags."
+        },
+        {
+          "id": "heading-hierarchy",
+          "label": "Content structure",
+          "passed": true,
+          "points": 6,
+          "details": "Clean heading structure (3 levels) — easy for AI agents to chunk and cite."
+        }
+      ],
+      "aiView": {
+        "title": "मंगल दोष निवारण भात पूजा उज्जैन - Mangal Dosh Bhat Puja Ujjain | पंडित सौरभ जी",
+        "metaDescription": "उज्जैन के प्रसिद्ध मंगलनाथ मंदिर में मंगल दोष भात पूजा की शास्त्रीय विधि, शुभ मुहूर्त व सामग्री। पंडित सौरभ जी से परामर्श कर करवाएं मंगल शांति पूजा।",
+        "h1": [
+          "मंगल दोष भात पूजा"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "मंगल दोष क्या है और इसके प्रभाव?",
+          "उज्जैन में पूजा का महत्व:",
+          "पूजा विधि (Step-by-Step Vidhi)",
+          "आवश्यक पूजा सामग्री (Samagri List)",
+          "तत्काल पूजा बुकिंग",
+          "calendar_month शुभ पूजा मुहूर्त 2026",
+          "ऑनलाइन संकल्प पूजा सुविधा",
+          "help अक्सर पूछे जाने वाले प्रश्न (FAQ - मंगल दोष भात पूजा उज्जैन)",
+          "auto_stories संबंधित वैदिक पूजाएं एवं अनुष्ठान (Related Vedic Pujas)",
+          "temple_hindu अंगारक दोष पूजा",
+          "temple_hindu कालसर्प दोष पूजा",
+          "temple_hindu नवग्रह शांति पूजा",
+          "ऑनलाइन पूजा बुकिंग"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Mangal Dosh Puja Ujjain | description=उज्जैन स्थित प्राचीन मंगलनाथ मंदिर को मत्स्य पुराण के अनुसार मंगल ग्रह का जन्मस्थान माना जाता है। यह\n@type=BreadcrumbList\n@type=FAQPage",
+        "internalLinkCount": 15,
+        "textExcerpt": "flare ✦ वैदिक अनुष्ठान विवरण मंगल दोष भात पूजा विश्व के एकमात्र मंगल जन्मस्थान मंगलनाथ मंदिर, उज्जैन में मंगल दोष निवारण भात पूजा ✦ मंगल दोष निवारण पूजा (सार संक्षेप): उज्जैन स्थित प्राचीन मंगलनाथ मंदिर को मत्स्य पुराण के अनुसार मंगल ग्रह का जन्मस्थान माना जाता है। यहाँ शिवलिंग पर की जाने वाली विशेष वैदिक 'भात पूजा' (चावल पूजा) से कुंडली का प्रबल मांगलिक दोष, विवाह में बाधा, वैवाहिक कलह और रक्त संबंधी विकार पूर्णतः शांत होते हैं। मंगल दोष क्या है और इसके प्रभाव? कुंडली में जब मंगल ग्रह प्रथम, चतुर्थ, सप्तम, अष्टम या द्वादश भाव में स्थित होता है, तो 'मंगल दोष' (जिसे मांगलिक दोष भी कहते हैं) का निर्माण होता है। इस दोष के कारण जातक के विवाह में अत्यधिक विलंब होता है, वैवाहिक जीवन में कलह, तलाक या जीवनसाथी के स्वास्थ्य में भारी समस्याएं आती हैं। इसके अतिरिक्त जातक में उग्रता, क्रोध और रक्त संबंधी विकार देखे जाते हैं। उज्जैन के अति प्राचीन मंगलनाथ मंदिर में होने वाली भात (पके हुए चावल) पूजा के माध्यम से मंगल देव की तपन को शांत किया जाता है जिससे मांगलिक दोष के कुप्रभाव समाप्त होते हैं। उज्जैन में पूजा का महत्व: उज्जैन का मंगलनाथ मंदिर संपूर्ण ब्रह्मांड में मंगल देव का जन्मस्थान माना जाता है। यहाँ पर कर्क रेखा ठीक शिवलिंग के ऊपर से गुजरती है, जिससे यहाँ की भौगोलिक और ब्रह्मांडीय ऊर्जा मंगल शांति के लिए विश्व में सर्वश्रेष्ठ मानी गई है। पूजा विधि (Step-by-Step Vidhi) 1 मंगलनाथ आगमन व संकल्प: मंगल देव के गर्भगृह में मंगल शांति का संकल्प। 2 गणपति व कलश पूजन: मंगल कलश की स्थापना व षोडशोपचार पूजन। 3 शिवलिंग अभिषेक: पंचामृत व जलाभिषेक द्वारा शुद्धिकरण। 4 भात पूजन (प्रमुख चरण): पके हुए भात (चावल) से शिवलिंग को पूरी तरह ढककर श्रृंगार करना। 5 दही-शक्कर लेपन: भात पर दही व बूरा (शक्कर) का लेप करना (ठंडक प्रदान करने हेतु)। 6 आरती व मंगल स्तोत्र: आरती कर मंगल देव से आशीर्वाद मांगना। 7 विसर्जन: पूजा के उपरांत भात का शास्त्रीय नियमों से विसर्जन। आवश्यक पूजा सामग्री (Samagri List) flare पके हुए शुद्ध बासमती चावल (भात पूजा हेतु) flare ताजा दही, पीसी हुई शक्कर या बूरा flare लाल चंदन, कुमकुम, सिंदूर, गुलाल, हल्दी flare लाल कनेर के पुष्प, गुलाब की माला, दूर्वा flare लाल वस्त्र (भगवान के आसन ",
+        "bodyWordCount": 934,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/mangal-dosh-puja.html",
+        "hasOg": true,
+        "imgCount": 0,
+        "imgsWithAlt": 0,
+        "headingLevels": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "pageType": "other"
+    },
+    {
+      "url": "http://localhost:8089/mahamrityunjay-jaap.html",
+      "score": 112,
+      "maxScore": 112,
+      "summary": "Strong for AI agents. Improve a few weak signals to harden performance.",
+      "checks": [
+        {
+          "id": "title",
+          "label": "Clear page title",
+          "passed": true,
+          "points": 10,
+          "details": "Found title (71 chars)."
+        },
+        {
+          "id": "meta-description",
+          "label": "Meta description",
+          "passed": true,
+          "points": 10,
+          "details": "Found description (183 chars)."
+        },
+        {
+          "id": "canonical",
+          "label": "Canonical URL",
+          "passed": true,
+          "points": 8,
+          "details": "Canonical: https://mangaldoshpuja.co.in/mahamrityunjay-jaap.html"
+        },
+        {
+          "id": "h1",
+          "label": "Single H1 heading",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 h1 tag(s)."
+        },
+        {
+          "id": "schema",
+          "label": "Structured data present",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 JSON-LD block(s)."
+        },
+        {
+          "id": "schema-types",
+          "label": "Schema types identified",
+          "passed": true,
+          "points": 8,
+          "details": "Types: LocalBusiness, BreadcrumbList, FAQPage"
+        },
+        {
+          "id": "og",
+          "label": "Open Graph basics",
+          "passed": true,
+          "points": 8,
+          "details": "og:title and og:description found."
+        },
+        {
+          "id": "internal-links",
+          "label": "Internal linking",
+          "passed": true,
+          "points": 10,
+          "details": "Found 15 internal links."
+        },
+        {
+          "id": "image-alt",
+          "label": "Image alt coverage",
+          "passed": true,
+          "points": 8,
+          "details": "No images on page."
+        },
+        {
+          "id": "text-depth",
+          "label": "Readable content depth",
+          "passed": true,
+          "points": 12,
+          "details": "Estimated 788 words in body text."
+        },
+        {
+          "id": "indexability",
+          "label": "Indexable for discovery",
+          "passed": true,
+          "points": 10,
+          "details": "No noindex directive found."
+        },
+        {
+          "id": "ai-meta-tags",
+          "label": "AI-accessible meta tags",
+          "passed": true,
+          "points": 6,
+          "details": "No restrictive AI meta tags."
+        },
+        {
+          "id": "heading-hierarchy",
+          "label": "Content structure",
+          "passed": true,
+          "points": 6,
+          "details": "Clean heading structure (4 levels) — easy for AI agents to chunk and cite."
+        }
+      ],
+      "aiView": {
+        "title": "महामृत्युंजय जाप उज्जैन - Mahamrityunjay Jaap in Ujjain | पंडित सौरभ जी",
+        "metaDescription": "उज्जैन में महामृत्युंजय मंत्र जाप से स्वास्थ्य लाभ, दीर्घायु, असाध्य रोगों से मुक्ति और अकाल मृत्यु से रक्षा पाएं। पंडित सौरभ जी द्वारा वैदिक मंत्र जाप। Call/WhatsApp: +91-6265066857.",
+        "h1": [
+          "महामृत्युंजय मंत्र जाप"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "महामृत्युंजय जाप क्या है और इसके लाभ?",
+          "उज्जैन में पूजा का महत्व:",
+          "पूजा विधि (Step-by-Step Vidhi)",
+          "आवश्यक पूजा सामग्री (Samagri List)",
+          "तत्काल पूजा बुकिंग",
+          "ऑनलाइन संकल्प पूजा सुविधा",
+          "help अक्सर पूछे जाने वाले प्रश्न (FAQ - महामृत्युंजय अनुष्ठान एवं सवा लाख जप)",
+          "auto_stories संबंधित वैदिक पूजाएं एवं अनुष्ठान (Related Vedic Pujas)",
+          "temple_hindu रुद्राभिषेक पूजा",
+          "temple_hindu नवग्रह शांति पूजा",
+          "temple_hindu सूर्य-चंद्र ग्रहण दोष",
+          "ऑनलाइन पूजा बुकिंग"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain\n@type=Service | name=Mahamrityunjay Jaap Ujjain | description=महामृत्युंजय मंत्र भगवान शिव का संजीवनी महामंत्र है। महाकाल की नगरी उज्जैन में 1,25,000 मंत्रों का स\n@type=BreadcrumbList\n@type=FAQPage",
+        "internalLinkCount": 15,
+        "textExcerpt": "flare ✦ वैदिक अनुष्ठान विवरण महामृत्युंजय मंत्र जाप असाध्य रोगों, अकाल मृत्यु भय तथा स्वास्थ्य बाधाओं से रक्षा हेतु अत्यंत शक्तिशाली वैदिक अनुष्ठान महामृत्युंजय जाप क्या है और इसके लाभ? महामृत्युंजय मंत्र भगवान शिव का अत्यंत शक्तिशाली वैदिक मंत्र है जो ऋग्वेद (7.59.12) में वर्णित है। 'ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्, उर्वारुकमिव बन्धनान् मृत्योर्मुक्षीय मामृतात्।' इस मंत्र का जाप जीवन में अकाल मृत्यु के भय को दूर करता है, असाध्य रोगों से रक्षा करता है और व्यक्ति को दीर्घायु, उत्तम स्वास्थ्य तथा मानसिक शांति प्रदान करता है। जो व्यक्ति गंभीर बीमारी, शल्य चिकित्सा (सर्जरी) या किसी भी प्रकार के जीवन के संकट से गुजर रहा हो, उसके लिए यह जाप अत्यंत फलदायी है। उज्जैन में महाकालेश्वर की पावन भूमि पर किया गया महामृत्युंजय जाप सर्वाधिक प्रभावशाली माना जाता है। उज्जैन में पूजा का महत्व: उज्जैन में भगवान महाकाल का निवास है, जो स्वयं मृत्यु के देवता काल के भी नियंता हैं। महाकालेश्वर ज्योतिर्लिंग के सान्निध्य में किया गया महामृत्युंजय जाप अन्य किसी भी स्थान की तुलना में अनंत गुना अधिक फलदायी होता है। पूजा विधि (Step-by-Step Vidhi) 1 संकल्प पूजन: यजमान द्वारा स्वास्थ्य लाभ, दीर्घायु अथवा रोग मुक्ति का संकल्प। 2 गणपति व शिव आवाहन: विघ्नहर्ता गणेश जी और भगवान शिव की प्रतिमा/शिवलिंग की स्थापना व पूजन। 3 रुद्र अभिषेक: पंचामृत (दूध, दही, घी, शहद, शर्करा) तथा गंगाजल से शिवलिंग का अभिषेक। 4 महामृत्युंजय मंत्र जाप: 1,25,000 (सवा लाख) या उससे अधिक मंत्रों का वैदिक ब्राह्मणों द्वारा सामूहिक जाप। 5 महामृत्युंजय हवन: आम, पीपल व बिल्व की समिधा एवं शुद्ध घी से यज्ञ कुंड में हवन। 6 ब्राह्मण भोजन व दान: पूजा समाप्ति के बाद ब्राह्मण भोजन, वस्त्र दान और दक्षिणा। आवश्यक पूजा सामग्री (Samagri List) flare शिवलिंग या शिव प्रतिमा (पारद/पाषाण) flare पंचामृत सामग्री (दूध, दही, घी, शहद, शक्कर) flare बेलपत्र, धतूरा, आक के पुष्प flare शुद्ध गंगाजल, चन्दन, कपूर flare रुद्राक्ष माला (पंचमुखी) flare हवन कुंड, आम/पीपल/बिल्व की समिधा flare शुद्ध गाय का घी, तिल, जौ flare नारियल, सुपारी, जनेऊ, लाल व श्वेत पुष्प 💡 महामृत्युंजय टिप: किसी भी गंभीर शल्य चिकित्सा (सर्जरी) से पूर्व अथवा दुर्घटना/बीमारी की स्थि",
+        "bodyWordCount": 788,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/mahamrityunjay-jaap.html",
+        "hasOg": true,
+        "imgCount": 0,
+        "imgsWithAlt": 0,
+        "headingLevels": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          4,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "pageType": "other"
+    },
+    {
+      "url": "http://localhost:8089/guru-chandal-dosh-puja.html",
+      "score": 112,
+      "maxScore": 112,
+      "summary": "Strong for AI agents. Improve a few weak signals to harden performance.",
+      "checks": [
+        {
+          "id": "title",
+          "label": "Clear page title",
+          "passed": true,
+          "points": 10,
+          "details": "Found title (75 chars)."
+        },
+        {
+          "id": "meta-description",
+          "label": "Meta description",
+          "passed": true,
+          "points": 10,
+          "details": "Found description (154 chars)."
+        },
+        {
+          "id": "canonical",
+          "label": "Canonical URL",
+          "passed": true,
+          "points": 8,
+          "details": "Canonical: https://mangaldoshpuja.co.in/guru-chandal-dosh-puja.html"
+        },
+        {
+          "id": "h1",
+          "label": "Single H1 heading",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 h1 tag(s)."
+        },
+        {
+          "id": "schema",
+          "label": "Structured data present",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 JSON-LD block(s)."
+        },
+        {
+          "id": "schema-types",
+          "label": "Schema types identified",
+          "passed": true,
+          "points": 8,
+          "details": "Types: LocalBusiness, BreadcrumbList, FAQPage"
+        },
+        {
+          "id": "og",
+          "label": "Open Graph basics",
+          "passed": true,
+          "points": 8,
+          "details": "og:title and og:description found."
+        },
+        {
+          "id": "internal-links",
+          "label": "Internal linking",
+          "passed": true,
+          "points": 10,
+          "details": "Found 15 internal links."
+        },
+        {
+          "id": "image-alt",
+          "label": "Image alt coverage",
+          "passed": true,
+          "points": 8,
+          "details": "No images on page."
+        },
+        {
+          "id": "text-depth",
+          "label": "Readable content depth",
+          "passed": true,
+          "points": 12,
+          "details": "Estimated 859 words in body text."
+        },
+        {
+          "id": "indexability",
+          "label": "Indexable for discovery",
+          "passed": true,
+          "points": 10,
+          "details": "No noindex directive found."
+        },
+        {
+          "id": "ai-meta-tags",
+          "label": "AI-accessible meta tags",
+          "passed": true,
+          "points": 6,
+          "details": "No restrictive AI meta tags."
+        },
+        {
+          "id": "heading-hierarchy",
+          "label": "Content structure",
+          "passed": true,
+          "points": 6,
+          "details": "Clean heading structure (3 levels) — easy for AI agents to chunk and cite."
+        }
+      ],
+      "aiView": {
+        "title": "गुरु चांडाल दोष निवारण पूजा उज्जैन - Guru Chandal Dosh Puja | पंडित सौरभ जी",
+        "metaDescription": "बृहस्पति (गुरु) और राहु की अशुभ युति (गुरु चांडाल दोष) के निवारण के लिए उज्जैन में वैदिक पूजा। पंडित सौरभ जी द्वारा बुद्धि शुद्धि व ज्ञान वृद्धि अनुष्ठान।",
+        "h1": [
+          "गुरु चांडाल दोष निवारण पूजा"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "गुरु चांडाल दोष क्या है और इसके प्रभाव?",
+          "उज्जैन में पूजा का महत्व:",
+          "पूजा विधि (Step-by-Step Vidhi)",
+          "आवश्यक पूजा सामग्री (Samagri List)",
+          "तत्काल पूजा बुकिंग",
+          "calendar_month शुभ पूजा मुहूर्त 2026",
+          "ऑनलाइन संकल्प पूजा सुविधा",
+          "help अक्सर पूछे जाने वाले प्रश्न (FAQ - गुरु चांडाल दोष शांति पूजा उज्जैन)",
+          "auto_stories संबंधित वैदिक पूजाएं एवं अनुष्ठान (Related Vedic Pujas)",
+          "temple_hindu नवग्रह शांति पूजा",
+          "temple_hindu कुंडली विश्लेषण",
+          "temple_hindu मंगल दोष भात पूजा",
+          "ऑनलाइन पूजा बुकिंग"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Guru Chandal Dosh Puja Ujjain | description=जन्मकुंडली में देवगुरु बृहस्पति और राहु की युति को 'गुरु चांडाल योग' कहा जाता है। इससे विद्या, करियर\n@type=BreadcrumbList\n@type=FAQPage",
+        "internalLinkCount": 15,
+        "textExcerpt": "flare ✦ वैदिक अनुष्ठान विवरण गुरु चांडाल दोष निवारण पूजा बृहस्पति और राहु की युति को शांत कर बुद्धि की शुद्धि, मानसिक भ्रम की समाप्ति और ज्ञान व यश की प्राप्ति ✦ गुरु चांडाल दोष निवारण पूजा (सार संक्षेप): जन्मकुंडली में देवगुरु बृहस्पति और राहु की युति को 'गुरु चांडाल योग' कहा जाता है। इससे विद्या, करियर, आर्थिक समृद्धि और निर्णय क्षमता में गंभीर बाधाएं आती हैं। उज्जैन में बृहस्पति गायत्री व राहु शांति अनुष्ठान से यह दोष दूर होता है। गुरु चांडाल दोष क्या है और इसके प्रभाव? जन्मकुंडली में जब देवगुरु बृहस्पति (गुरु) और राहु (या केतु) की युति होती है, तो उसे 'गुरु चांडाल दोष' कहा जाता है। गुरु ज्ञान, विवेक, धर्म, संतान और धन के कारक हैं, जबकि राहु भ्रम, नास्तिकता और अनैतिकता के। इस दोष के कारण व्यक्ति की बुद्धि भ्रष्ट होने लगती है, वह गुरुजनों और बड़ों का अनादर करता है, गलत संगत में पड़ता है, उसके मान-सम्मान में कमी आती है और संचित धन नष्ट हो जाता है। उज्जैन की पावन भूमि पर गुरु-राहु शांति अनुष्ठान कराकर जातक अपने विवेक को पुनः जागृत कर सकता है। उज्जैन में पूजा का महत्व: उज्जैन वह पवित्र स्थान है जहाँ सांदीपनि आश्रम में स्वयं भगवान श्री कृष्ण ने शिक्षा और गुरु दीक्षा ग्रहण की थी। यहाँ बृहस्पति और राहु की शांति पूजा बुद्धि और विद्या दोषों का संपूर्ण शमन करती है। पूजा विधि (Step-by-Step Vidhi) 1 गोत्र-नाम संकल्प: बुद्धि, विवेक और संचित धन की रक्षा के लिए यजमान द्वारा संकल्प। 2 गुरु व राहु देव आवाहन: बृहस्पति देव (पीली पीठ) और राहु देव (काली पीठ) की स्थापना व ध्यान। 3 मंत्र जाप: गुरु के पीत मंत्रों और राहु के शांत मंत्रों का निश्चित संख्या में जाप। 4 गुरु चांडाल शांति हवन: पीपल की समिधा, हल्दी, चने की दाल और पीले पुष्पों से आहुति देना। 5 स्वर्ण / पीतल दान: यजमान द्वारा पीले वस्त्र, हल्दी की गांठे, चने की दाल और दक्षिणा का दान। आवश्यक पूजा सामग्री (Samagri List) flare पीले वस्त्र और काले/नीले वस्त्र (1.25 मीटर) flare साबुत चने की दाल (500 ग्राम), हल्दी की गांठें flare केसर, पीला चंदन, हल्दी पाउडर flare पीले फूल (गेंदा), बेलपत्र, अक्षत flare शुद्ध घी, शहद, कपूर, धूप flare पीपल की समिधा (हवन हेतु) flare तांबे या पीतल का कलश, नारियल, सुपारी flare ब्राह्मण भोज हेतु पीले मिष्ठा",
+        "bodyWordCount": 859,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/guru-chandal-dosh-puja.html",
+        "hasOg": true,
+        "imgCount": 0,
+        "imgsWithAlt": 0,
+        "headingLevels": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "pageType": "other"
+    },
+    {
+      "url": "http://localhost:8089/angarak-dosh-puja.html",
+      "score": 112,
+      "maxScore": 112,
+      "summary": "Strong for AI agents. Improve a few weak signals to harden performance.",
+      "checks": [
+        {
+          "id": "title",
+          "label": "Clear page title",
+          "passed": true,
+          "points": 10,
+          "details": "Found title (75 chars)."
+        },
+        {
+          "id": "meta-description",
+          "label": "Meta description",
+          "passed": true,
+          "points": 10,
+          "details": "Found description (151 chars)."
+        },
+        {
+          "id": "canonical",
+          "label": "Canonical URL",
+          "passed": true,
+          "points": 8,
+          "details": "Canonical: https://mangaldoshpuja.co.in/angarak-dosh-puja.html"
+        },
+        {
+          "id": "h1",
+          "label": "Single H1 heading",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 h1 tag(s)."
+        },
+        {
+          "id": "schema",
+          "label": "Structured data present",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 JSON-LD block(s)."
+        },
+        {
+          "id": "schema-types",
+          "label": "Schema types identified",
+          "passed": true,
+          "points": 8,
+          "details": "Types: LocalBusiness, BreadcrumbList, FAQPage"
+        },
+        {
+          "id": "og",
+          "label": "Open Graph basics",
+          "passed": true,
+          "points": 8,
+          "details": "og:title and og:description found."
+        },
+        {
+          "id": "internal-links",
+          "label": "Internal linking",
+          "passed": true,
+          "points": 10,
+          "details": "Found 15 internal links."
+        },
+        {
+          "id": "image-alt",
+          "label": "Image alt coverage",
+          "passed": true,
+          "points": 8,
+          "details": "No images on page."
+        },
+        {
+          "id": "text-depth",
+          "label": "Readable content depth",
+          "passed": true,
+          "points": 12,
+          "details": "Estimated 887 words in body text."
+        },
+        {
+          "id": "indexability",
+          "label": "Indexable for discovery",
+          "passed": true,
+          "points": 10,
+          "details": "No noindex directive found."
+        },
+        {
+          "id": "ai-meta-tags",
+          "label": "AI-accessible meta tags",
+          "passed": true,
+          "points": 6,
+          "details": "No restrictive AI meta tags."
+        },
+        {
+          "id": "heading-hierarchy",
+          "label": "Content structure",
+          "passed": true,
+          "points": 6,
+          "details": "Clean heading structure (3 levels) — easy for AI agents to chunk and cite."
+        }
+      ],
+      "aiView": {
+        "title": "अंगारक दोष निवारण पूजा उज्जैन - Angarak Dosh Puja in Ujjain | पंडित सौरभ जी",
+        "metaDescription": "कुंडली में मंगल-राहु की युति से उत्पन्न अंगारक दोष की शांति के लिए उज्जैन में शास्त्रीय पूजा विधि। पंडित सौरभ जी से संपर्क कर क्रोध व बाधाएं शांत करें।",
+        "h1": [
+          "अंगारक दोष निवारण पूजा"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "अंगारक दोष क्या है और इसके प्रभाव?",
+          "उज्जैन में पूजा का महत्व:",
+          "पूजा विधि (Step-by-Step Vidhi)",
+          "आवश्यक पूजा सामग्री (Samagri List)",
+          "तत्काल पूजा बुकिंग",
+          "calendar_month शुभ पूजा मुहूर्त 2026",
+          "ऑनलाइन संकल्प पूजा सुविधा",
+          "help अक्सर पूछे जाने वाले प्रश्न (FAQ - अंगारक दोष निवारण पूजा उज्जैन)",
+          "auto_stories संबंधित वैदिक पूजाएं एवं अनुष्ठान (Related Vedic Pujas)",
+          "temple_hindu मंगल दोष भात पूजा",
+          "temple_hindu नवग्रह शांति पूजा",
+          "temple_hindu रुद्राभिषेक पूजा",
+          "ऑनलाइन पूजा बुकिंग"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Angarak Dosh Puja Ujjain | description=अंगारक दोष जन्मकुंडली में मंगल और राहु या केतु की युति से उत्पन्न होता है। इसके प्रभाव से जातक में अ\n@type=BreadcrumbList\n@type=FAQPage",
+        "internalLinkCount": 15,
+        "textExcerpt": "flare ✦ वैदिक अनुष्ठान विवरण अंगारक दोष निवारण पूजा मंगल और राहु की युति से होने वाली अशांति, क्रोध, मुकदमों व दुर्घटनाओं का वैदिक निवारण ✦ अंगारक दोष निवारण पूजा (सार संक्षेप): अंगारक दोष जन्मकुंडली में मंगल और राहु या केतु की युति से उत्पन्न होता है। इसके प्रभाव से जातक में अत्यधिक क्रोध, रक्त विकार, दुर्घटनाएं व कानूनी विवाद होते हैं। उज्जैन में विशेष मंगल-राहु शांति हवन और वैदिक जप द्वारा अंगारक योग का स्थायी शमन किया जाता है। अंगारक दोष क्या है और इसके प्रभाव? जब किसी जातक की जन्मकुंडली के किसी भी भाव में मंगल ग्रह और राहु ग्रह (या केतु) एक साथ बैठ जाते हैं, तो 'अंगारक दोष' का निर्माण होता है। मंगल अग्नि तत्व का स्वामी है और राहु वायु/धुएं का। जब ये दोनों मिलते हैं, तो एक प्रचंड आग (अंगारे) जैसी स्थिति बनती है। इस दोष के कारण व्यक्ति अत्यधिक हिंसक व क्रोधी स्वभाव का हो जाता है। उसे जमीन-जायदाद के विवादों, कानूनी मुकदमों, रक्त विकार, बार-बार होने वाली दुर्घटनाओं और भाइयों के साथ गहरे मनमुटाव का सामना करना पड़ता है। उज्जैन में मंगल देव की शांति और राहु की अनुकूलता के लिए विशेष अंगारक शांति यज्ञ कराया जाता है। उज्जैन में पूजा का महत्व: उज्जैन मंगल की जन्मभूमि है और यहाँ के अवंतिका क्षेत्र में राहु-केतु के दुष्प्रभावों को शांत करने के प्राचीन तांत्रिक और वैदिक विधान उपलब्ध हैं, जिससे यह स्थान सर्वश्रेष्ठ है। पूजा विधि (Step-by-Step Vidhi) 1 सकल्प पूजन: अंगारक दोष की शांति और मन की एकाग्रता का यजमान द्वारा संकल्प। 2 गणपति पूजन: पूजा की निर्विघ्नता के लिए प्रथम पूज्य देव का स्मरण। 3 मंगल व राहु मंडल स्थापन: मंगल देव (लाल पीठ) और राहु देव (काली पीठ) की स्थापना। 4 मंत्र जाप: मंगल देव के अंगारक मंत्र तथा राहु के बीज मंत्रों का वैदिक ब्राह्मणों द्वारा जाप। 5 अंगारक शांति हवन: खैर और दूर्वा की समिधा के साथ लाल चंदन, काले तिल व घी की आहुति। 6 दान क्रिया: पूजा समाप्ति के बाद तांबा, लाल वस्त्र, मसूर की दाल और राहु से संबंधित लोहे व काले तिल का दान। आवश्यक पूजा सामग्री (Samagri List) flare लाल और काले सूती वस्त्र (1.25 मीटर प्रत्येक) flare तांबा धातु की बनी मंगल मूर्ति या यंत्र flare लोहे की बनी राहु की प्रतीकात्मक मूर्ति flare मसूर की दाल, काले उड़द, काले तिल flare लाल कनेर ",
+        "bodyWordCount": 887,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/angarak-dosh-puja.html",
+        "hasOg": true,
+        "imgCount": 0,
+        "imgsWithAlt": 0,
+        "headingLevels": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "pageType": "other"
+    },
+    {
+      "url": "http://localhost:8089/vastu-shanti-puja.html",
+      "score": 112,
+      "maxScore": 112,
+      "summary": "Strong for AI agents. Improve a few weak signals to harden performance.",
+      "checks": [
+        {
+          "id": "title",
+          "label": "Clear page title",
+          "passed": true,
+          "points": 10,
+          "details": "Found title (70 chars)."
+        },
+        {
+          "id": "meta-description",
+          "label": "Meta description",
+          "passed": true,
+          "points": 10,
+          "details": "Found description (149 chars)."
+        },
+        {
+          "id": "canonical",
+          "label": "Canonical URL",
+          "passed": true,
+          "points": 8,
+          "details": "Canonical: https://mangaldoshpuja.co.in/vastu-shanti-puja.html"
+        },
+        {
+          "id": "h1",
+          "label": "Single H1 heading",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 h1 tag(s)."
+        },
+        {
+          "id": "schema",
+          "label": "Structured data present",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 JSON-LD block(s)."
+        },
+        {
+          "id": "schema-types",
+          "label": "Schema types identified",
+          "passed": true,
+          "points": 8,
+          "details": "Types: LocalBusiness, BreadcrumbList, FAQPage"
+        },
+        {
+          "id": "og",
+          "label": "Open Graph basics",
+          "passed": true,
+          "points": 8,
+          "details": "og:title and og:description found."
+        },
+        {
+          "id": "internal-links",
+          "label": "Internal linking",
+          "passed": true,
+          "points": 10,
+          "details": "Found 15 internal links."
+        },
+        {
+          "id": "image-alt",
+          "label": "Image alt coverage",
+          "passed": true,
+          "points": 8,
+          "details": "No images on page."
+        },
+        {
+          "id": "text-depth",
+          "label": "Readable content depth",
+          "passed": true,
+          "points": 12,
+          "details": "Estimated 883 words in body text."
+        },
+        {
+          "id": "indexability",
+          "label": "Indexable for discovery",
+          "passed": true,
+          "points": 10,
+          "details": "No noindex directive found."
+        },
+        {
+          "id": "ai-meta-tags",
+          "label": "AI-accessible meta tags",
+          "passed": true,
+          "points": 6,
+          "details": "No restrictive AI meta tags."
+        },
+        {
+          "id": "heading-hierarchy",
+          "label": "Content structure",
+          "passed": true,
+          "points": 6,
+          "details": "Clean heading structure (3 levels) — easy for AI agents to chunk and cite."
+        }
+      ],
+      "aiView": {
+        "title": "वास्तु शांति पूजा उज्जैन - Vastu Shanti Puja in Ujjain | पंडित सौरभ जी",
+        "metaDescription": "नवीन गृह प्रवेश या व्यावसायिक स्थल पर वास्तु दोष निवारण के लिए उज्जैन में वैदिक वास्तु शांति पूजा। पंडित सौरभ जी द्वारा सुख-समृद्धि हेतु वास्तु यज्ञ।",
+        "h1": [
+          "वैदिक वास्तु शांति पूजा"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "वास्तु दोष क्या है और इसके प्रभाव?",
+          "उज्जैन में पूजा का महत्व:",
+          "पूजा विधि (Step-by-Step Vidhi)",
+          "आवश्यक पूजा सामग्री (Samagri List)",
+          "तत्काल पूजा बुकिंग",
+          "calendar_month शुभ पूजा मुहूर्त 2026",
+          "ऑनलाइन संकल्प पूजा सुविधा",
+          "help अक्सर पूछे जाने वाले प्रश्न (FAQ - वास्तु दोष निवारण एवं गृह शांति पूजा)",
+          "auto_stories संबंधित वैदिक पूजाएं एवं अनुष्ठान (Related Vedic Pujas)",
+          "temple_hindu नवग्रह शांति पूजा",
+          "temple_hindu रुद्राभिषेक पूजा",
+          "temple_hindu कुंडली विश्लेषण",
+          "ऑनलाइन पूजा बुकिंग"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Vastu Shanti Puja Ujjain | description=गृह अथवा व्यवसाय स्थल पर वास्तु दोषों के निवारण हेतु वैदिक वास्तु शांति पूजा की जाती है। वास्तु पुरु\n@type=BreadcrumbList\n@type=FAQPage",
+        "internalLinkCount": 15,
+        "textExcerpt": "flare ✦ वैदिक अनुष्ठान विवरण वैदिक वास्तु शांति पूजा नवीन गृह प्रवेश, भवन निर्माण या व्यावसायिक स्थल पर वास्तु दोषों के निवारण हेतु प्रामाणिक वैदिक अनुष्ठान ✦ वैदिक वास्तु शांति पूजा (सार संक्षेप): गृह अथवा व्यवसाय स्थल पर वास्तु दोषों के निवारण हेतु वैदिक वास्तु शांति पूजा की जाती है। वास्तु पुरुष पूजन, दिग्पाल शांति और नवग्रह हवन के माध्यम से भवन की नकारात्मक ऊर्जा समाप्त होकर सुख, शांति व लक्ष्मी का स्थायी वास होता है। वास्तु दोष क्या है और इसके प्रभाव? वास्तु शास्त्र के अनुसार किसी भी भवन, दुकान, कार्यालय या औद्योगिक स्थल का निर्माण यदि वास्तु के नियमों के विपरीत हो, तो उस स्थान पर रहने या कार्य करने वाले व्यक्तियों को अनेक प्रकार की शारीरिक, मानसिक एवं आर्थिक समस्याओं का सामना करना पड़ता है। वास्तु दोष से घर में अशांति, पति-पत्नी में कलह, धन की हानि, व्यापार में मंदी, संतान को कष्ट और स्वास्थ्य संबंधी समस्याएं उत्पन्न होती हैं। वास्तु शांति पूजा एक प्रामाणिक वैदिक यज्ञ है जो इन सभी दोषों को शांत कर भवन में सकारात्मक ऊर्जा, सुख, समृद्धि और शांति का संचार करता है। उज्जैन में पूजा का महत्व: उज्जैन कर्क रेखा पर स्थित है और इसे भारत की वैदिक ग्रीनविच रेखा माना जाता है। यहाँ के पंचतत्वों का संतुलन सर्वश्रेष्ठ है, जिससे यहाँ किया गया वास्तु शांति यज्ञ अत्यंत प्रभावशाली होता है। पूजा विधि (Step-by-Step Vidhi) 1 संकल्प एवं गणपति पूजन: वास्तु दोष निवारण और गृह शांति का संकल्प, प्रथम पूज्य गणेश जी का पूजन। 2 वास्तु पुरुष आवाहन: भवन के केंद्र (ब्रह्मस्थान) पर वास्तु पुरुष की प्रतीकात्मक स्थापना और पंचदेवता पूजन। 3 नवग्रह एवं दिक्पाल पूजन: सभी नौ ग्रहों और आठ दिशाओं के स्वामी (इंद्र, अग्नि, यम आदि) का विधिवत पूजन। 4 वास्तु शांति मंत्र जाप: वास्तु सूक्त, पुरुष सूक्त एवं श्री सूक्त का पारायण। 5 वास्तु शांति हवन: आम, पीपल व समिधा के साथ शुद्ध घी, नवधान्य और हवन सामग्री से यज्ञ। 6 गृह शुद्धि एवं प्रसाद: गंगाजल, गोमूत्र व कपूर से भवन की शुद्धि, प्रसाद वितरण और ब्राह्मण दक्षिणा। आवश्यक पूजा सामग्री (Samagri List) flare वास्तु यंत्र (तांबा/पीतल) एवं नवग्रह यंत्र flare नवधान्य (गेहूं, चावल, मूंग, उड़द, चना, मसूर, जौ, तिल, सरसों) flare पंचगव्य (गाय का दूध, दही, घी, गोमूत्र, गोबर) fl",
+        "bodyWordCount": 883,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/vastu-shanti-puja.html",
+        "hasOg": true,
+        "imgCount": 0,
+        "imgsWithAlt": 0,
+        "headingLevels": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "pageType": "other"
+    },
+    {
+      "url": "http://localhost:8089/rudrabhishek.html",
+      "score": 112,
+      "maxScore": 112,
+      "summary": "Strong for AI agents. Improve a few weak signals to harden performance.",
+      "checks": [
+        {
+          "id": "title",
+          "label": "Clear page title",
+          "passed": true,
+          "points": 10,
+          "details": "Found title (70 chars)."
+        },
+        {
+          "id": "meta-description",
+          "label": "Meta description",
+          "passed": true,
+          "points": 10,
+          "details": "Found description (149 chars)."
+        },
+        {
+          "id": "canonical",
+          "label": "Canonical URL",
+          "passed": true,
+          "points": 8,
+          "details": "Canonical: https://mangaldoshpuja.co.in/rudrabhishek.html"
+        },
+        {
+          "id": "h1",
+          "label": "Single H1 heading",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 h1 tag(s)."
+        },
+        {
+          "id": "schema",
+          "label": "Structured data present",
+          "passed": true,
+          "points": 8,
+          "details": "Found 1 JSON-LD block(s)."
+        },
+        {
+          "id": "schema-types",
+          "label": "Schema types identified",
+          "passed": true,
+          "points": 8,
+          "details": "Types: LocalBusiness, BreadcrumbList, FAQPage"
+        },
+        {
+          "id": "og",
+          "label": "Open Graph basics",
+          "passed": true,
+          "points": 8,
+          "details": "og:title and og:description found."
+        },
+        {
+          "id": "internal-links",
+          "label": "Internal linking",
+          "passed": true,
+          "points": 10,
+          "details": "Found 15 internal links."
+        },
+        {
+          "id": "image-alt",
+          "label": "Image alt coverage",
+          "passed": true,
+          "points": 8,
+          "details": "No images on page."
+        },
+        {
+          "id": "text-depth",
+          "label": "Readable content depth",
+          "passed": true,
+          "points": 12,
+          "details": "Estimated 858 words in body text."
+        },
+        {
+          "id": "indexability",
+          "label": "Indexable for discovery",
+          "passed": true,
+          "points": 10,
+          "details": "No noindex directive found."
+        },
+        {
+          "id": "ai-meta-tags",
+          "label": "AI-accessible meta tags",
+          "passed": true,
+          "points": 6,
+          "details": "No restrictive AI meta tags."
+        },
+        {
+          "id": "heading-hierarchy",
+          "label": "Content structure",
+          "passed": true,
+          "points": 6,
+          "details": "Clean heading structure (3 levels) — easy for AI agents to chunk and cite."
+        }
+      ],
+      "aiView": {
+        "title": "रुद्र अभिषेक पूजा उज्जैन - Rudrabhishek Puja in Ujjain | पंडित सौरभ जी",
+        "metaDescription": "उज्जैन में शिवलिंग पर रुद्र अभिषेक पूजा से सभी कष्टों का नाश, ऋण मुक्ति, और परम कल्याण पाएं। पंडित सौरभ जी द्वारा पंचामृत, गंगाजल, बेलपत्र से अभिषेक।",
+        "h1": [
+          "शिव पूजन एवं रुद्र अभिषेक"
+        ],
+        "h1Count": 1,
+        "headings": [
+          "रुद्र अभिषेक क्या है और इसके लाभ?",
+          "उज्जैन में पूजा का महत्व:",
+          "पूजा विधि (Step-by-Step Vidhi)",
+          "आवश्यक पूजा सामग्री (Samagri List)",
+          "तत्काल पूजा बुकिंग",
+          "calendar_month शुभ पूजा मुहूर्त 2026",
+          "ऑनलाइन संकल्प पूजा सुविधा",
+          "help अक्सर पूछे जाने वाले प्रश्न (FAQ - महाकालेश्वर रुद्राभिषेक पूजा उज्जैन)",
+          "auto_stories संबंधित वैदिक पूजाएं एवं अनुष्ठान (Related Vedic Pujas)",
+          "temple_hindu महामृत्युंजय जाप",
+          "temple_hindu कालसर्प दोष पूजा",
+          "temple_hindu वास्तु शांति पूजा",
+          "ऑनलाइन पूजा बुकिंग"
+        ],
+        "jsonLdCount": 1,
+        "schemaTypes": [
+          "LocalBusiness",
+          "Service",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "jsonLdSummary": "@type=LocalBusiness | name=Sourbh Pandit - Vedic Puja & Astrologer Ujjain | description=Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dos\n@type=Service | name=Rudrabhishek Puja Ujjain | description=उज्जैन महाकालेश्वर धाम में रुद्राभिषेक भगवान शिव की सर्वाधिक फलदायी व पावन पूजा है। गंगाजल, दूध, दही\n@type=BreadcrumbList\n@type=FAQPage",
+        "internalLinkCount": 15,
+        "textExcerpt": "flare ✦ वैदिक अनुष्ठान विवरण शिव पूजन एवं रुद्र अभिषेक देवाधिदेव महादेव के पंचामृत अभिषेक से सभी कष्टों, ऋणों और नकारात्मक ऊर्जाओं का शमन ✦ शिव पूजन एवं रुद्राभिषेक (सार संक्षेप): उज्जैन महाकालेश्वर धाम में रुद्राभिषेक भगवान शिव की सर्वाधिक फलदायी व पावन पूजा है। गंगाजल, दूध, दही, घी, शहद, गन्ने के रस और पंचामृत से रुद्र सूक्त व शुक्लयजुर्वेदीय रुद्राष्टाध्यायी के वैदिक मंत्रोच्चार के साथ शिवलिंग का अभिषेक करने से समस्त मनोकामनाएं पूर्ण होती हैं। रुद्र अभिषेक क्या है और इसके लाभ? रुद्र अभिषेक भगवान शिव की सबसे प्रभावशाली और प्राचीन पूजा विधि है। इसमें शिवलिंग पर पंचामृत (दूध, दही, घी, शहद, शर्करा), गंगाजल, चंदन, बेलपत्र और पवित्र जड़ी-बूटियों से अभिषेक किया जाता है। रुद्र अभिषेक उन व्यक्तियों के लिए अत्यंत लाभकारी है जो जीवन में लगातार बाधाओं, ऋण (कर्ज) के बोझ, पारिवारिक कलह, न्यायालय के मुकदमों या किसी भी प्रकार की नकारात्मक शक्तियों से पीड़ित हैं। शिव पुराण के अनुसार रुद्र अभिषेक से प्राप्त पुण्य अश्वमेध यज्ञ के समान होता है। उज्जैन में पूजा का महत्व: उज्जैन के महाकालेश्वर मंदिर में स्थित ज्योतिर्लिंग 12 ज्योतिर्लिंगों में एकमात्र दक्षिणमुखी लिंग है। यहाँ प्रतिदिन होने वाली भस्म आरती विश्वप्रसिद्ध है। महाकाल की इस पावन नगरी में किया गया रुद्र अभिषेक अत्यंत शीघ्रफलदायी होता है। पूजा विधि (Step-by-Step Vidhi) 1 संकल्प एवं गणपति पूजन: यजमान द्वारा कष्ट निवारण या मनोकामना पूर्ति का संकल्प और विघ्नहर्ता गणेश जी का पूजन। 2 शिव आवाहन व स्थापना: शिवलिंग की विधिवत स्थापना, षोडशोपचार पूजन और शिव का आवाहन। 3 रुद्री पाठ: श्री रुद्राष्टाध्यायी/रुद्री पाठ का वैदिक ब्राह्मणों द्वारा सामूहिक पारायण। 4 पंचामृत अभिषेक: दूध, दही, घी, शहद और शक्कर से शिवलिंग का अभिषेक, इसके बाद गंगाजल, चंदन और कपूर से। 5 बिल्वार्चन एवं हवन: 108 बेलपत्र, धतूरा फल व आक पुष्प से पूजन के बाद शुद्ध घी व समिधा से रुद्र हवन। 6 आरती, प्रसाद व दान: महादेव की आरती, प्रसाद वितरण और ब्राह्मण को दक्षिणा व वस्त्र दान। आवश्यक पूजा सामग्री (Samagri List) flare शिवलिंग (पारद/पाषाण/स्फटिक) flare पंचामृत - दूध, दही, शुद्ध गाय का घी, शहद, मिश्री flare शुद्ध गंगाजल, चंदन, कपूर, कुमकुम flare बेलपत्र (108), धतूरा फल, आक के",
+        "bodyWordCount": 858,
+        "publishedDate": "",
+        "modifiedDate": "",
+        "author": "",
+        "aiMetaTags": [],
+        "hasNoindex": false,
+        "canonical": "https://mangaldoshpuja.co.in/rudrabhishek.html",
+        "hasOg": true,
+        "imgCount": 0,
+        "imgsWithAlt": 0,
+        "headingLevels": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "pageType": "other"
+    }
+  ]
+}

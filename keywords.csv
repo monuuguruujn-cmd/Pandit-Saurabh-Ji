@@ -1,0 +1,35 @@
+keyword,volume,kd,intent,priority,cluster,is_pillar,ai_overview_present,source,notes
+mangal dosh puja,,,commercial,target,mangal_dosh,true,true,autocomplete,Core high-intent money query for Mangalnath
+mangal bhat puja,,,commercial,easy_win,mangal_dosh,false,true,autocomplete,Specific Bhat Puja ceremony query
+mangalnath puja ujjain,,,commercial,target,mangal_dosh,false,true,autocomplete,Direct temple geo-modifier
+bhat puja ujjain,,,commercial,easy_win,mangal_dosh,false,true,autocomplete,Localized ritual term
+mangal dosh remedies,,,informational,target,mangal_dosh,false,true,autocomplete,High GEO answer engine query
+manglik dosh nivaran,,,commercial,target,mangal_dosh,false,true,autocomplete,Hindi-derived transliteration
+kaal sarp puja,,,commercial,target,kaal_sarp,true,true,autocomplete,Top searched dosh query in Ujjain
+kaal sarp ujjain,,,commercial,target,kaal_sarp,false,true,autocomplete,Geo-targeted Kaal Sarp search
+kaalsarp dosh puja,,,commercial,target,kaal_sarp,false,true,autocomplete,Alternate spelling variation
+kaal sarp remedies,,,informational,target,kaal_sarp,false,true,autocomplete,High PAA and AI Overview query
+kaalsarp nivaran ujjain,,,commercial,easy_win,kaal_sarp,false,true,autocomplete,Direct conversion keyword
+pandit in ujjain,,,commercial,target,pandit_services,true,true,autocomplete,Broad commercial head term
+best pandit ujjain,,,commercial,target,pandit_services,false,true,autocomplete,Evaluation and review query
+vedic pandit ujjain,,,commercial,easy_win,pandit_services,false,true,autocomplete,Authenticity differentiator
+ujjain puja booking,,,transactional,easy_win,pandit_services,false,true,autocomplete,Direct bottom-of-funnel booking
+online puja ujjain,,,commercial,easy_win,pandit_services,false,true,autocomplete,Video sankalp devotee traffic
+rudrabhishek puja ujjain,,,commercial,easy_win,rudrabhishek,true,true,autocomplete,Mahakaleshwar core ritual
+mahakaleshwar rudrabhishek,,,commercial,target,rudrabhishek,false,true,autocomplete,Temple specific devotee query
+mahamrityunjay jaap ujjain,,,commercial,easy_win,rudrabhishek,false,true,autocomplete,High ticket Vedic anushthan
+shiv rudrabhishek,,,informational,content,rudrabhishek,false,true,autocomplete,General Shiva puja query
+pitri dosh puja,,,commercial,target,pitri_dosh,true,true,autocomplete,Ancestral peace query
+pitri dosh ujjain,,,commercial,easy_win,pitri_dosh,false,true,autocomplete,Siddhavat/Ramghat geo-modifier
+siddhavat puja ujjain,,,commercial,easy_win,pitri_dosh,false,true,autocomplete,Specific ghat ritual query
+tripindi shradh ujjain,,,commercial,target,pitri_dosh,false,true,autocomplete,High-intent shraddh term
+narayan bali ujjain,,,commercial,easy_win,pitri_dosh,false,true,autocomplete,Specialized moksha vidhi
+kundali vishleshan,,,commercial,easy_win,kundali_jyotish,true,true,autocomplete,Core horoscope reading query
+jyotish in ujjain,,,commercial,target,kundali_jyotish,false,true,autocomplete,Local astrologer search
+kundali matching ujjain,,,commercial,easy_win,kundali_jyotish,false,true,autocomplete,Pre-marital horoscope analysis
+astrologer in ujjain,,,commercial,target,kundali_jyotish,false,true,autocomplete,English commercial query
+navgrah shanti puja,,,commercial,easy_win,planetary_doshas,true,true,autocomplete,Universal 9-planet pacification
+angarak dosh puja,,,commercial,easy_win,planetary_doshas,false,true,autocomplete,Mars-Rahu conjunction puja
+guru chandal puja,,,commercial,easy_win,planetary_doshas,false,true,autocomplete,Jupiter-Rahu conjunction puja
+grahan dosh puja,,,commercial,easy_win,planetary_doshas,false,true,autocomplete,Sun/Moon eclipse dosh
+vastu shanti ujjain,,,commercial,easy_win,planetary_doshas,false,true,autocomplete,Home & office peace ritual
