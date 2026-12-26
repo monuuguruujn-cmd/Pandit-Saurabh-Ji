@@ -27,7 +27,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700&family=Noto+Serif+Devanagari:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <script id="tailwind-config">
-        tailwind.config = {
+        window.tailwind = window.tailwind || {};
+        window.tailwind.config = {
             darkMode: "class",
             theme: {
                 extend: {
@@ -123,7 +124,7 @@
       "@type": "LocalBusiness",
       "@id": "https://mangaldoshpuja.co.in/#localbusiness",
       "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
-      "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+      "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek Puja and Kundali making.",
       "url": "https://mangaldoshpuja.co.in/",
       "telephone": "+91-6265066857",
       "email": "monuuguruujn@gmail.com",
@@ -310,6 +311,7 @@
 <meta name="twitter:description" content="उज्जैन के प्रसिद्ध मंगलनाथ मंदिर में मंगल दोष भात पूजा की शास्त्रीय विधि, शुभ मुहूर्त व सामग्री। पंडित सौरभ जी से परामर्श कर करवाएं मंगल शांति पूजा।">
 <meta name="twitter:image" content="https://mangaldoshpuja.co.in/pandit-ji.webp">
 <link rel="alternate" type="application/rss+xml" title="पंडित सौरभ जी - वैदिक पूजा अपडेट्स" href="rss.xml">
+<link rel="stylesheet" href="premium-redesign.css">
 </head>
 <body class="font-body-md text-body-md text-on-background antialiased selection:bg-secondary-container selection:text-on-secondary-container">
 <!-- TopNavBar -->
@@ -1089,9 +1091,9 @@
 </div>
 </div>
 <div class="flex flex-wrap justify-center gap-4 mt-4 md:mt-0">
-<a class="font-label-sm text-label-sm text-on-tertiary/80 dark:text-on-tertiary-container/80 hover:text-secondary-fixed transition-all outline-none focus:underline focus:decoration-secondary-fixed" href="#" data-translate="footer_privacy">गोपनीयता नीति</a>
-<a class="font-label-sm text-label-sm text-on-tertiary/80 dark:text-on-tertiary-container/80 hover:text-secondary-fixed transition-all outline-none focus:underline focus:decoration-secondary-fixed" href="#" data-translate="footer_terms">सेवा की शर्तें</a>
-<a class="font-label-sm text-label-sm text-on-tertiary/80 dark:text-on-tertiary-container/80 hover:text-secondary-fixed transition-all outline-none focus:underline focus:decoration-secondary-fixed" href="#" data-translate="footer_disclaimer">अस्वीकरण</a>
+<a class="font-label-sm text-label-sm text-on-tertiary/80 dark:text-on-tertiary-container/80 hover:text-secondary-fixed transition-all outline-none focus:underline focus:decoration-secondary-fixed" href="privacy-policy.html" data-translate="footer_privacy">गोपनीयता नीति</a>
+<a class="font-label-sm text-label-sm text-on-tertiary/80 dark:text-on-tertiary-container/80 hover:text-secondary-fixed transition-all outline-none focus:underline focus:decoration-secondary-fixed" href="terms.html" data-translate="footer_terms">सेवा की शर्तें</a>
+<a class="font-label-sm text-label-sm text-on-tertiary/80 dark:text-on-tertiary-container/80 hover:text-secondary-fixed transition-all outline-none focus:underline focus:decoration-secondary-fixed" href="disclaimer.html" data-translate="footer_disclaimer">अस्वीकरण</a>
 </div>
 </div>
 </footer>
@@ -1245,14 +1247,15 @@
         <select id="op-puja" name="puja_service" aria-label="Puja Service Selection" class="w-full bg-surface-container-lowest text-on-surface border border-outline rounded-lg px-3 py-2 text-sm focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
           <option value="कालसर्प दोष पूजा">कालसर्प दोष पूजा (Kaal Sarp Dosh)</option>
           <option value="मंगल दोष पूजा">मंगल दोष पूजा (Mangal Dosh)</option>
-          <option value="नव ग्रह शांति पूजा">नव ग्रह शांति पूजा (Navgrah Shanti)</option>
+          <option value="नवग्रह शांति पूजा">नवग्रह शांति पूजा (Navgrah Shanti)</option>
           <option value="महामृत्युंजय जाप">महामृत्युंजय जाप (Mahamrityunjay Jaap)</option>
           <option value="अंगारक दोष पूजा">अंगारक दोष पूजा (Angarak Dosh)</option>
           <option value="गुरु चांडाल दोष पूजा">गुरु चांडाल दोष पूजा (Guru Chandal)</option>
-          <option value="शिव पूजन एवं रुद्र अभिषेक">शिव पूजन एवं रुद्र अभिषेक (Rudrabhishek)</option>
-          <option value="वैदिक वास्तु शांति">वैदिक वास्तु शांति (Vedic Vastu Shanti)</option>
+          <option value="रुद्राभिषेक पूजा">रुद्राभिषेक पूजा (Rudrabhishek Puja)</option>
+          <option value="वास्तु शांति पूजा">वास्तु शांति पूजा (Vastu Shanti Puja)</option>
           <option value="पितृ दोष पूजा">पितृ दोष पूजा (Pitri Dosh)</option>
           <option value="ग्रहण दोष पूजा">ग्रहण दोष पूजा (Grahan Dosh)</option>
+          <option value="बगलामुखी हवन">बगलामुखी हवन (Baglamukhi Hawan)</option>
         </select>
       </div>
       
@@ -1353,4 +1356,5 @@ function submitOnlinePujaForm(event) {
 }
 </script>
 <script src="lang.js"></script>
+<script src="premium-redesign.js" defer></script>
 </body></html>

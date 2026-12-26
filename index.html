@@ -21,7 +21,7 @@
 <link href="data:image/svg+xml;utf8,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23D87D0D'&gt;&lt;text x='50%' y='50%' font-size='16' text-anchor='middle' dy='.3em'&gt;ॐ&lt;/text&gt;&lt;/svg&gt;" rel="icon" type="image/svg+xml"/>
 <!-- Open Graph Meta Tags -->
 <meta content="पंडित सौरभ जी उज्जैन - Sourbh Pandit | Best Pandit in Ujjain" property="og:title"/>
-<meta content="Authentic Vedic puja services in Ujjain by Pandit Sourbh Ji. Kaal Sarp Dosh Puja, Mangal Dosh Nivaran, Rudrabhishek &amp; Kundali Analysis. Contact now." property="og:description"/>
+<meta content="Authentic Vedic puja services in Ujjain by Pandit Sourbh Ji. Kaal Sarp Dosh Puja, Mangal Dosh Nivaran, Rudrabhishek Puja &amp; Kundali Analysis. Contact now." property="og:description"/>
 <meta content="https://mangaldoshpuja.co.in/pandit-ji.webp" property="og:image"/>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="पंडित सौरभ जी उज्जैन - Sourbh Pandit | Best Pandit in Ujjain">
@@ -39,7 +39,7 @@
       "@id": "https://mangaldoshpuja.co.in/#localbusiness",
       "name": "Sourbh Pandit - Vedic Puja & Astrologer Ujjain",
       "alternateName": ["Sourabh Pandit", "पंडित सौरभ जी उज्जैन", "Best Pandit in Ujjain"],
-      "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek and Kundali making.",
+      "description": "Pandit Sourbh Ji is the best Vedic Pandit in Ujjain, specializing in Kaal Sarp Dosh Puja, Mangal Dosh Puja, Navgrah Shanti, Rudrabhishek Puja and Kundali making.",
       "url": "https://mangaldoshpuja.co.in/",
       "telephone": "+91-6265066857",
       "email": "monuuguruujn@gmail.com",
@@ -135,7 +135,7 @@
     },
     {
       "@type": "Service",
-      "name": "Rudrabhishek Ujjain",
+      "name": "Rudrabhishek Puja Ujjain",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://mangaldoshpuja.co.in/#localbusiness"
@@ -352,8 +352,11 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700&amp;family=Noto+Serif+Devanagari:wght@400;600;700;800&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script id="tailwind-config">
-        tailwind.config = {
+        window.tailwind = window.tailwind || {};
+        window.tailwind.config = {
             darkMode: "class",
             theme: {
                 extend: {
@@ -518,14 +521,14 @@
         }
     </style>
 <link rel="alternate" type="application/rss+xml" title="पंडित सौरभ जी - वैदिक पूजा अपडेट्स" href="rss.xml">
+<link rel="stylesheet" href="premium-redesign.css">
+<link rel="stylesheet" href="royal-home.css?v=20261226">
 </head>
 <body class="font-body-md text-body-md text-on-background antialiased selection:bg-secondary-container selection:text-on-secondary-container">
 <!-- TopNavBar -->
 <nav class="bg-surface dark:bg-inverse-surface border-b border-outline-variant shadow-sm shadow-[#A96221]/10 w-full top-0 sticky z-50">
 <div class="relative flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-base max-w-max-width mx-auto">
-<!-- Left spacer for mobile centering of absolute logo -->
-<div class="flex-1 md:hidden"></div>
-<div class="absolute left-1/2 -translate-x-1/2 md:static md:left-auto md:translate-x-0 flex items-center gap-2">
+<div class="flex items-center gap-2">
 <a class="flex items-center gap-3 outline-none focus:ring-2 focus:ring-primary/20 rounded-lg py-1 px-2 -ml-2" href="index.html">
 <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#D87D0D] to-[#A3371b] flex items-center justify-center shadow-md shadow-[#D87D0D]/20 transform hover:scale-105 transition-transform duration-200">
 <span class="text-white font-bold text-2xl font-serif leading-none mt-[-2px]">ॐ</span>
@@ -537,11 +540,12 @@
 </a>
 </div>
 <div class="hidden md:flex items-center gap-md">
-<a class="text-tertiary dark:text-tertiary-fixed-dim border-b-2 border-tertiary pb-1 font-bold font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_home" href="#">होम</a>
+<a class="text-tertiary dark:text-tertiary-fixed-dim border-b-2 border-tertiary pb-1 font-bold font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_home" href="#Hero-Section">होम</a>
 <a class="text-on-surface-variant dark:text-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_kaalsarp" href="kaal-sarp-dosh-puja.html">कालसर्प पूजा</a>
 <a class="text-on-surface-variant dark:text-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_mangal" href="mangal-dosh-puja.html">मंगल दोष पूजा</a>
 <a class="text-on-surface-variant dark:text-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" href="importance-of-ujjain.html">उज्जैन का महत्व</a>
 <a class="text-on-surface-variant dark:text-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_services" href="#pujas">पूजा सेवाएं</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" href="gallery.html">गैलरी</a>
 <a class="text-on-surface-variant dark:text-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_online" href="javascript:void(0)" onclick="openOnlinePujaModal()">ऑनलाइन पूजा</a>
 <a class="text-on-surface-variant dark:text-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_contact" href="#contact">संपर्क करें</a>
 </div>
@@ -568,11 +572,12 @@
 </button>
 </div>
 <div class="flex flex-col gap-4">
-<a class="text-on-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_home" href="#" onclick="toggleMobileMenu()">होम</a>
+<a class="text-on-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_home" href="#Hero-Section" onclick="toggleMobileMenu()">होम</a>
 <a class="text-on-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_kaalsarp" href="kaal-sarp-dosh-puja.html" onclick="toggleMobileMenu()">कालसर्प पूजा</a>
 <a class="text-on-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_mangal" href="mangal-dosh-puja.html" onclick="toggleMobileMenu()">मंगल दोष पूजा</a>
 <a class="text-on-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" href="importance-of-ujjain.html" onclick="toggleMobileMenu()">उज्जैन का महत्व</a>
 <a class="text-on-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_services" href="#pujas" onclick="toggleMobileMenu()">पूजा सेवाएं</a>
+<a class="text-on-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" href="gallery.html" onclick="toggleMobileMenu()">गैलरी</a>
 <a class="text-on-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_online" href="javascript:void(0)" onclick="toggleMobileMenu(); openOnlinePujaModal()">ऑनलाइन पूजा</a>
 <a class="text-on-surface-variant font-medium font-label-md text-label-md hover:text-tertiary transition-colors duration-200" data-translate="nav_contact" href="#contact" onclick="toggleMobileMenu()">संपर्क करें</a>
 </div>
@@ -677,7 +682,7 @@
 <div class="bg-white/15 text-white px-3 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-2 border border-white/25">
 <span class="material-symbols-outlined text-[14px]">flare</span>
 <span class="lang-hi">✦ शिव आराधना एवं रुद्राभिषेक</span>
-<span class="lang-en hidden">✦ Shiva Worship &amp; Rudrabhishek</span>
+<span class="lang-en hidden">✦ Shiva Worship &amp; Rudrabhishek Puja</span>
 </div>
 <h2 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-white font-bold leading-tight">
 <span class="lang-hi">कष्टों और बाधाओं से मुक्ति पाएं</span>
@@ -1069,7 +1074,7 @@
 </a>
 </div>
 </div>
-<!-- Card 7: Rudrabhishek -->
+<!-- Card 7: Rudrabhishek Puja -->
 <div class="bg-surface rounded-xl p-6 border border-[#F0C060]/30 shadow-[0_4px_20px_-10px_rgba(200,115,10,0.1)] hover:shadow-[0_8px_30px_-10px_rgba(200,115,10,0.2)] transition-all duration-300 flex flex-col h-full relative group hover:-translate-y-1">
 <div class="flex justify-center mb-5 mt-2">
 <div class="p-3 bg-[#D87D0D]/5 rounded-full border border-[#D87D0D]/10 group-hover:bg-[#D87D0D]/10 transition-colors duration-300">
@@ -1091,9 +1096,9 @@
 <div class="text-center mb-4">
 <h3 class="font-headline-md text-headline-md text-[#D87D0D] font-bold tracking-tight">
 <span class="lang-hi">रुद्राभिषेक</span>
-<span class="lang-en hidden">Rudrabhishek</span>
+<span class="lang-en hidden">Rudrabhishek Puja</span>
 </h3>
-<p class="text-xs text-on-surface-variant/60 font-medium tracking-wider uppercase mt-1">Rudrabhishek</p>
+<p class="text-xs text-on-surface-variant/60 font-medium tracking-wider uppercase mt-1">Rudrabhishek Puja</p>
 </div>
 <p class="text-sm text-on-surface-variant/80 text-center line-clamp-2 h-[2.8rem] mb-5 overflow-hidden">
 <span class="lang-hi">भगवान शिव की विशेष पूजा, जो समस्त पापों का नाश करती है और परिवार में सुख, शांति व आरोग्य प्रदान करती है।</span>
@@ -1104,13 +1109,13 @@
 <span class="lang-hi">विवरण देखें</span>
 <span class="lang-en hidden">View Details</span>
 </a>
-<a class="flex-1 bg-[#D87D0D] hover:bg-[#B36203] text-white font-semibold font-label-md py-2 rounded-lg transition-all duration-200 text-center text-xs flex items-center justify-center shadow-sm shadow-[#D87D0D]/10" href="https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Rudrabhishek%20krwani%20hai" rel="noopener noreferrer" target="_blank">
+<a class="flex-1 bg-[#D87D0D] hover:bg-[#B36203] text-white font-semibold font-label-md py-2 rounded-lg transition-all duration-200 text-center text-xs flex items-center justify-center shadow-sm shadow-[#D87D0D]/10" href="https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20Rudrabhishek%20Puja%20krwani%20hai" rel="noopener noreferrer" target="_blank">
 <span class="lang-hi">अभी बुक करें</span>
 <span class="lang-en hidden">Book Now</span>
 </a>
 </div>
 </div>
-<!-- Card 8: Vedic Vastu Shanti -->
+<!-- Card 8: Vastu Shanti Puja -->
 <div class="bg-surface rounded-xl p-6 border border-[#F0C060]/30 shadow-[0_4px_20px_-10px_rgba(200,115,10,0.1)] hover:shadow-[0_8px_30px_-10px_rgba(200,115,10,0.2)] transition-all duration-300 flex flex-col h-full relative group hover:-translate-y-1">
 <div class="flex justify-center mb-5 mt-2">
 <div class="p-3 bg-[#D87D0D]/5 rounded-full border border-[#D87D0D]/10 group-hover:bg-[#D87D0D]/10 transition-colors duration-300">
@@ -1128,10 +1133,10 @@
 </div>
 <div class="text-center mb-4">
 <h3 class="font-headline-md text-headline-md text-[#D87D0D] font-bold tracking-tight">
-<span class="lang-hi">वैदिक वास्तु शांति</span>
-<span class="lang-en hidden">Vedic Vastu Shanti</span>
+<span class="lang-hi">गृह प्रवेश एवं वास्तु शांति</span>
+<span class="lang-en hidden">Grah Pravesh &amp; Vastu Shanti</span>
 </h3>
-<p class="text-xs text-on-surface-variant/60 font-medium tracking-wider uppercase mt-1">Vedic Vastu Shanti</p>
+<p class="text-xs text-on-surface-variant/60 font-medium tracking-wider uppercase mt-1">Vastu Shanti Puja</p>
 </div>
 <p class="text-sm text-on-surface-variant/80 text-center line-clamp-2 h-[2.8rem] mb-5 overflow-hidden">
 <span class="lang-hi">नवीन गृह प्रवेश या व्यावसायिक स्थल पर वास्तु दोषों के निवारण हेतु वैदिक यज्ञ, जो सुख, समृद्धि और सकारात्मक ऊर्जा का संचार करता है।</span>
@@ -1250,7 +1255,7 @@
 </div>
 <div class="text-center mb-4">
 <h3 class="font-headline-md text-headline-md text-[#D87D0D] font-bold tracking-tight">
-<span class="lang-hi">कुण्डली विश्लेषण</span>
+<span class="lang-hi">कुंडली विश्लेषण</span>
 <span class="lang-en hidden">Kundali Analysis</span>
 </h3>
 <p class="text-xs text-on-surface-variant/60 font-medium tracking-wider uppercase mt-1">Kundali Analysis</p>
@@ -1270,7 +1275,37 @@
 </a>
 </div>
 </div>
-<!-- Card 12: Online Puja Booking Promo -->
+<!-- Card 12: Baglamukhi Hawan -->
+<div class="bg-surface rounded-xl p-6 border border-[#F0C060]/30 shadow-[0_4px_20px_-10px_rgba(200,115,10,0.1)] hover:shadow-[0_8px_30px_-10px_rgba(200,115,10,0.2)] transition-all duration-300 flex flex-col h-full relative group hover:-translate-y-1">
+<div class="flex justify-center mb-5 mt-2">
+<div class="p-3 bg-[#D87D0D]/5 rounded-full border border-[#D87D0D]/10 group-hover:bg-[#D87D0D]/10 transition-colors duration-300">
+<span class="material-symbols-outlined text-[48px] text-[#D87D0D]">local_fire_department</span>
+</div>
+</div>
+<div class="text-center mb-4">
+<h3 class="font-headline-md text-headline-md text-[#D87D0D] font-bold tracking-tight">
+<span class="lang-hi">बगलामुखी हवन</span>
+<span class="lang-en hidden">Baglamukhi Hawan</span>
+</h3>
+<p class="text-xs text-on-surface-variant/60 font-medium tracking-wider uppercase mt-1">Baglamukhi Hawan</p>
+</div>
+<p class="text-sm text-on-surface-variant/80 text-center line-clamp-2 h-[2.8rem] mb-5 overflow-hidden">
+<span class="lang-hi">मां बगलामुखी की परंपरा के अनुसार संकल्प, पूजन और हवन की जानकारी व उज्जैन में बुकिंग।</span>
+<span class="lang-en hidden">Learn about the traditional Baglamukhi Hawan, its arrangements, and booking in Ujjain.</span>
+</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/30 flex gap-2 justify-center">
+<a class="flex-1 border-2 border-[#D87D0D] text-[#D87D0D] hover:bg-[#D87D0D]/5 font-semibold font-label-md py-2 rounded-lg transition-all duration-200 text-center text-xs flex items-center justify-center" href="baglamukhi-hawan.html">
+<span class="lang-hi">विवरण देखें</span>
+<span class="lang-en hidden">View Details</span>
+</a>
+<a class="flex-1 bg-[#D87D0D] hover:bg-[#B36203] text-white font-semibold font-label-md py-2 rounded-lg transition-all duration-200 text-center text-xs flex items-center justify-center shadow-sm shadow-[#D87D0D]/10" href="https://wa.me/916265066857?text=Jai%20Shree%20Mahakal%2C%20mujhe%20Ujjain%20mein%20Baglamukhi%20Hawan%20ki%20jankari%20chahiye" target="_blank" rel="noopener noreferrer">
+<span class="lang-hi">अभी पूछें</span>
+<span class="lang-en hidden">Enquire Now</span>
+</a>
+</div>
+</div>
+
+<!-- Card 13: Online Puja Booking Promo -->
 <div class="bg-gradient-to-br from-[#fffdfa] to-[#fff5ea] dark:from-[#353027] dark:to-[#443b30] rounded-xl p-6 border-2 border-dashed border-[#D87D0D]/40 shadow-[0_4px_20px_-10px_rgba(200,115,10,0.15)] hover:shadow-[0_8px_30px_-10px_rgba(200,115,10,0.3)] transition-all duration-300 flex flex-col h-full relative group hover:-translate-y-1">
 <div class="flex justify-center mb-5 mt-2">
 <div class="p-3 bg-[#D87D0D]/10 rounded-full border border-[#D87D0D]/20 group-hover:bg-[#D87D0D]/25 transition-colors duration-300">
@@ -1315,18 +1350,87 @@
 </div>
 </div>
 </section>
+<!-- Why Choose Us -->
+<section class="py-xl bg-[#FFF8EB] border-t border-[#D99B35]/25 relative" id="why-choose">
+<div class="absolute inset-0 sacred-pattern pointer-events-none opacity-[0.035]"></div>
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop relative">
+<div class="text-center max-w-[760px] mx-auto mb-lg">
+<span class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#D99B35]/35 bg-white/70 text-[#6D171D] text-xs font-bold tracking-[.12em]">विश्वास • परंपरा • स्पष्टता</span>
+<h2 class="font-headline-lg text-headline-lg text-[#6D171D] mt-4">उज्जैन में पूजा बुकिंग के लिए क्यों चुनें?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3">सीधा संपर्क, व्यक्तिगत संकल्प और पूजा से जुड़ी स्पष्ट जानकारी—एक भरोसेमंद अनुभव के लिए।</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+<article class="bg-white/85 rounded-2xl p-6 border border-[#D99B35]/25 shadow-sm">
+<span class="material-symbols-outlined text-[#D99B35] text-3xl">verified_user</span>
+<h3 class="font-headline-md text-lg text-[#6D171D] font-bold mt-4">सीधा पंडित संपर्क</h3>
+<p class="text-sm text-on-surface-variant leading-7 mt-2">बिचौलियों के बिना फोन या WhatsApp पर पूजा से जुड़ी जानकारी और बुकिंग पूछें।</p>
+</article>
+<article class="bg-white/85 rounded-2xl p-6 border border-[#D99B35]/25 shadow-sm">
+<span class="material-symbols-outlined text-[#D99B35] text-3xl">temple_hindu</span>
+<h3 class="font-headline-md text-lg text-[#6D171D] font-bold mt-4">उज्जैन आधारित सेवा</h3>
+<p class="text-sm text-on-surface-variant leading-7 mt-2">मंगलनाथ, महाकाल और शिप्रा क्षेत्र से जुड़ी पूजा सेवाओं की स्थानीय जानकारी।</p>
+</article>
+<article class="bg-white/85 rounded-2xl p-6 border border-[#D99B35]/25 shadow-sm">
+<span class="material-symbols-outlined text-[#D99B35] text-3xl">assignment_turned_in</span>
+<h3 class="font-headline-md text-lg text-[#6D171D] font-bold mt-4">व्यक्तिगत संकल्प</h3>
+<p class="text-sm text-on-surface-variant leading-7 mt-2">नाम, गोत्र और जन्म विवरण के आधार पर पूजा का संकल्प और विधि की पुष्टि।</p>
+</article>
+<article class="bg-white/85 rounded-2xl p-6 border border-[#D99B35]/25 shadow-sm">
+<span class="material-symbols-outlined text-[#D99B35] text-3xl">video_camera_front</span>
+<h3 class="font-headline-md text-lg text-[#6D171D] font-bold mt-4">लाइव ऑनलाइन विकल्प</h3>
+<p class="text-sm text-on-surface-variant leading-7 mt-2">उज्जैन आने में असमर्थ श्रद्धालुओं के लिए लाइव वीडियो संकल्प की सुविधा।</p>
+</article>
+</div>
+</div>
+</section>
+<!-- Puja Process -->
+<section class="py-xl bg-[#6D171D] text-white relative overflow-hidden premium-process" id="puja-process">
+<div class="absolute inset-0 sacred-pattern pointer-events-none opacity-[0.08]"></div>
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop relative">
+<div class="text-center max-w-[720px] mx-auto mb-lg">
+<span class="text-[#EFC675] text-xs font-bold tracking-[.16em] uppercase">सरल पूजा बुकिंग प्रक्रिया</span>
+<h2 class="font-headline-lg text-headline-lg text-white mt-3">पूजा की प्रक्रिया</h2>
+<p class="text-white/80 mt-3">पूजा की जानकारी से पुष्टि तक चार आसान चरण।</p>
+</div>
+<div class="premium-process-grid grid grid-cols-1 md:grid-cols-4 gap-5">
+<div class="premium-process-step rounded-2xl border border-white/15 bg-white/[0.07] p-6">
+<span class="w-10 h-10 rounded-full bg-[#D99B35] text-[#4F1015] flex items-center justify-center font-bold">1</span>
+<h3 class="font-headline-md text-lg font-bold mt-4">संपर्क करें</h3>
+<p class="text-sm text-white/75 leading-7 mt-2">फोन या WhatsApp पर अपनी पूजा और आवश्यकता बताएं।</p>
+</div>
+<div class="premium-process-step rounded-2xl border border-white/15 bg-white/[0.07] p-6">
+<span class="w-10 h-10 rounded-full bg-[#D99B35] text-[#4F1015] flex items-center justify-center font-bold">2</span>
+<h3 class="font-headline-md text-lg font-bold mt-4">विवरण साझा करें</h3>
+<p class="text-sm text-white/75 leading-7 mt-2">नाम, गोत्र, जन्म विवरण और उपलब्ध तिथि की जानकारी दें।</p>
+</div>
+<div class="premium-process-step rounded-2xl border border-white/15 bg-white/[0.07] p-6">
+<span class="w-10 h-10 rounded-full bg-[#D99B35] text-[#4F1015] flex items-center justify-center font-bold">3</span>
+<h3 class="font-headline-md text-lg font-bold mt-4">तिथि और विधि की पुष्टि</h3>
+<p class="text-sm text-white/75 leading-7 mt-2">माहौल, पूजा की विधि, सामग्री और अपेक्षित समय की पुष्टि करें।</p>
+</div>
+<div class="premium-process-step rounded-2xl border border-white/15 bg-white/[0.07] p-6">
+<span class="w-10 h-10 rounded-full bg-[#D99B35] text-[#4F1015] flex items-center justify-center font-bold">4</span>
+<h3 class="font-headline-md text-lg font-bold mt-4">पूजा संपन्न</h3>
+<p class="text-sm text-white/75 leading-7 mt-2">पंडित जी द्वारा निर्धारित विधि से पूजा और आवश्यक मार्गदर्शन प्राप्त करें।</p>
+</div>
+</div>
+<div class="text-center mt-8">
+<a href="tel:+916265066857" class="inline-flex items-center gap-2 bg-[#D99B35] hover:bg-[#EFC675] text-[#4F1015] font-bold px-6 py-3 rounded-lg transition-all">पूजा के लिए कॉल करें <span class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+</div>
+</div>
+</section>
 <!-- Dosh Checker Quiz Section -->
-<section class="py-xl bg-[#FFF8F2] border-t border-outline-variant/30 relative" id="dosh-checker">
+<section class="py-xl bg-[#FFF8F2] border-t border-outline-variant/30 relative premium-dosh" id="dosh-checker">
 <!-- Background pattern overlay -->
 <div class="absolute inset-0 sacred-pattern pointer-events-none opacity-[0.03]"></div>
 <div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
 <div class="text-center mb-lg">
 <span class="material-symbols-outlined text-tertiary mb-2" style="font-variation-settings: 'FILL' 1;">psychology_alt</span>
-<h2 class="font-headline-lg text-headline-lg text-on-background">दोष निवारण कैलकुलेटर | Astro Dosh Analyzer</h2>
+<h2 class="font-headline-lg text-headline-lg text-on-background">Astro Dosh Analyzer | प्राथमिक लक्षण परीक्षण</h2>
 <p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-[600px] mx-auto">क्या आपकी कुंडली में कालसर्प, मंगल या पितृ दोष है? अपने लक्षणों को चुनकर तुरंत प्राथमिक रिपोर्ट प्राप्त करें।</p>
 </div>
-<div class="bg-surface border border-[#F0C060]/30 rounded-3xl p-6 md:p-8 max-w-[750px] mx-auto shadow-sm">
-<div class="text-center py-4" id="quiz-intro">
+<div class="premium-dosh-panel bg-surface border border-[#F0C060]/30 rounded-3xl p-6 md:p-8 max-w-[750px] mx-auto shadow-sm">
+<div class="premium-dosh-intro text-center py-4" id="quiz-intro">
 <p class="font-bold text-[#800000] text-lg md:text-xl mb-4">कुंडली दोष स्व-परीक्षण (1 मिनट का आसान टेस्ट)</p>
 <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
                     नीचे दिए गए लक्षणों में से जो लक्षण आप अपने जीवन में महसूस कर रहे हैं, उन पर टिक लगाएं। हमारा वैदिक एल्गोरिदम आपके लिए प्राथमिक दोष विश्लेषण तैयार करेगा।
@@ -1400,7 +1504,7 @@
                 </div>
 <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center">
 <button class="px-5 py-2.5 border border-outline-variant hover:bg-outline-variant/10 text-on-surface text-sm font-semibold rounded-lg transition-colors" onclick="resetDoshQuiz()">दोबारा जांचें</button>
-<a class="px-6 py-2.5 bg-[#25D366] hover:bg-[#128C7E] text-white font-bold text-sm rounded-lg shadow-md transition-colors inline-flex items-center justify-center gap-2" id="whatsapp-dosh-btn" href="https://wa.me/916265066857?text=पंडित%20जी%20प्रणाम,%20मुझे%20दोष%20निवारण%20उपाय%20जानना%20है" rel="noopener noreferrer" href="https://wa.me/916265066857?text=पंडित%20जी%20प्रणाम,%20मुझे%20दोष%20निवारण%20उपाय%20जानना%20है" target="_blank" rel="noopener noreferrer">
+<a class="px-6 py-2.5 bg-[#25D366] hover:bg-[#128C7E] text-white font-bold text-sm rounded-lg shadow-md transition-colors inline-flex items-center justify-center gap-2" id="whatsapp-dosh-btn" href="https://wa.me/916265066857?text=पंडित%20जी%20प्रणाम,%20मुझे%20दोष%20निवारण%20उपाय%20जानना%20है" rel="noopener noreferrer" target="_blank">
 <svg fill="currentColor" height="18" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg">
 <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.33 4.982L2 22l5.209-1.366a9.994 9.994 0 0 0 4.8 1.22h.004c5.507 0 9.99-4.478 9.99-9.985 0-2.67-1.037-5.178-2.92-7.062C17.195 2.925 14.685 2 12.012 2zm5.727 14.183c-.235.667-1.171 1.233-1.628 1.272-.457.04-1.03.049-1.67-.156-2.585-.826-4.298-3.43-4.427-3.6-.13-.172-1.058-1.408-1.058-2.684 0-1.276.673-1.905.912-2.152.24-.247.522-.308.697-.308.174 0 .348.003.501.01.16.008.375-.06.586.448.216.52.74 1.794.805 1.925.065.13.109.28.022.453-.087.174-.13.28-.26.435-.13.155-.274.346-.392.464-.13.13-.267.272-.115.53.152.256.678 1.11 1.46 1.803.998.887 1.84 1.166 2.102 1.295.263.13.414.11.568-.063.154-.173.66-.767.835-1.026.175-.26.35-.216.59-.128.24.087 1.52.716 1.782.846.262.13.435.195.5.304.065.109.065.63-.17 1.297z"></path>
 </svg>
@@ -1509,17 +1613,17 @@ function calculateDoshResult() {
 
 
 <!-- Gallery Section -->
-<section class="py-xl bg-surface-container-low border-b border-outline-variant/50 relative overflow-hidden" id="gallery">
+<section class="py-xl bg-surface-container-low border-b border-outline-variant/50 relative overflow-hidden premium-gallery" id="gallery">
 <div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop mb-lg text-center">
 <h2 class="font-headline-lg text-headline-lg text-on-background">पूजा की झलकियां</h2>
 <p class="font-body-md text-body-md text-on-surface-variant mt-2">Glimpses of Our Sacred Pujas</p>
 </div>
 <!-- Scrolling Track Container -->
-<div class="relative w-full overflow-hidden py-4">
+<div class="premium-gallery-shell relative w-full overflow-hidden py-4">
 <!-- Fade overlays on sides for premium look -->
 <div class="absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-surface-container-low to-transparent z-10 pointer-events-none"></div>
 <div class="absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-surface-container-low to-transparent z-10 pointer-events-none"></div>
-<div class="gallery-track">
+<div class="gallery-track" id="gallery-track">
 <!-- Card 1 -->
 <button aria-label="वैदिक पूजा फोटो गैलरी 1 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-1.webp')" type="button">
 <img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-1.webp" width="280"/></button>
@@ -1577,6 +1681,11 @@ function calculateDoshResult() {
 <img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-9.webp" width="280"/></button>
 </div>
 </div>
+<div class="premium-gallery-controls flex items-center justify-center gap-3 mt-5">
+<button type="button" aria-label="गैलरी पीछे देखें" class="gallery-control" onclick="moveGallery(-1)">←</button>
+<span class="text-xs font-semibold text-[#82766C]">Swipe / drag to explore</span>
+<button type="button" aria-label="गैलरी आगे देखें" class="gallery-control" onclick="moveGallery(1)">→</button>
+</div>
 </section>
 <!-- Lightbox Modal -->
 <div aria-label="फोटो गैलरी व्यूअर" aria-modal="true" class="fixed inset-0 bg-black/70 z-50 hidden items-center justify-center p-4 backdrop-blur-sm transition-all duration-300" id="gallery-lightbox" role="dialog">
@@ -1620,6 +1729,21 @@ lightboxImg.src = src;
 lightbox.classList.remove('hidden');
 lightbox.classList.add('flex');
 document.body.style.overflow = 'hidden';
+}
+
+function moveGallery(direction) {
+    const track = document.getElementById('gallery-track');
+    if (!track) return;
+    track.style.animation = 'none';
+    const current = Number(track.dataset.galleryOffset || 0);
+    const next = current + direction * 320;
+    track.dataset.galleryOffset = String(next);
+    track.style.transform = `translateX(${next}px)`;
+    window.setTimeout(() => {
+        track.style.animation = '';
+        track.style.transform = '';
+        track.dataset.galleryOffset = '0';
+    }, 1200);
 }
 
 function closeLightbox() {
@@ -1761,7 +1885,7 @@ function submitOnlinePujaForm(event) {
 </div>
 </div>
 <div class="mt-5">
-<a class="w-full text-center block py-2 bg-gradient-to-r from-[#D87D0D] to-[#A3371b] text-white rounded-lg text-sm font-semibold transition-all duration-200 hover:opacity-95" href="https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%2013%20July%20Rudrabhishek%20muhurat%20book%20krna%20hai" target="_blank">यह मुहूर्त बुक करें</a>
+<a class="w-full text-center block py-2 bg-gradient-to-r from-[#D87D0D] to-[#A3371b] text-white rounded-lg text-sm font-semibold transition-all duration-200 hover:opacity-95" href="https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%2013%20July%20Rudrabhishek%20Puja%20muhurat%20book%20krna%20hai" target="_blank">यह मुहूर्त बुक करें</a>
 </div>
 </div>
 <!-- Card 4 -->
@@ -1833,7 +1957,7 @@ function submitOnlinePujaForm(event) {
 </div>
 </div>
 <div class="mt-5">
-<a class="w-full text-center block py-2 bg-gradient-to-r from-[#D87D0D] to-[#A3371b] text-white rounded-lg text-sm font-semibold transition-all duration-200 hover:opacity-95" href="https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%2026%20Oct%20Rudrabhishek%20muhurat%20book%20krna%20hai" target="_blank">यह मुहूर्त बुक करें</a>
+<a class="w-full text-center block py-2 bg-gradient-to-r from-[#D87D0D] to-[#A3371b] text-white rounded-lg text-sm font-semibold transition-all duration-200 hover:opacity-95" href="https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%2026%20Oct%20Rudrabhishek%20Puja%20muhurat%20book%20krna%20hai" target="_blank">यह मुहूर्त बुक करें</a>
 </div>
 </div>
 </div>
@@ -1909,10 +2033,10 @@ function autoUpdateMuhurats() {
     const mapping = [
         { cat: 'kaalsarp', data: upcomingKaalsarp[0], bookingPrefix: 'Kaal Sarp Dosh Puja' },
         { cat: 'mangal', data: upcomingMangal[0], bookingPrefix: 'Mangal Dosh Puja' },
-        { cat: 'rudra', data: upcomingRudra[0], bookingPrefix: 'Rudrabhishek' },
+        { cat: 'rudra', data: upcomingRudra[0], bookingPrefix: 'Rudrabhishek Puja' },
         { cat: 'kaalsarp', data: upcomingKaalsarp[1], bookingPrefix: 'Kaal Sarp Dosh Puja' },
         { cat: 'mangal', data: upcomingMangal[1], bookingPrefix: 'Mangal Dosh Puja' },
-        { cat: 'rudra', data: upcomingRudra[1], bookingPrefix: 'Rudrabhishek' }
+        { cat: 'rudra', data: upcomingRudra[1], bookingPrefix: 'Rudrabhishek Puja' }
     ];
 
     mapping.forEach((item, index) => {
@@ -2729,6 +2853,7 @@ function goToSlide(index) {
 }
 
 function startCarousel() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     carouselInterval = setInterval(() => {
         if (!isPaused) {
             nextSlide();
@@ -2759,17 +2884,44 @@ document.addEventListener('DOMContentLoaded', () => {
         heroSection.addEventListener('mouseleave', resumeCarousel);
     }
 });
+
+document.addEventListener('DOMContentLoaded', () => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+
+    const revealTargets = document.querySelectorAll([
+        'main > section:not(#Hero-Section):not(.sr-only)',
+        '#pujas .grid > .group',
+        '#muhurat-grid .muhurat-card',
+        '#faq-accordion-container .faq-item',
+        '#contact .grid > a'
+    ].join(','));
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.05, rootMargin: '0px 0px -24px 0px' });
+
+    revealTargets.forEach((element, index) => {
+        element.classList.add('ui-reveal');
+        element.style.setProperty('--reveal-delay', `${(index % 5) * 55}ms`);
+        observer.observe(element);
+    });
+});
 </script>
 <!-- FAQs Section -->
-<section class="py-xl bg-surface-container-low border-t border-outline-variant/30 relative" id="faq">
-<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<section class="py-xl bg-surface-container-low border-t border-outline-variant/30 relative premium-faq" id="faq">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop premium-faq-head">
 <div class="text-center mb-lg">
 <span class="material-symbols-outlined text-tertiary mb-2" style="font-variation-settings: 'FILL' 1;">help</span>
 <h2 class="font-headline-lg text-headline-lg text-on-background">बार-बार पूछे जाने वाले प्रश्न | FAQs about Pujas in Ujjain</h2>
 <p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-[600px] mx-auto">उज्जैन में पूजा बुकिंग, कालसर्प और मंगल दोष निवारण पूजा से जुड़े सामान्य प्रश्नों के उत्तर।</p>
 </div>
 <!-- Category Filter Pills -->
-<div class="flex items-center justify-center gap-2 overflow-x-auto pb-3 mb-6 max-w-[800px] mx-auto no-scrollbar">
+<div class="premium-faq-filters flex flex-wrap items-center justify-center gap-2 pb-3 mb-6 max-w-[800px] mx-auto">
     <button class="faq-filter-btn px-4 py-2 rounded-full text-xs md:text-sm font-semibold transition-all duration-200 bg-primary text-white shadow-md whitespace-nowrap" onclick="filterFaq('all', this)">सभी प्रश्न (All FAQs)</button>
     <button class="faq-filter-btn px-4 py-2 rounded-full text-xs md:text-sm font-semibold transition-all duration-200 bg-surface text-on-surface-variant border border-outline-variant/40 hover:bg-outline-variant/10 whitespace-nowrap" onclick="filterFaq('overview', this)">मूल परिचय</button>
     <button class="faq-filter-btn px-4 py-2 rounded-full text-xs md:text-sm font-semibold transition-all duration-200 bg-surface text-on-surface-variant border border-outline-variant/40 hover:bg-outline-variant/10 whitespace-nowrap" onclick="filterFaq('pandit', this)">उज्जैन पंडित खोज</button>
@@ -2778,7 +2930,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <button class="faq-filter-btn px-4 py-2 rounded-full text-xs md:text-sm font-semibold transition-all duration-200 bg-surface text-on-surface-variant border border-outline-variant/40 hover:bg-outline-variant/10 whitespace-nowrap" onclick="filterFaq('rules', this)">नियम, वेशभूषा व अन्य</button>
 </div>
 
-<div class="max-w-[800px] mx-auto space-y-4" id="faq-accordion-container">
+<div class="premium-faq-list max-w-[900px] mx-auto space-y-4" id="faq-accordion-container">
 
 <!-- FAQ 0: What is Mangal Dosh Puja Ujjain -->
 <div class="faq-item border border-[#F0C060]/30 rounded-xl bg-surface transition-all duration-300 shadow-sm" data-category="overview mangal">
@@ -2829,7 +2981,7 @@ document.addEventListener('DOMContentLoaded', () => {
         </p>
         <ul class="mt-2 space-y-1 text-xs md:text-sm text-gray-700 dark:text-gray-300 list-disc list-inside">
             <li><strong>Significance of Ujjain:</strong> Ruled by Lord Mahakaleshwar (Lord of Time and Death); ideal for neutralizing Rahu-Ketu blockages.</li>
-            <li><strong>Core Ritual:</strong> Rahu-Ketu Shanti, silver Nag-Nagin pujan, Rudrabhishek, and sacred Shipra immersion.</li>
+            <li><strong>Core Ritual:</strong> Rahu-Ketu Shanti, silver Nag-Nagin pujan, Rudrabhishek Puja, and sacred Shipra immersion.</li>
             <li><strong>Primary Benefits:</strong> Dissolves career roadblocks, snake nightmares, mental restlessness, and sudden financial drops.</li>
             <li><strong>Priest Helpline:</strong> Pandit Sourbh Ji (+91-6265066857).</li>
         </ul>
@@ -3332,7 +3484,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <strong class="text-primary">Direct Answer:</strong> A complete Vedic Kaal Sarp Dosh Puja in Ujjain takes <strong>2 to 3 hours</strong> to complete, following strict purity and ritual guidelines.
         </p>
         <ul class="mt-2 space-y-1 text-xs md:text-sm text-gray-700 dark:text-gray-300 list-disc list-inside">
-            <li><strong>Duration:</strong> 2 to 3 hours (Includes Ganpati Pujan, Navgrah Sthapana, Rahu-Ketu Jap, Rudrabhishek, and Havan).</li>
+            <li><strong>Duration:</strong> 2 to 3 hours (Includes Ganpati Pujan, Navgrah Sthapana, Rahu-Ketu Jap, Rudrabhishek Puja, and Havan).</li>
             <li><strong>Key Rules (Do's & Don'ts):</strong>
                 <ol class="list-decimal list-inside ml-2 mt-1 space-y-1">
                     <li>Fasting: Maintain a light fast (फलहार) until the pujan and havan conclude.</li>
@@ -3524,6 +3676,7 @@ function toggleFaq(index) {
     // Close all FAQs first
     document.querySelectorAll('.faq-content').forEach(c => {
         c.style.maxHeight = '0px';
+         c.classList.add('max-h-0');
     });
     document.querySelectorAll('[id^="faq-icon-"]').forEach(ic => {
         ic.classList.remove('rotate-180');
@@ -3531,6 +3684,7 @@ function toggleFaq(index) {
     
     // Open the clicked one if it was closed
     if (!isOpen) {
+        content.classList.remove('max-h-0');
         content.style.maxHeight = content.scrollHeight + 'px';
         if (icon) icon.classList.add('rotate-180');
     }
@@ -3614,7 +3768,7 @@ function filterFaq(category, btn) {
 <div class="w-16 h-1 bg-secondary-container rounded-full mb-4"></div>
 <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
 <span class="lang-hi">उज्जैन में कालसर्प दोष पूजा, मंगल दोष निवारण, नवग्रह शांति, रुद्र अभिषेक या अन्य किसी भी वैदिक अनुष्ठान हेतु शुभ मुहूर्त जानने एवं बुकिंग के लिए सीधे संपर्क करें।</span>
-<span class="lang-en hidden">Contact directly for booking and auspicious Muhurat for Kaal Sarp Dosh Puja, Mangal Dosh Nivaran, Navgrah Shanti, Rudrabhishek or any other Vedic ritual in Ujjain.</span>
+<span class="lang-en hidden">Contact directly for booking and auspicious Muhurat for Kaal Sarp Dosh Puja, Mangal Dosh Nivaran, Navgrah Shanti, Rudrabhishek Puja or any other Vedic ritual in Ujjain.</span>
 </p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 w-full max-w-2xl text-left">
 <!-- Phone Card -->
@@ -3689,8 +3843,67 @@ function filterFaq(category, btn) {
 <span class="lang-en hidden">What devotees say about the rituals performed by Pandit Sourabh Ji</span>
 </p>
 </div>
+<div class="max-w-[1120px] mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-[1.35fr_.65fr] gap-5">
+<article class="review-feature-card relative overflow-hidden rounded-[28px] p-7 md:p-9 bg-[#71340F] text-white shadow-[0_24px_70px_rgba(113,52,15,.18)]">
+<div class="absolute -right-12 -top-16 w-52 h-52 rounded-full border border-[#E9A23B]/25"></div>
+<div class="absolute -right-5 -top-8 w-36 h-36 rounded-full border border-[#E9A23B]/20"></div>
+<div class="relative">
+<div class="flex items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-[#E9A23B] text-[#71340F] flex items-center justify-center font-bold text-lg">R</div>
+<div><h3 class="font-bold text-base">Raghuveer Singh Rajput</h3><p class="text-xs text-white/65 mt-1">Google Review · 5 stars</p></div>
+</div>
+<span class="text-4xl text-[#E9A23B] leading-none">“</span>
+</div>
+<div class="flex text-[#E9A23B] text-lg tracking-widest mt-7" aria-label="5 out of 5 stars">★★★★★</div>
+<blockquote class="mt-4 text-xl md:text-2xl leading-relaxed font-medium">
+<span class="lang-hi">जय श्री महाकाल। सौरभ शर्मा जी ने पूजा को बहुत अच्छे से संपन्न किया और हर बात को सरलता से समझाया।</span>
+<span class="lang-en hidden">Jai Shree Mahakal. Sourabh Sharma Ji performed the puja beautifully and explained every part clearly.</span>
+</blockquote>
+<a class="inline-flex items-center gap-2 mt-7 text-sm font-bold text-[#F5C876] hover:text-white transition-colors" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
+Google पर पूरा रिव्यू देखें <span aria-hidden="true">→</span>
+</a>
+</div>
+</article>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5">
+<article class="review-mini-card rounded-[24px] p-6 bg-white border border-[#D96B13]/20 shadow-[0_14px_40px_rgba(113,52,15,.08)]">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-[#D96B13] text-white flex items-center justify-center font-bold">A</div>
+<div><h3 class="font-bold text-sm text-[#241B16]">Abhishek Mewada</h3><div class="text-[#E9A23B] text-xs tracking-widest mt-1">★★★★★</div></div>
+</div>
+<span class="text-[#D96B13] text-2xl">“</span>
+</div>
+<p class="text-sm text-[#82766C] leading-7 mt-4">
+<span class="lang-hi">जय श्री महाकाल। पंडित जी से पूजा करवाकर बहुत अच्छा लगा।</span>
+<span class="lang-en hidden">Jai Shree Mahakal. It felt wonderful to have the puja performed by Pandit Ji.</span>
+</p>
+</article>
+<article class="review-mini-card rounded-[24px] p-6 bg-white border border-[#D96B13]/20 shadow-[0_14px_40px_rgba(113,52,15,.08)]">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-[#A8430A] text-white flex items-center justify-center font-bold">S</div>
+<div><h3 class="font-bold text-sm text-[#241B16]">Sumit Chaubey</h3><div class="text-[#E9A23B] text-xs tracking-widest mt-1">★★★★★</div></div>
+</div>
+<span class="text-[#D96B13] text-2xl">“</span>
+</div>
+<p class="text-sm text-[#82766C] leading-7 mt-4">
+<span class="lang-hi">पंडित जी से पूजा करवाकर बहुत अच्छा लगा। जय श्री महाकाल।</span>
+<span class="lang-en hidden">It felt wonderful to have the puja performed by Pandit Ji. Jai Shree Mahakal.</span>
+</p>
+</article>
+</div>
+</div>
+<div class="mt-6 flex flex-wrap items-center justify-center gap-3 text-sm text-[#82766C]">
+<span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#D96B13]/15">
+<span class="text-[#E9A23B]">★★★★★</span><strong class="text-[#71340F]">Google Reviews</strong>
+</span>
+<span class="px-4 py-2 rounded-full bg-white border border-[#D96B13]/15">उज्जैन के श्रद्धालुओं के अनुभव</span>
+</div>
+</div>
 <!-- Sliding Tracks Container -->
-<div class="relative w-full overflow-hidden py-2 flex flex-col gap-4">
+<div class="review-legacy relative w-full overflow-hidden py-2 flex flex-col gap-4">
 <!-- Fade overlays on sides -->
 <div class="absolute inset-y-0 left-0 w-20 bg-gradient-to-r from-surface to-transparent z-10 pointer-events-none"></div>
 <div class="absolute inset-y-0 right-0 w-20 bg-gradient-to-l from-surface to-transparent z-10 pointer-events-none"></div>
@@ -4207,21 +4420,45 @@ function filterFaq(category, btn) {
 }
 </style>
 <!-- Footer -->
-<footer class="bg-tertiary dark:bg-tertiary-container full-width border-t border-tertiary-container/30 flat text-on-tertiary dark:text-on-tertiary-container mt-auto">
-<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-lg max-w-max-width mx-auto gap-md">
-<div class="flex flex-col items-center md:items-start gap-2">
-<span class="font-headline-sm text-headline-sm font-bold text-secondary-fixed" data-translate="footer_title">पंडित सौरभ जी</span>
-<span class="font-body-md text-body-md opacity-80 text-center md:text-left" data-translate="footer_desc">© 2026 पंडित सौरभ जी - उज्जैन के  वैदिक ज्योतिषाचार्य</span>
-<div class="flex flex-wrap gap-x-4 gap-y-1 text-xs opacity-90 mt-1 justify-center md:justify-start">
-<a class="hover:text-secondary-fixed flex items-center gap-1" href="tel:+916265066857"><span class="material-symbols-outlined text-[14px]">call</span>+91 62650 66857</a>
-<a class="hover:text-secondary-fixed flex items-center gap-1" href="mailto:monuuguruujn@gmail.com"><span class="material-symbols-outlined text-[14px]">mail</span>monuuguruujn@gmail.com</a>
+<footer class="premium-footer mt-auto">
+<div class="premium-footer-glow"></div>
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-16 relative">
+<div class="premium-footer-grid grid grid-cols-1 md:grid-cols-[1.25fr_.75fr_.75fr] gap-10 md:gap-14">
+<div>
+<div class="flex items-center gap-3">
+<span class="w-12 h-12 rounded-full bg-[#E9A23B] text-[#71340F] flex items-center justify-center text-3xl font-serif">ॐ</span>
+<div><span class="block text-xl font-bold text-white">पंडित सौरभ जी</span><span class="block text-xs tracking-[.18em] text-[#F5C876] mt-1">वैदिक पूजा एवं ज्योतिष</span></div>
+</div>
+<p class="text-sm text-white/72 leading-7 mt-5 max-w-[420px]">उज्जैन में वैदिक पूजा, मंत्र जाप, ज्योतिष परामर्श और व्यक्तिगत संकल्प से जुड़ी जानकारी एवं बुकिंग सहायता।</p>
+<div class="flex flex-wrap gap-3 mt-6">
+<a class="premium-footer-contact" href="tel:+916265066857"><span class="material-symbols-outlined text-[18px]">call</span>+91 62650 66857</a>
+<a class="premium-footer-contact" href="https://wa.me/916265066857" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span>WhatsApp</a>
 </div>
 </div>
-<div class="flex flex-wrap justify-center gap-4 mt-4 md:mt-0">
-<a class="font-label-sm text-label-sm text-secondary-fixed hover:underline transition-all" href="importance-of-ujjain.html">उज्जैन का महत्व (Importance of Ujjain)</a>
-<a class="font-label-sm text-label-sm text-on-tertiary/80 dark:text-on-tertiary-container/80 hover:text-secondary-fixed transition-all outline-none focus:underline focus:decoration-secondary-fixed" data-translate="footer_privacy" href="#">गोपनीयता नीति</a>
-<a class="font-label-sm text-label-sm text-on-tertiary/80 dark:text-on-tertiary-container/80 hover:text-secondary-fixed transition-all outline-none focus:underline focus:decoration-secondary-fixed" data-translate="footer_terms" href="#">सेवा की शर्तें</a>
-<a class="font-label-sm text-label-sm text-on-tertiary/80 dark:text-on-tertiary-container/80 hover:text-secondary-fixed transition-all outline-none focus:underline focus:decoration-secondary-fixed" data-translate="footer_disclaimer" href="#">अस्वीकरण</a>
+<div>
+<h2 class="text-sm font-bold text-[#F5C876] tracking-[.12em] uppercase">पूजा सेवाएं</h2>
+<div class="flex flex-col gap-3 mt-5 text-sm text-white/78">
+<a href="kaal-sarp-dosh-puja.html" class="hover:text-[#F5C876] transition-colors">कालसर्प दोष पूजा</a>
+<a href="mangal-dosh-puja.html" class="hover:text-[#F5C876] transition-colors">मंगल दोष पूजा</a>
+<a href="pitri-dosh-puja.html" class="hover:text-[#F5C876] transition-colors">पितृ दोष शांति</a>
+<a href="rudrabhishek.html" class="hover:text-[#F5C876] transition-colors">रुद्राभिषेक</a>
+<a href="pujas.html" class="hover:text-[#F5C876] transition-colors">सभी पूजा सेवाएं</a>
+</div>
+</div>
+<div>
+<h2 class="text-sm font-bold text-[#F5C876] tracking-[.12em] uppercase">महत्वपूर्ण लिंक</h2>
+<div class="flex flex-col gap-3 mt-5 text-sm text-white/78">
+<a href="importance-of-ujjain.html" class="hover:text-[#F5C876] transition-colors">उज्जैन का महत्व</a>
+<a href="privacy-policy.html" class="hover:text-[#F5C876] transition-colors">गोपनीयता नीति</a>
+<a href="terms.html" class="hover:text-[#F5C876] transition-colors">सेवा की शर्तें</a>
+<a href="disclaimer.html" class="hover:text-[#F5C876] transition-colors">अस्वीकरण</a>
+<a href="mailto:monuuguruujn@gmail.com" class="hover:text-[#F5C876] transition-colors">ईमेल संपर्क</a>
+</div>
+</div>
+</div>
+<div class="premium-footer-bottom mt-12 pt-6 border-t border-white/12 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-white/60">
+<p>© 2026 पंडित सौरभ जी · उज्जैन, मध्य प्रदेश</p>
+<p>वैदिक पूजा · ज्योतिष परामर्श · व्यक्तिगत संकल्प</p>
 </div>
 </div>
 </footer>
@@ -4304,6 +4541,79 @@ function filterFaq(category, btn) {
       display: none;
     }
   }
+
+  :root {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+  }
+  #pujas .group,
+  #muhurat-grid .muhurat-card,
+  #faq-accordion-container .faq-item,
+  #contact .grid > a {
+    transition: border-color 240ms ease, box-shadow 240ms ease, background-color 240ms ease, translate 240ms ease;
+  }
+  #pujas .group:hover,
+  #muhurat-grid .muhurat-card:hover,
+  #faq-accordion-container .faq-item:hover,
+  #contact .grid > a:hover {
+    border-color: rgba(216, 125, 13, 0.55);
+    box-shadow: 0 14px 32px rgba(120, 67, 19, 0.12);
+    translate: 0 -4px;
+  }
+  #pujas .group svg,
+  #pujas .group .material-symbols-outlined {
+    transition: transform 280ms ease;
+  }
+  #pujas .group:hover svg,
+  #pujas .group:hover .material-symbols-outlined {
+    transform: scale(1.08);
+  }
+  #about img {
+    transition: transform 450ms ease;
+  }
+  #about img:hover {
+    transform: scale(1.035);
+  }
+  .ui-reveal {
+    opacity: 0;
+    translate: 0 16px;
+    transition: opacity 560ms ease var(--reveal-delay, 0ms), translate 560ms ease var(--reveal-delay, 0ms);
+  }
+  .ui-reveal.is-visible {
+    opacity: 1;
+    translate: 0 0;
+  }
+  :focus-visible {
+    outline: 3px solid #d87d0d;
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    .badge-float-1,
+    .badge-float-2,
+    .badge-float-3,
+    .kundali-float,
+    .gallery-track,
+    .review-track-left,
+    .review-track-right {
+      animation: none !important;
+    }
+    .hero-slide,
+    .ui-reveal,
+    #pujas .group,
+    #muhurat-grid .muhurat-card,
+    #faq-accordion-container .faq-item,
+    #contact .grid > a,
+    #about img {
+      transition: none !important;
+      translate: none;
+    }
+    .ui-reveal {
+      opacity: 1;
+    }
+  }
 </style>
 <a class="whatsapp-float" href="https://wa.me/916265066857?text=Jai%20Shree%20Mahakal,%20mujhe%20puja%20krwani%20hai" rel="noopener noreferrer" target="_blank">
 <svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
@@ -4365,14 +4675,15 @@ function filterFaq(category, btn) {
 <select aria-label="Puja Service Selection" class="w-full bg-surface-container-lowest text-on-surface border border-outline rounded-lg px-3 py-2 text-sm focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" id="op-puja" name="puja_service">
 <option value="कालसर्प दोष पूजा">कालसर्प दोष पूजा (Kaal Sarp Dosh)</option>
 <option value="मंगल दोष पूजा">मंगल दोष पूजा (Mangal Dosh)</option>
-<option value="नव ग्रह शांति पूजा">नव ग्रह शांति पूजा (Navgrah Shanti)</option>
+<option value="नवग्रह शांति पूजा">नवग्रह शांति पूजा (Navgrah Shanti)</option>
 <option value="महामृत्युंजय जाप">महामृत्युंजय जाप (Mahamrityunjay Jaap)</option>
 <option value="अंगारक दोष पूजा">अंगारक दोष पूजा (Angarak Dosh)</option>
 <option value="गुरु चांडाल दोष पूजा">गुरु चांडाल दोष पूजा (Guru Chandal)</option>
-<option value="शिव पूजन एवं रुद्र अभिषेक">शिव पूजन एवं रुद्र अभिषेक (Rudrabhishek)</option>
-<option value="वैदिक वास्तु शांति">वैदिक वास्तु शांति (Vedic Vastu Shanti)</option>
+<option value="रुद्राभिषेक पूजा">रुद्राभिषेक पूजा (Rudrabhishek Puja)</option>
+<option value="वास्तु शांति पूजा">वास्तु शांति पूजा (Vastu Shanti Puja)</option>
 <option value="पितृ दोष पूजा">पितृ दोष पूजा (Pitri Dosh)</option>
 <option value="ग्रहण दोष पूजा">ग्रहण दोष पूजा (Grahan Dosh)</option>
+<option value="बगलामुखी हवन">बगलामुखी हवन (Baglamukhi Hawan)</option>
 </select>
 </div>
 <!-- Sankalp Message -->
@@ -4402,4 +4713,6 @@ document.addEventListener('click', (e) => {
 });
 </script>
 <script src="lang.js"></script>
+<script src="premium-redesign.js" defer></script>
+<script src="royal-home.js" defer></script>
 </body></html>
