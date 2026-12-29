@@ -367,49 +367,41 @@
 <img alt="Zodiac Wheel Horoscope Astrology" class="w-full h-full object-contain animate-[spin_60s_linear_infinite] select-none pointer-events-none" fetchpriority="high" height="500" loading="eager" src="zodiac-wheel.webp" width="500"/>
 </div>
 <!-- Pandit Photo -->
-<div class="relative z-10 w-full max-w-[95vw] sm:max-w-[300px] md:max-w-[360px] lg:max-w-[420px] h-full flex items-end">
-<img alt="उज्जैन के प्रसिद्ध पंडित सौरभ जी" class="w-full h-auto max-h-full object-contain object-bottom select-none pointer-events-none" decoding="async" fetchpriority="high" height="1024" src="pandit-ji.webp" width="646"/>
+
+
+<div class="relative z-10 w-full flex items-end justify-center overflow-visible
+            min-h-[420px] sm:min-h-[520px] md:min-h-[600px]
+            lg:min-h-[650px]">
+
+ 
+<!-- Premium Spiritual Visual -->
+<div class="relative w-full min-h-[420px] sm:min-h-[520px] md:min-h-[600px]
+            flex items-center justify-center overflow-visible">
+
+  <div class="relative w-[85%] aspect-square max-w-[420px]
+              rounded-full bg-gradient-to-br from-[#FFF5DC]
+              via-[#F5E2B8] to-[#D9B477]
+              flex items-center justify-center
+              shadow-[0_20px_80px_rgba(160,110,40,0.18)]">
+
+    <div class="absolute inset-4 rounded-full border border-[#B68A45]/30"></div>
+    <div class="absolute inset-8 rounded-full border border-[#B68A45]/20"></div>
+
+    <div class="text-center">
+      <div class="text-7xl sm:text-8xl md:text-9xl text-[#A47732]">
+        ॐ
+      </div>
+      <p class="mt-4 text-sm sm:text-base font-bold tracking-widest text-[#725126]">
+        हर हर महादेव
+      </p>
+      <p class="mt-2 text-xs text-[#8D7047]">
+        दिव्य पूजा • वैदिक परंपरा
+      </p>
+    </div>
+
+  </div>
 </div>
-<!-- Floating Badges -->
-<!-- Badge 1 top right -->
-<div class="absolute right-[-10px] top-[15%] bg-white/95 backdrop-blur-sm p-3 rounded-xl shadow-lg border border-[#F0C060]/30 flex items-center gap-2 z-20 badge-float-1">
-<div class="bg-primary/10 p-1.5 rounded-full text-primary flex items-center justify-center">
-<span class="material-symbols-outlined text-[16px]">task_alt</span>
-</div>
-<div>
-<p class="font-headline-sm text-sm font-bold text-tertiary">
-<span class="lang-hi">व्यक्तिगत पूजा व्यवस्था</span>
-<span class="lang-en hidden">Personal Puja Coordination</span>
-</p>
-</div>
-</div>
-<!-- Badge 2 bottom right -->
-<div class="absolute right-[-20px] bottom-[20%] bg-white/95 backdrop-blur-sm p-3 rounded-xl shadow-lg border border-[#F0C060]/30 flex items-center gap-2 z-20 badge-float-2">
-<div class="bg-secondary-container/30 p-1.5 rounded-full text-secondary flex items-center justify-center">
-<span class="material-symbols-outlined text-[16px]">history_edu</span>
-</div>
-<div>
-<p class="font-headline-sm text-sm font-bold text-tertiary">
-<span class="lang-hi">10+ वर्षों का अनुभव</span>
-<span class="lang-en hidden">10+ Years Experience</span>
-</p>
-</div>
-</div>
-<!-- Badge 3 bottom center -->
-<div class="absolute left-[-20px] bottom-[10%] bg-white/95 backdrop-blur-sm p-3 rounded-xl shadow-lg border border-[#F0C060]/30 flex items-center gap-2 z-20 badge-float-3">
-<div class="bg-primary/10 p-1.5 rounded-full text-primary flex items-center justify-center">
-<span class="material-symbols-outlined text-[16px]">thumb_up</span>
-</div>
-<div>
-<p class="font-headline-sm text-sm font-bold text-tertiary">
-<span class="lang-hi">98% संतुष्ट ग्राहक</span>
-<span class="lang-en hidden">98% Satisfied Clients</span>
-</p>
-</div>
-</div>
-</div>
-</div>
-</div>
+
 <!-- SLIDE 2 — Shiva Ji Image -->
 <div class="hero-slide">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-lg items-center min-h-[450px]">
@@ -1255,81 +1247,184 @@
 
 
 
-<!-- Gallery Section -->
-<section class="py-xl bg-surface-container-low border-b border-outline-variant/50 relative overflow-hidden premium-gallery" id="gallery">
-<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop mb-lg text-center">
-<h2 class="font-headline-lg text-headline-lg text-on-background">पूजा की झलकियां</h2>
-<p class="font-body-md text-body-md text-on-surface-variant mt-2">Glimpses of Our Sacred Pujas</p>
-</div>
-<!-- Scrolling Track Container -->
-<div class="premium-gallery-shell relative w-full overflow-hidden py-4">
-<!-- Fade overlays on sides for premium look -->
-<div class="absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-surface-container-low to-transparent z-10 pointer-events-none"></div>
-<div class="absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-surface-container-low to-transparent z-10 pointer-events-none"></div>
-<div class="gallery-track" id="gallery-track">
-<!-- Card 1 -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 1 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-1.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-1.webp" width="280"/></button>
-<!-- Card 2 -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 2 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-2.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-2.webp" width="280"/></button>
-<!-- Card 3 -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 3 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-3.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-3.webp" width="280"/></button>
-<!-- Card 4 -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 4 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-4.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-4.webp" width="280"/></button>
-<!-- Card 5 -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 5 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-5.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-5.webp" width="280"/></button>
-<!-- Card 6 -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 6 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-6.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-6.webp" width="280"/></button>
-<!-- Card 7 -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 7 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-7.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-7.webp" width="280"/></button>
-<!-- Card 8 -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 8 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-8.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-8.webp" width="280"/></button>
-<!-- Card 9 -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 9 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-9.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-9.webp" width="280"/></button>
-<!-- Duplicate Set for Infinite Scroll -->
-<!-- Card 1 Duplicate -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 1 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-1.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-1.webp" width="280"/></button>
-<!-- Card 2 Duplicate -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 2 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-2.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-2.webp" width="280"/></button>
-<!-- Card 3 Duplicate -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 3 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-3.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-3.webp" width="280"/></button>
-<!-- Card 4 Duplicate -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 4 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-4.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-4.webp" width="280"/></button>
-<!-- Card 5 Duplicate -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 5 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-5.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-5.webp" width="280"/></button>
-<!-- Card 6 Duplicate -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 6 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-6.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-6.webp" width="280"/></button>
-<!-- Card 7 Duplicate -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 7 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-7.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-7.webp" width="280"/></button>
-<!-- Card 8 Duplicate -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 8 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-8.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-8.webp" width="280"/></button>
-<!-- Card 9 Duplicate -->
-<button aria-label="वैदिक पूजा फोटो गैलरी 9 देखें" class="flex-shrink-0 w-[280px] h-[200px] rounded-[16px] border-2 border-[#F0C060] overflow-hidden bg-surface relative cursor-pointer group text-left p-0 focus:outline-none focus:ring-2 focus:ring-amber-500" onclick="openLightbox('gallery-9.webp')" type="button">
-<img alt="Puja Ceremony by Sourabh Pandit Ujjain" class="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105" decoding="async" height="200" loading="lazy" src="gallery-9.webp" width="280"/></button>
-</div>
-</div>
-<div class="premium-gallery-controls flex items-center justify-center gap-3 mt-5">
-<button type="button" aria-label="गैलरी पीछे देखें" class="gallery-control" onclick="moveGallery(-1)">←</button>
-<span class="text-xs font-semibold text-[#82766C]">Swipe / drag to explore</span>
-<button type="button" aria-label="गैलरी आगे देखें" class="gallery-control" onclick="moveGallery(1)">→</button>
-</div>
+
+<!-- PREMIUM GALLERY SECTION -->
+<section class="py-20 md:py-28 bg-[#FAF8F3] border-b border-[#E8DDC9] relative overflow-hidden premium-gallery" id="gallery">
+
+  <!-- Decorative Background -->
+  <div class="absolute -top-24 -left-24 w-80 h-80 bg-[#D6B46A]/10 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute -bottom-24 -right-24 w-80 h-80 bg-[#D6B46A]/10 rounded-full blur-3xl pointer-events-none"></div>
+
+  <!-- Section Heading -->
+  <div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop mb-12 md:mb-16 text-center relative z-10">
+
+    <div class="flex items-center justify-center gap-3 mb-5">
+      <span class="w-10 md:w-14 h-px bg-[#C49A48]"></span>
+      <span class="text-[#A17A35] text-xs md:text-sm font-semibold tracking-[0.25em] uppercase">
+        Sacred Moments
+      </span>
+      <span class="w-10 md:w-14 h-px bg-[#C49A48]"></span>
+    </div>
+
+    <h2 class="text-3xl md:text-5xl lg:text-6xl font-bold text-[#30271F] leading-tight">
+      पूजा की <span class="text-[#B28A43]">पावन झलकियां</span>
+    </h2>
+
+    <p class="text-sm md:text-base text-[#817467] mt-4 max-w-2xl mx-auto leading-relaxed">
+      Glimpses of Our Sacred Pujas
+    </p>
+
+    <div class="flex items-center justify-center gap-3 mt-6">
+      <span class="w-12 h-px bg-[#D7B66E]"></span>
+      <span class="text-[#BD954A] text-xl">✦</span>
+      <span class="w-12 h-px bg-[#D7B66E]"></span>
+    </div>
+
+  </div>
+
+  <!-- Gallery Track Container -->
+  <div class="premium-gallery-shell relative w-full overflow-hidden py-5">
+
+    <!-- Left Fade -->
+    <div class="absolute inset-y-0 left-0 w-12 md:w-32 bg-gradient-to-r from-[#FAF8F3] to-transparent z-10 pointer-events-none"></div>
+
+    <!-- Right Fade -->
+    <div class="absolute inset-y-0 right-0 w-12 md:w-32 bg-gradient-to-l from-[#FAF8F3] to-transparent z-10 pointer-events-none"></div>
+
+    <div class="gallery-track" id="gallery-track">
+
+      <!-- Card 1 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 1 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-1.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-1.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Card 2 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 2 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-2.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-2.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Card 3 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 3 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-3.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-3.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Card 4 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 4 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-4.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-4.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Card 5 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 5 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-5.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-5.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Card 6 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 6 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-6.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-6.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Card 7 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 7 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-7.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-7.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Card 8 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 8 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-8.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-8.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Card 9 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 9 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-9.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-9.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Duplicate Set for Infinite Scroll -->
+
+      <!-- Duplicate 1 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 1 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-1.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-1.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Duplicate 2 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 2 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-2.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-2.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Duplicate 3 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 3 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-3.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-3.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Duplicate 4 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 4 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-4.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-4.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Duplicate 5 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 5 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-5.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-5.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Duplicate 6 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 6 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-6.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-6.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Duplicate 7 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 7 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-7.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-7.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Duplicate 8 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 8 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-8.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-8.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+      <!-- Duplicate 9 -->
+      <button aria-label="वैदिक पूजा फोटो गैलरी 9 देखें" class="gallery-premium-card" onclick="openLightbox('gallery-9.webp')" type="button">
+        <img alt="Puja Ceremony by Sourabh Pandit Ujjain" src="gallery-9.webp" loading="lazy" decoding="async"/>
+        <span class="gallery-card-overlay"><span>✦ View Photo</span></span>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Gallery Controls -->
+  <div class="premium-gallery-controls flex items-center justify-center gap-4 mt-8 relative z-20">
+
+    <button type="button" aria-label="गैलरी पीछे देखें" class="gallery-control" onclick="moveGallery(-1)">
+      ←
+    </button>
+
+    <span class="text-xs md:text-sm font-semibold tracking-widest uppercase text-[#82766C]">
+      Explore Sacred Moments
+    </span>
+
+    <button type="button" aria-label="गैलरी आगे देखें" class="gallery-control" onclick="moveGallery(1)">
+      →
+    </button>
+
+  </div>
+
 </section>
+
 <!-- Lightbox Modal -->
 <div aria-label="फोटो गैलरी व्यूअर" aria-modal="true" class="fixed inset-0 bg-black/70 z-50 hidden items-center justify-center p-4 backdrop-blur-sm transition-all duration-300" id="gallery-lightbox" role="dialog">
 <div class="relative max-w-[420px] w-full bg-transparent flex items-center justify-center" id="lightbox-content">
@@ -2160,324 +2255,7 @@ document.addEventListener('DOMContentLoaded', autoUpdateMuhurats);
 </div>
 </div>
 
-<!-- FAQ 11: Mangalnath temple Ujjain contact number -->
-<div class="faq-item border border-[#F0C060]/30 rounded-xl bg-surface transition-all duration-300 shadow-sm" data-category="mangal">
-<button class="w-full flex justify-between items-center p-5 text-left font-bold text-[#800000] outline-none select-none hover:bg-[#F0C060]/5 rounded-xl transition-colors" onclick="toggleFaq(11)">
-<span class="font-headline-md text-base md:text-lg flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-xl">contact_phone</span>
-    Mangalnath Temple Ujjain Contact Number (मंगलनाथ मंदिर उज्जैन फोन नंबर)
-</span>
-<span class="material-symbols-outlined text-primary transform transition-transform duration-300" id="faq-icon-11">expand_more</span>
-</button>
-<div class="faq-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out" id="faq-content-11">
-<div class="p-5 pt-0 text-sm md:text-base text-on-surface-variant leading-relaxed space-y-3">
-    <div class="bg-amber-50/80 dark:bg-stone-900/80 p-4 rounded-xl border-l-4 border-primary">
-        <p class="font-semibold text-gray-900 dark:text-gray-100 text-sm md:text-base">
-            <strong class="text-primary">Direct Answer:</strong> For direct puja coordination and Mangalnath Temple rituals in Ujjain, call Chief Purohit Pandit Sourbh Ji at <a href="tel:+916265066857" class="underline text-primary font-bold">+91-6265066857</a>.
-        </p>
-        <ul class="mt-2 space-y-1 text-xs md:text-sm text-gray-700 dark:text-gray-300 list-disc list-inside">
-            <li><strong>Direct Priest Helpline:</strong> +91-6265066857 (Call/WhatsApp)</li>
-            <li><strong>Temple Location:</strong> Mangalnath Road, Lalpur, Ujjain, Madhya Pradesh 456006.</li>
-            <li><strong>Guidance Available:</strong> Temple timings, dress code instructions, dharamshala stay, and booking confirmations.</li>
-        </ul>
-    </div>
-    <div class="text-gray-800 dark:text-gray-200 border-t border-outline-variant/15 pt-3">
-        <p class="font-semibold text-xs text-primary mb-1 uppercase tracking-wider flex items-center gap-1">
-            <span class="material-symbols-outlined text-xs">temple_hindu</span> विस्तृत शास्त्रोक्त जानकारी (Hindi Details)
-        </p>
-        <p>मंगलनाथ मंदिर में भात पूजा की समय सारिणी, बुकिंग और आवश्यक तैयारियों की जानकारी के लिए आप मुख्य पुरोहित पंडित सौरभ जी के फोन नंबर +91-6265066857 पर सुबह 6:00 बजे से रात्रि 10:00 बजे तक संपर्क कर सकते हैं।</p>
-    </div>
-</div>
-</div>
-</div>
 
-<!-- FAQ 12: Can we do Mangal Dosh Puja online? -->
-<div class="faq-item border border-[#F0C060]/30 rounded-xl bg-surface transition-all duration-300 shadow-sm" data-category="mangal">
-<button class="w-full flex justify-between items-center p-5 text-left font-bold text-[#800000] outline-none select-none hover:bg-[#F0C060]/5 rounded-xl transition-colors" onclick="toggleFaq(12)">
-<span class="font-headline-md text-base md:text-lg flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-xl">videocam</span>
-    Can We Do Mangal Dosh Puja Online? (क्या हम मंगल दोष पूजा ऑनलाइन करवा सकते हैं?)
-</span>
-<span class="material-symbols-outlined text-primary transform transition-transform duration-300" id="faq-icon-12">expand_more</span>
-</button>
-<div class="faq-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out" id="faq-content-12">
-<div class="p-5 pt-0 text-sm md:text-base text-on-surface-variant leading-relaxed space-y-3">
-    <div class="bg-amber-50/80 dark:bg-stone-900/80 p-4 rounded-xl border-l-4 border-primary">
-        <p class="font-semibold text-gray-900 dark:text-gray-100 text-sm md:text-base">
-            <strong class="text-primary">Direct Answer:</strong> <strong>Yes, you can perform Mangal Dosh Puja online</strong> through live interactive video sankalp if distance, work commitments, or health reasons prevent you from travelling to Ujjain.
-        </p>
-        <ul class="mt-2 space-y-1 text-xs md:text-sm text-gray-700 dark:text-gray-300 list-disc list-inside">
-            <li><strong>Vedic Legitimacy:</strong> The Shastras explicitly permit 'Pratinidhi Sankalp' (प्रतिनिधि संकल्प) where the priest takes your sacred name and gotra on your behalf.</li>
-            <li><strong>Live Streaming:</strong> Conducted via 1-on-1 live WhatsApp video call or Google Meet.</li>
-            <li><strong>Prasad Delivery:</strong> Consecrated sindoor, raksha sutra, energized yantra, and dry prasad are shipped to your doorstep across India and worldwide.</li>
-            <li><strong>Online Booking Helpline:</strong> +91-6265066857.</li>
-        </ul>
-    </div>
-    <div class="text-gray-800 dark:text-gray-200 border-t border-outline-variant/15 pt-3">
-        <p class="font-semibold text-xs text-primary mb-1 uppercase tracking-wider flex items-center gap-1">
-            <span class="material-symbols-outlined text-xs">temple_hindu</span> विस्तृत शास्त्रोक्त जानकारी (Hindi Details)
-        </p>
-        <p>जी हाँ! शास्त्र सम्मत विधान के अनुसार यदि यजमान किसी कारणवश स्वयं मंदिर नहीं पहुँच सकता, तो 'प्रतिनिधि संकल्प' द्वारा ऑनलाइन लाइव पूजा पूर्णतः मान्य और फलदायी है। पंडित सौरभ जी आपको वीडियो कॉल पर जोड़कर आपके नाम-गोत्र का वैदिक संकल्प कराते हैं और संपूर्ण भात पूजा का सीधा प्रसारण करते हैं। पूजा उपरांत अभिमंत्रित रक्षा कवच व प्रसाद आपके पते पर भेज दिया जाता है।</p>
-    </div>
-</div>
-</div>
-</div>
-
-<!-- FAQ 13: Kaal Sarp Puja Ujjain ticket price -->
-<div class="faq-item border border-[#F0C060]/30 rounded-xl bg-surface transition-all duration-300 shadow-sm" data-category="kaalsarp rules">
-<button class="w-full flex justify-between items-center p-5 text-left font-bold text-[#800000] outline-none select-none hover:bg-[#F0C060]/5 rounded-xl transition-colors" onclick="toggleFaq(13)">
-<span class="font-headline-md text-base md:text-lg flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-xl">confirmation_number</span>
-    Kaal Sarp Puja Ujjain Ticket Price & Registration (कालसर्प पूजा उज्जैन टिकट प्राइस)
-</span>
-<span class="material-symbols-outlined text-primary transform transition-transform duration-300" id="faq-icon-13">expand_more</span>
-</button>
-<div class="faq-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out" id="faq-content-13">
-<div class="p-5 pt-0 text-sm md:text-base text-on-surface-variant leading-relaxed space-y-3">
-    <div class="bg-amber-50/80 dark:bg-stone-900/80 p-4 rounded-xl border-l-4 border-primary">
-        <p class="font-semibold text-gray-900 dark:text-gray-100 text-sm md:text-base">
-            <strong class="text-primary">Direct Answer:</strong> The government/trust ticket price for Kaal Sarp Puja in Ujjain at authorized temple halls is nominal (around <strong>₹1,100 to ₹2,500</strong> for basic trust tokens), whereas full personal Vedic Pujas with silver nag-nagin and complete samagri cost <strong>₹3,100 to ₹7,500</strong>.
-        </p>
-        <ul class="mt-2 space-y-1 text-xs md:text-sm text-gray-700 dark:text-gray-300 list-disc list-inside">
-            <li><strong>Trust Counter Token Fee:</strong> Approx. ₹1,100 (basic registration fee at trust premises).</li>
-            <li><strong>Private Complete Vedic Anushthan:</strong> ₹3,100 – ₹5,100 (Single-family ritual with all samagri, havan, and silver serpent pair).</li>
-            <li><strong>Special Maha Puja with Multiple Brahmins:</strong> ₹7,500 – ₹11,000.</li>
-            <li><strong>Inclusions:</strong> Silver Nag-Nagin idol, milk, flowers, havan items, and pandit dakshina.</li>
-        </ul>
-    </div>
-    <div class="text-gray-800 dark:text-gray-200 border-t border-outline-variant/15 pt-3">
-        <p class="font-semibold text-xs text-primary mb-1 uppercase tracking-wider flex items-center gap-1">
-            <span class="material-symbols-outlined text-xs">temple_hindu</span> विस्तृत शास्त्रोक्त जानकारी (Hindi Details)
-        </p>
-        <p>उज्जैन में मंदिर ट्रस्ट द्वारा संचालित सामूहिक हॉल्स में बुनियादी टोकन शुल्क ₹1,100 से ₹2,500 के आसपास होता है। परंतु व्यक्तिगत रूप से पूरे विधि-विधान, शुद्ध चांदी के नाग-नागिन जोड़े के पूजन, रुद्राभिषेक और दशांश हवन सहित वैदिक पूजा का खर्च ₹3,100 से ₹5,100 होता है। इसमें पंडित जी की दक्षिणा व संपूर्ण पूजा सामग्री सम्मिलित रहती है।</p>
-    </div>
-</div>
-</div>
-</div>
-
-<!-- FAQ 14: Harsiddhi temple Kaal Sarp Puja -->
-<div class="faq-item border border-[#F0C060]/30 rounded-xl bg-surface transition-all duration-300 shadow-sm" data-category="kaalsarp">
-<button class="w-full flex justify-between items-center p-5 text-left font-bold text-[#800000] outline-none select-none hover:bg-[#F0C060]/5 rounded-xl transition-colors" onclick="toggleFaq(14)">
-<span class="font-headline-md text-base md:text-lg flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-xl">temple_buddhist</span>
-    Harsiddhi Temple Kaal Sarp Puja in Ujjain (हरसिद्धि मंदिर कालसर्प पूजा का महत्व)
-</span>
-<span class="material-symbols-outlined text-primary transform transition-transform duration-300" id="faq-icon-14">expand_more</span>
-</button>
-<div class="faq-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out" id="faq-content-14">
-<div class="p-5 pt-0 text-sm md:text-base text-on-surface-variant leading-relaxed space-y-3">
-    <div class="bg-amber-50/80 dark:bg-stone-900/80 p-4 rounded-xl border-l-4 border-primary">
-        <p class="font-semibold text-gray-900 dark:text-gray-100 text-sm md:text-base">
-            <strong class="text-primary">Direct Answer:</strong> <strong>Yes, devotees perform Kaal Sarp Puja within the sacred precinct of Harsiddhi Mata Temple and along the adjacent Ramghat / Shipra River</strong> in Ujjain, invoking both Shakti and Shiva for instant relief from Rahu-Ketu doshas.
-        </p>
-        <ul class="mt-2 space-y-1 text-xs md:text-sm text-gray-700 dark:text-gray-300 list-disc list-inside">
-            <li><strong>Significance:</strong> Maa Harsiddhi is one of the 51 Shaktipeeths (where Goddess Sati’s elbow fell) and the Kuldevi of King Vikramaditya.</li>
-            <li><strong>Preferred Combined Ritual:</strong> Performing Kaal Sarp Shanti on Shipra / Mahakal Dham followed by deep-stambh darshan at Harsiddhi Temple grants unmatched spiritual protection.</li>
-            <li><strong>Coordination:</strong> Pandit Sourbh Ji organizes seamless rituals at these adjacent sacred sites (+91-6265066857).</li>
-        </ul>
-    </div>
-    <div class="text-gray-800 dark:text-gray-200 border-t border-outline-variant/15 pt-3">
-        <p class="font-semibold text-xs text-primary mb-1 uppercase tracking-wider flex items-center gap-1">
-            <span class="material-symbols-outlined text-xs">temple_hindu</span> विस्तृत शास्त्रोक्त जानकारी (Hindi Details)
-        </p>
-        <p>हरसिद्धि मंदिर उज्जैन का अत्यंत पावन 51 शक्तिपीठों में से एक है। कालसर्प दोष से पीड़ित जातक शिप्रा तट या महाकाल धाम में कालसर्प शांति पूजा संपन्न करने के उपरांत मां हरसिद्धि के दीपस्तंभों के दर्शन एवं पूजन करते हैं। शक्ति और शिव की संयुक्त कृपा से राहु-केतु जनित सभी दोषों व मानसिक संतापों का तुरंत निवारण होता है।</p>
-    </div>
-</div>
-</div>
-</div>
-
-<!-- FAQ 15: Trimbakeshwar vs Ujjain for Kaal Sarp Puja -->
-<div class="faq-item border border-[#F0C060]/30 rounded-xl bg-surface transition-all duration-300 shadow-sm" data-category="kaalsarp">
-<button class="w-full flex justify-between items-center p-5 text-left font-bold text-[#800000] outline-none select-none hover:bg-[#F0C060]/5 rounded-xl transition-colors" onclick="toggleFaq(15)">
-<span class="font-headline-md text-base md:text-lg flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-xl">compare_arrows</span>
-    Trimbakeshwar vs Ujjain for Kaal Sarp Puja (कालसर्प पूजा: त्र्यंबकेश्वर या उज्जैन?)
-</span>
-<span class="material-symbols-outlined text-primary transform transition-transform duration-300" id="faq-icon-15">expand_more</span>
-</button>
-<div class="faq-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out" id="faq-content-15">
-<div class="p-5 pt-0 text-sm md:text-base text-on-surface-variant leading-relaxed space-y-3">
-    <div class="bg-amber-50/80 dark:bg-stone-900/80 p-4 rounded-xl border-l-4 border-primary">
-        <p class="font-semibold text-gray-900 dark:text-gray-100 text-sm md:text-base">
-            <strong class="text-primary">Direct Answer:</strong> <strong>Both Ujjain and Trimbakeshwar are supremely holy Jyotirlinga shrines for Kaal Sarp Dosh Puja, but Ujjain offers unique spiritual advantages:</strong>
-        </p>
-        <ul class="mt-2 space-y-1 text-xs md:text-sm text-gray-700 dark:text-gray-300 list-disc list-inside">
-            <li><strong>Ujjain's Advantage:</strong> Lord Mahakaleshwar is the supreme ruler of Kaal (Time & Death) and South-facing (Dakshinmukhi), making it uniquely powerful for eliminating sudden demise fears, Rahu dosha, and chronic obstacles.</li>
-            <li><strong>Dual Dosh Elimination:</strong> Devotees suffering from both Mangal Dosh and Kaal Sarp Dosh can resolve BOTH rituals in Ujjain in a single trip (Mangalnath + Mahakaleshwar), which is not possible in Trimbakeshwar.</li>
-            <li><strong>Crowd & Accessibility:</strong> Ujjain offers personalized 1-on-1 private Vedic pujas at sacred ghats/mandirs with zero waiting lines compared to overcrowded mass pujas at Trimbakeshwar.</li>
-        </ul>
-    </div>
-    <div class="text-gray-800 dark:text-gray-200 border-t border-outline-variant/15 pt-3">
-        <p class="font-semibold text-xs text-primary mb-1 uppercase tracking-wider flex items-center gap-1">
-            <span class="material-symbols-outlined text-xs">temple_hindu</span> विस्तृत शास्त्रोक्त जानकारी (Hindi Details)
-        </p>
-        <p>त्र्यंबकेश्वर (नासिक) और उज्जैन दोनों ही कालसर्प दोष निवारण के लिए श्रेष्ठ तीर्थ हैं। परंतु उज्जैन में भगवान महाकालेश्वर 'दक्षिणमुखी ज्योतिर्लिंग' हैं, जो काल और मृत्यु के साक्षात अधिपति हैं। इसके अलावा, जिन जातकों की कुंडली में कालसर्प दोष के साथ-साथ मंगल दोष भी होता है, वे एक ही यात्रा में उज्जैन में मंगलनाथ और महाकाल दोनों धामों के दर्शन व पूजा का लाभ उठा सकते हैं। उज्जैन में व्यक्तिगत एकांत संकल्प के साथ पूजा सुगमता से संपन्न हो जाती है।</p>
-    </div>
-</div>
-</div>
-</div>
-
-<!-- FAQ 16: Free Kaal Sarp Puja in Ujjain -->
-<div class="faq-item border border-[#F0C060]/30 rounded-xl bg-surface transition-all duration-300 shadow-sm" data-category="kaalsarp rules">
-<button class="w-full flex justify-between items-center p-5 text-left font-bold text-[#800000] outline-none select-none hover:bg-[#F0C060]/5 rounded-xl transition-colors" onclick="toggleFaq(16)">
-<span class="font-headline-md text-base md:text-lg flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-xl">help_outline</span>
-    Free Kaal Sarp Puja in Ujjain (क्या उज्जैन में मुफ्त कालसर्प पूजा होती है?)
-</span>
-<span class="material-symbols-outlined text-primary transform transition-transform duration-300" id="faq-icon-16">expand_more</span>
-</button>
-<div class="faq-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out" id="faq-content-16">
-<div class="p-5 pt-0 text-sm md:text-base text-on-surface-variant leading-relaxed space-y-3">
-    <div class="bg-amber-50/80 dark:bg-stone-900/80 p-4 rounded-xl border-l-4 border-primary">
-        <p class="font-semibold text-gray-900 dark:text-gray-100 text-sm md:text-base">
-            <strong class="text-primary">Direct Answer:</strong> <strong>No fully free authentic Kaal Sarp Puja exists</strong>, as Vedic Karma Kand strictly mandates essential physical offerings (silver serpent pair, milk, sesame, havan herbs, and Brahmin Dakshina) to complete the karmic exchange; however, government trusts occasionally host subsidized group pujas.
-        </p>
-        <ul class="mt-2 space-y-1 text-xs md:text-sm text-gray-700 dark:text-gray-300 list-disc list-inside">
-            <li><strong>Scriptural Rule:</strong> Without 'Dakshina' and consecrated 'Samagri' (homa ingredients & silver Nag-Nagin), a penance ritual yields zero karmic fruit.</li>
-            <li><strong>Subsidized Trust Slots:</strong> Some temple dharmashalas offer token subsidized slots for economically weaker devotees.</li>
-            <li><strong>Affordable Option:</strong> Pandit Sourbh Ji (+91-6265066857) provides economical, transparent options ensuring pure Vedic compliance for every devotee without commercial exploitation.</li>
-        </ul>
-    </div>
-    <div class="text-gray-800 dark:text-gray-200 border-t border-outline-variant/15 pt-3">
-        <p class="font-semibold text-xs text-primary mb-1 uppercase tracking-wider flex items-center gap-1">
-            <span class="material-symbols-outlined text-xs">temple_hindu</span> विस्तृत शास्त्रोक्त जानकारी (Hindi Details)
-        </p>
-        <p>शास्त्रों में बिना दक्षिणा और बिना संकल्प सामग्री की पूजा को निष्फल माना गया है। कालसर्प दोष पूजा में चांदी के नाग-नागिन का जोड़ा, रुद्राभिषेक सामग्री और दशांश हवन अनिवार्य होता है, जिसकी एक न्यूनतम लागत होती है। मंदिर ट्रस्ट द्वारा कभी-कभी रियायती दरों पर सामूहिक पूजा आयोजित की जाती है, परंतु व्यक्तिगत फल प्राप्ति हेतु उचित दक्षिणा देकर वैदिक ब्राह्मण द्वारा पूजा कराना ही शास्त्र सम्मत है।</p>
-    </div>
-</div>
-</div>
-</div>
-
-<!-- FAQ 17: Kaal Sarp Dosh Puja duration and rules -->
-<div class="faq-item border border-[#F0C060]/30 rounded-xl bg-surface transition-all duration-300 shadow-sm" data-category="kaalsarp rules">
-<button class="w-full flex justify-between items-center p-5 text-left font-bold text-[#800000] outline-none select-none hover:bg-[#F0C060]/5 rounded-xl transition-colors" onclick="toggleFaq(17)">
-<span class="font-headline-md text-base md:text-lg flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-xl">timer</span>
-    Kaal Sarp Dosh Puja Duration and Rules (कालसर्प दोष पूजा की अवधि एवं नियम)
-</span>
-<span class="material-symbols-outlined text-primary transform transition-transform duration-300" id="faq-icon-17">expand_more</span>
-</button>
-<div class="faq-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out" id="faq-content-17">
-<div class="p-5 pt-0 text-sm md:text-base text-on-surface-variant leading-relaxed space-y-3">
-    <div class="bg-amber-50/80 dark:bg-stone-900/80 p-4 rounded-xl border-l-4 border-primary">
-        <p class="font-semibold text-gray-900 dark:text-gray-100 text-sm md:text-base">
-            <strong class="text-primary">Direct Answer:</strong> A complete Vedic Kaal Sarp Dosh Puja in Ujjain takes <strong>2 to 3 hours</strong> to complete, following strict purity and ritual guidelines.
-        </p>
-        <ul class="mt-2 space-y-1 text-xs md:text-sm text-gray-700 dark:text-gray-300 list-disc list-inside">
-            <li><strong>Duration:</strong> 2 to 3 hours (Includes Ganpati Pujan, Navgrah Sthapana, Rahu-Ketu Jap, Rudrabhishek Puja, and Havan).</li>
-            <li><strong>Key Rules (Do's & Don'ts):</strong>
-                <ol class="list-decimal list-inside ml-2 mt-1 space-y-1">
-                    <li>Fasting: Maintain a light fast (फलहार) until the pujan and havan conclude.</li>
-                    <li>Purity: Abstain from non-vegetarian food, alcohol, and onion/garlic for 3 days before and after the puja.</li>
-                    <li>Offering: Do not take the consecrated silver snakes home; immerse them in the holy Shipra or offer at the Shiva shrine.</li>
-                    <li>Sacred Visit: Devotees must not visit relatives' homes directly after the puja; travel directly to your residence.</li>
-                </ol>
-            </li>
-        </ul>
-    </div>
-    <div class="text-gray-800 dark:text-gray-200 border-t border-outline-variant/15 pt-3">
-        <p class="font-semibold text-xs text-primary mb-1 uppercase tracking-wider flex items-center gap-1">
-            <span class="material-symbols-outlined text-xs">temple_hindu</span> विस्तृत शास्त्रोक्त जानकारी (Hindi Details)
-        </p>
-        <p>कालसर्प दोष पूजा में लगभग 2 से 3 घंटे का समय लगता है। मुख्य नियमों में: पूजा के दिन प्रातः स्नान कर उपवास या फलाहार रखें; तामसिक भोजन (मांस, मदिरा, लहसुन-प्याज) का पूजा से 3 दिन पूर्व और पश्चात त्याग करें; पूजा में अर्पित किए गए चांदी के नाग-नागिन के जोड़े को घर नहीं ले जाना होता, उन्हें पवित्र शिप्रा में विसर्जित या मंदिर में अर्पित किया जाता है; तथा पूजा संपन्न होने के बाद सीधे अपने घर लौटें।</p>
-    </div>
-</div>
-</div>
-</div>
-
-<!-- FAQ 18: Which temple is famous for Mangal Dosh in Ujjain? -->
-<div class="faq-item border border-[#F0C060]/30 rounded-xl bg-surface transition-all duration-300 shadow-sm" data-category="mangal">
-<button class="w-full flex justify-between items-center p-5 text-left font-bold text-[#800000] outline-none select-none hover:bg-[#F0C060]/5 rounded-xl transition-colors" onclick="toggleFaq(18)">
-<span class="font-headline-md text-base md:text-lg flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-xl">location_city</span>
-    Which Temple is Famous for Mangal Dosh in Ujjain? (उज्जैन में मंगल दोष के लिए प्रसिद्ध मंदिर)
-</span>
-<span class="material-symbols-outlined text-primary transform transition-transform duration-300" id="faq-icon-18">expand_more</span>
-</button>
-<div class="faq-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out" id="faq-content-18">
-<div class="p-5 pt-0 text-sm md:text-base text-on-surface-variant leading-relaxed space-y-3">
-    <div class="bg-amber-50/80 dark:bg-stone-900/80 p-4 rounded-xl border-l-4 border-primary">
-        <p class="font-semibold text-gray-900 dark:text-gray-100 text-sm md:text-base">
-            <strong class="text-primary">Direct Answer:</strong> <strong>Shree Mangalnath Mandir (श्री मंगलनाथ मंदिर)</strong> in Ujjain is associated with Mangal Dosh Bhat Puja. Confirm the current ritual process, timing and preparation directly before visiting.
-        </p>
-        <ul class="mt-2 space-y-1 text-xs md:text-sm text-gray-700 dark:text-gray-300 list-disc list-inside">
-            <li><strong>Why Famous:</strong> Matsya Purana declares this exact geographic point as the cosmic birthplace of Mars (Angaraka).</li>
-            <li><strong>Unique Ritual:</strong> Famous worldwide for <strong>Bhat Puja</strong> (offering boiled rice to the Shivling to cool Mars' fiery temperament).</li>
-            <li><strong>Timing & Booking:</strong> Open from 6:00 AM to 8:00 PM; book in advance via +91-6265066857.</li>
-        </ul>
-    </div>
-    <div class="text-gray-800 dark:text-gray-200 border-t border-outline-variant/15 pt-3">
-        <p class="font-semibold text-xs text-primary mb-1 uppercase tracking-wider flex items-center gap-1">
-            <span class="material-symbols-outlined text-xs">temple_hindu</span> विस्तृत शास्त्रोक्त जानकारी (Hindi Details)
-        </p>
-        <p>उज्जैन में मंगल दोष निवारण हेतु विश्व प्रसिद्ध मंदिर 'श्री मंगलनाथ मंदिर' है। मत्स्य पुराण के अनुसार यह मंगल देव की जन्मस्थली है। यहां स्थापित शिवलिंग पर ठंडे चावलों से 'भात पूजा' की जाती है। माना जाता है कि पृथ्वी के नाभि केंद्र पर स्थित इस पावन धाम में की गई भात पूजा से तीव्र से तीव्र मांगलिक दोष भी शांत हो जाता है।</p>
-    </div>
-</div>
-</div>
-</div>
-
-<!-- FAQ 19: How much does Kaal Sarp Puja cost in Ujjain? -->
-<div class="faq-item border border-[#F0C060]/30 rounded-xl bg-surface transition-all duration-300 shadow-sm" data-category="kaalsarp rules">
-<button class="w-full flex justify-between items-center p-5 text-left font-bold text-[#800000] outline-none select-none hover:bg-[#F0C060]/5 rounded-xl transition-colors" onclick="toggleFaq(19)">
-<span class="font-headline-md text-base md:text-lg flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-xl">currency_rupee</span>
-    How Much Does Kaal Sarp Puja Cost in Ujjain? (उज्जैन में कालसर्प पूजा का खर्च)
-</span>
-<span class="material-symbols-outlined text-primary transform transition-transform duration-300" id="faq-icon-19">expand_more</span>
-</button>
-<div class="faq-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out" id="faq-content-19">
-<div class="p-5 pt-0 text-sm md:text-base text-on-surface-variant leading-relaxed space-y-3">
-    <div class="bg-amber-50/80 dark:bg-stone-900/80 p-4 rounded-xl border-l-4 border-primary">
-        <p class="font-semibold text-gray-900 dark:text-gray-100 text-sm md:text-base">
-            <strong class="text-primary">Direct Answer:</strong> Kaal Sarp Puja in Ujjain costs between <strong>₹3,100 and ₹7,500</strong> for a complete individual Vedic ceremony with silver idols, while shared community rituals start from <strong>₹1,500 to ₹2,500</strong>.
-        </p>
-        <ul class="mt-2 space-y-1 text-xs md:text-sm text-gray-700 dark:text-gray-300 list-disc list-inside">
-            <li><strong>Group Puja:</strong> ₹1,500 – ₹2,500</li>
-            <li><strong>Individual Sankalp (Single Person / Couple):</strong> ₹3,100 – ₹5,100 (Includes 100% pure silver Nag-Nagin pair, flowers, panchamrit, havan herbs, and dakshina).</li>
-            <li><strong>Special Maha Anushthan:</strong> ₹7,500 – ₹11,000 (Conducted with multiple Brahmins and extended Maha Mrityunjay Samputit Jap).</li>
-            <li><strong>Helpline for Quote:</strong> Call Pandit Sourbh Ji at +91-6265066857.</li>
-        </ul>
-    </div>
-    <div class="text-gray-800 dark:text-gray-200 border-t border-outline-variant/15 pt-3">
-        <p class="font-semibold text-xs text-primary mb-1 uppercase tracking-wider flex items-center gap-1">
-            <span class="material-symbols-outlined text-xs">temple_hindu</span> विस्तृत शास्त्रोक्त जानकारी (Hindi Details)
-        </p>
-        <p>उज्जैन में कालसर्प पूजा का सामान्य खर्च ₹3,100 से ₹5,100 के मध्य होता है। इसमें यजमान का व्यक्तिगत संकल्प, शुद्ध चांदी का नाग-नागिन जोड़ा, नवग्रह पूजन, रुद्राभिषेक, संपूर्ण हवन सामग्री और ब्राह्मण दक्षिणा शामिल होती है। यदि कोई यजमान विशेष महाअनुष्ठान या एकाधिक ब्राह्मणों द्वारा सवा लाख मंत्र जाप कराना चाहता है, तो उसका खर्च ₹7,500 से ₹11,000 तक होता है।</p>
-    </div>
-</div>
-</div>
-</div>
-
-<!-- FAQ 20: What should we wear during puja in Ujjain? -->
-<div class="faq-item border border-[#F0C060]/30 rounded-xl bg-surface transition-all duration-300 shadow-sm" data-category="rules">
-<button class="w-full flex justify-between items-center p-5 text-left font-bold text-[#800000] outline-none select-none hover:bg-[#F0C060]/5 rounded-xl transition-colors" onclick="toggleFaq(20)">
-<span class="font-headline-md text-base md:text-lg flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-xl">styler</span>
-    What Should We Wear During Puja in Ujjain? Dress Code (उज्जैन पूजा में क्या पहनना चाहिए?)
-</span>
-<span class="material-symbols-outlined text-primary transform transition-transform duration-300" id="faq-icon-20">expand_more</span>
-</button>
-<div class="faq-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out" id="faq-content-20">
-<div class="p-5 pt-0 text-sm md:text-base text-on-surface-variant leading-relaxed space-y-3">
-    <div class="bg-amber-50/80 dark:bg-stone-900/80 p-4 rounded-xl border-l-4 border-primary">
-        <p class="font-semibold text-gray-900 dark:text-gray-100 text-sm md:text-base">
-            <strong class="text-primary">Direct Answer:</strong> Devotees must wear traditional, unstitched or orthodox Hindu attire in auspicious colors; <strong>strictly avoid black, dark blue, and leather items</strong>.
-        </p>
-        <ul class="mt-2 space-y-1 text-xs md:text-sm text-gray-700 dark:text-gray-300 list-disc list-inside">
-            <li><strong>For Men:</strong> Dhoti-Kurta or Kurta-Pyjama in yellow, white, cream, or saffron color (धोती-कुर्ता या पीला/सफेद कुर्ता).</li>
-            <li><strong>For Women:</strong> Saree or traditional Salwar Suit in auspicious colors like red, yellow, orange, or green (avoid black/dark blue).</li>
-            <li><strong>Prohibited Items:</strong> Pure leather belts, wallets, shoes, and black garments are strictly forbidden inside Vedic puja altars.</li>
-        </ul>
-    </div>
-    <div class="text-gray-800 dark:text-gray-200 border-t border-outline-variant/15 pt-3">
-        <p class="font-semibold text-xs text-primary mb-1 uppercase tracking-wider flex items-center gap-1">
-            <span class="material-symbols-outlined text-xs">temple_hindu</span> विस्तृत शास्त्रोक्त जानकारी (Hindi Details)
-        </p>
-        <p>उज्जैन में वैदिक पूजा के दौरान पारंपरिक वेशभूषा पहनना अनिवार्य है। पुरुषों को धोती-कुर्ता या पीले/सफेद रंग का कुर्ता-पायजामा पहनना चाहिए। महिलाओं को लाल, पीला, नारंगी या हरा पारंपरिक वस्त्र जैसे साड़ी अथवा सलवार सूट पहनना चाहिए। पूजा में काले या गहरे नीले रंग के कपड़े और चमड़े (लेदर) की बेल्ट, पर्स आदि का प्रयोग पूर्णतः वर्जित है।</p>
-    </div>
-</div>
-</div>
-</div>
 
 <!-- FAQ 21: How many days are required for Mangal Dosh Puja in Ujjain? -->
 <div class="faq-item border border-[#F0C060]/30 rounded-xl bg-surface transition-all duration-300 shadow-sm" data-category="mangal rules">
@@ -2663,567 +2441,419 @@ document.addEventListener('DOMContentLoaded', autoUpdateMuhurats);
 <p>महाकालेश्वर की नगरी उज्जैन में पूजा हेतु संपर्क करें</p>
 </section>
 <!-- Google Reviews Section -->
-<section class="py-xl bg-surface border-t border-outline-variant/30 relative overflow-hidden" id="reviews-section">
-<!-- Background pattern overlay -->
-<div class="absolute inset-0 sacred-pattern pointer-events-none opacity-[0.03]"></div>
-<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop mb-lg text-center relative z-10">
-<span class="material-symbols-outlined text-tertiary mb-2" style="font-variation-settings: 'FILL' 1;">star</span>
-<h2 class="font-headline-lg text-headline-lg text-on-background">
-<span class="lang-hi">यजमानों के अनुभव</span>
-<span class="lang-en hidden">Devotee Reviews</span>
-</h2>
-<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-[600px] mx-auto">
-<span class="lang-hi">हमारे द्वारा कराए गए अनुष्ठानों से लाभान्वित यजमानों के विचार</span>
-<span class="lang-en hidden">What devotees say about the rituals performed by Pandit Sourabh Ji</span>
-</p>
-</div>
-<div class="max-w-[1120px] mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-[1.35fr_.65fr] gap-5">
-<article class="review-feature-card relative overflow-hidden rounded-[28px] p-7 md:p-9 bg-[#71340F] text-white shadow-[0_24px_70px_rgba(113,52,15,.18)]">
-<div class="absolute -right-12 -top-16 w-52 h-52 rounded-full border border-[#E9A23B]/25"></div>
-<div class="absolute -right-5 -top-8 w-36 h-36 rounded-full border border-[#E9A23B]/20"></div>
-<div class="relative">
-<div class="flex items-center justify-between gap-4">
-<div class="flex items-center gap-3">
-<div class="w-12 h-12 rounded-full bg-[#E9A23B] text-[#71340F] flex items-center justify-center font-bold text-lg">R</div>
-<div><h3 class="font-bold text-base">Raghuveer Singh Rajput</h3><p class="text-xs text-white/65 mt-1">Google Review · 5 stars</p></div>
-</div>
-<span class="text-4xl text-[#E9A23B] leading-none">“</span>
-</div>
-<div class="flex text-[#E9A23B] text-lg tracking-widest mt-7" aria-label="5 out of 5 stars">★★★★★</div>
-<blockquote class="mt-4 text-xl md:text-2xl leading-relaxed font-medium">
-<span class="lang-hi">जय श्री महाकाल। सौरभ शर्मा जी ने पूजा को बहुत अच्छे से संपन्न किया और हर बात को सरलता से समझाया।</span>
-<span class="lang-en hidden">Jai Shree Mahakal. Sourabh Sharma Ji performed the puja beautifully and explained every part clearly.</span>
-</blockquote>
-<a class="inline-flex items-center gap-2 mt-7 text-sm font-bold text-[#F5C876] hover:text-white transition-colors" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-Google पर पूरा रिव्यू देखें <span aria-hidden="true">→</span>
-</a>
-</div>
-</article>
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5">
-<article class="review-mini-card rounded-[24px] p-6 bg-white border border-[#D96B13]/20 shadow-[0_14px_40px_rgba(113,52,15,.08)]">
-<div class="flex items-center justify-between">
-<div class="flex items-center gap-3">
-<div class="w-10 h-10 rounded-full bg-[#D96B13] text-white flex items-center justify-center font-bold">A</div>
-<div><h3 class="font-bold text-sm text-[#241B16]">Abhishek Mewada</h3><div class="text-[#E9A23B] text-xs tracking-widest mt-1">★★★★★</div></div>
-</div>
-<span class="text-[#D96B13] text-2xl">“</span>
-</div>
-<p class="text-sm text-[#82766C] leading-7 mt-4">
-<span class="lang-hi">जय श्री महाकाल। पंडित जी से पूजा करवाकर बहुत अच्छा लगा।</span>
-<span class="lang-en hidden">Jai Shree Mahakal. It felt wonderful to have the puja performed by Pandit Ji.</span>
-</p>
-</article>
-<article class="review-mini-card rounded-[24px] p-6 bg-white border border-[#D96B13]/20 shadow-[0_14px_40px_rgba(113,52,15,.08)]">
-<div class="flex items-center justify-between">
-<div class="flex items-center gap-3">
-<div class="w-10 h-10 rounded-full bg-[#A8430A] text-white flex items-center justify-center font-bold">S</div>
-<div><h3 class="font-bold text-sm text-[#241B16]">Sumit Chaubey</h3><div class="text-[#E9A23B] text-xs tracking-widest mt-1">★★★★★</div></div>
-</div>
-<span class="text-[#D96B13] text-2xl">“</span>
-</div>
-<p class="text-sm text-[#82766C] leading-7 mt-4">
-<span class="lang-hi">पंडित जी से पूजा करवाकर बहुत अच्छा लगा। जय श्री महाकाल।</span>
-<span class="lang-en hidden">It felt wonderful to have the puja performed by Pandit Ji. Jai Shree Mahakal.</span>
-</p>
-</article>
-</div>
-</div>
-<div class="mt-6 flex flex-wrap items-center justify-center gap-3 text-sm text-[#82766C]">
-<span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#D96B13]/15">
-<span class="text-[#E9A23B]">★★★★★</span><strong class="text-[#71340F]">Google Reviews</strong>
-</span>
-<span class="px-4 py-2 rounded-full bg-white border border-[#D96B13]/15">उज्जैन के श्रद्धालुओं के अनुभव</span>
-</div>
-</div>
-<!-- Sliding Tracks Container -->
-<div class="review-legacy relative w-full overflow-hidden py-2 flex flex-col gap-4">
-<!-- Fade overlays on sides -->
-<div class="absolute inset-y-0 left-0 w-20 bg-gradient-to-r from-surface to-transparent z-10 pointer-events-none"></div>
-<div class="absolute inset-y-0 right-0 w-20 bg-gradient-to-l from-surface to-transparent z-10 pointer-events-none"></div>
-<!-- Row 1: Sliding to Right -->
-<div class="w-full overflow-hidden">
-<div class="review-track-right">
-<!-- Review 1 -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-sm">R</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Raghuveer Singh Rajput</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<!-- Google Icon -->
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">जय श्री महाकाल। सौरभ शर्मा जी ने काफी अच्छे से पूजा की...</span>
-<span class="lang-en hidden">Jai Shree Mahakal. Sourabh Sharma Ji performed the puja very well...</span>
-</p>
-</a>
-<!-- Review 2 -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-amber-500 text-white flex items-center justify-center font-bold text-sm">R</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Raghu Mewada</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<!-- Google Icon -->
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">Jai Shree mahakal I really appreciate the service and...</span>
-<span class="lang-en hidden">Jai Shree mahakal I really appreciate the service and...</span>
-</p>
-</a>
-<!-- Review 3 -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-purple-500 text-white flex items-center justify-center font-bold text-sm">A</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Aviator Win</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<!-- Google Icon -->
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">Most experienced pujnjiye gurudev</span>
-<span class="lang-en hidden">Most experienced pujnjiye gurudev</span>
-</p>
-</a>
-<!-- Review 4 -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-teal-500 text-white flex items-center justify-center font-bold text-sm">D</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Devisingh Mewada</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<!-- Google Icon -->
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">जय श्री महाकालपंडित जी</span>
-<span class="lang-en hidden">Jai Shree Mahakal Pandit Ji</span>
-</p>
-</a>
-<!-- Review 5 -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-emerald-500 text-white flex items-center justify-center font-bold text-sm">S</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Sumit chaubey</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<!-- Google Icon -->
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">Bahut achha laga pandit ji aap se pujjan kara ke. Jay shree mahakal pandit ji</span>
-<span class="lang-en hidden">Bahut achha laga pandit ji aap se pujjan kara ke. Jay shree mahakal pandit ji</span>
-</p>
-</a>
-<!-- Duplicate Set for Infinite Scroll -->
-<!-- Review 1 Duplicate -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold text-sm">R</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Raghuveer Singh Rajput</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">जय श्री महाकाल। सौरभ शर्मा जी ने काफी अच्छे से पूजा की...</span>
-<span class="lang-en hidden">Jai Shree Mahakal. Sourabh Sharma Ji performed the puja very well...</span>
-</p>
-</a>
-<!-- Review 2 Duplicate -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-amber-500 text-white flex items-center justify-center font-bold text-sm">R</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Raghu Mewada</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">Jai Shree mahakal I really appreciate the service and...</span>
-<span class="lang-en hidden">Jai Shree mahakal I really appreciate the service and...</span>
-</p>
-</a>
-<!-- Review 3 Duplicate -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-purple-500 text-white flex items-center justify-center font-bold text-sm">A</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Aviator Win</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">जय श्री महाकालपंडित जी</span>
-<span class="lang-en hidden">Jai Shree Mahakal Pandit Ji</span>
-</p>
-</a>
-<!-- Review 5 Duplicate -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-emerald-500 text-white flex items-center justify-center font-bold text-sm">S</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Sumit chaubey</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">Bahut achha laga pandit ji aap se pujjan kara ke. Jay shree mahakal pandit ji</span>
-<span class="lang-en hidden">Bahut achha laga pandit ji aap se pujjan kara ke. Jay shree mahakal pandit ji</span>
-</p>
-</a>
-</div>
-</div>
-<!-- Row 2: Sliding to Left -->
-<div class="w-full overflow-hidden">
-<div class="review-track-left">
-<!-- Review 1 -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-emerald-500 text-white flex items-center justify-center font-bold text-sm">A</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Abhishek Mewada</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">Jai Shree Mahakal pandit ji bahut acha lga puja krwa kr</span>
-<span class="lang-en hidden">Jai Shree Mahakal pandit ji bahut acha lga puja krwa kr</span>
-</p>
-</a>
-<!-- Review 2 -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-red-500 text-white flex items-center justify-center font-bold text-sm">K</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Kishore Kumar</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">जय श्री महाकाल गुरु जी चरण स्पर्श</span>
-<span class="lang-en hidden">Jai Shree Mahakal Guru Ji Charan Sparsh</span>
-</p>
-</a>
-<!-- Review 3 -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-pink-500 text-white flex items-center justify-center font-bold text-sm">J</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Jitendra mewada</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">Jay Shri Mahakal</span>
-<span class="lang-en hidden">Jay Shri Mahakal</span>
-</p>
-</a>
-<!-- Review 4 -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-violet-500 text-white flex items-center justify-center font-bold text-sm">A</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Abhi Vaishnav</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">हमने पूजा कराई थी और हमारे भाई की शादी हो गईगुरु जी की कृपा से</span>
-<span class="lang-en hidden">We got the puja done and my brother got married by Guru Ji's blessings</span>
-</p>
-</a>
-<!-- Review 5 -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-indigo-500 text-white flex items-center justify-center font-bold text-sm">R</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Rohit Sharma</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">Jay shree mahakal guru ji</span>
-<span class="lang-en hidden">Jay shree mahakal guru ji</span>
-</p>
-</a>
-<!-- Duplicate Set for Infinite Scroll -->
-<!-- Review 1 Duplicate -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-emerald-500 text-white flex items-center justify-center font-bold text-sm">A</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Abhishek Mewada</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">Jai Shree Mahakal pandit ji bahut acha lga puja krwa kr</span>
-<span class="lang-en hidden">Jai Shree Mahakal pandit ji bahut acha lga puja krwa kr</span>
-</p>
-</a>
-<!-- Review 2 Duplicate -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-red-500 text-white flex items-center justify-center font-bold text-sm">K</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Kishore Kumar</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">जय श्री महाकाल गुरु जी चरण स्पर्श</span>
-<span class="lang-en hidden">Jai Shree Mahakal Guru Ji Charan Sparsh</span>
-</p>
-</a>
-<!-- Review 3 Duplicate -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-pink-500 text-white flex items-center justify-center font-bold text-sm">J</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Jitendra mewada</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">Jay Shri Mahakal</span>
-<span class="lang-en hidden">Jay Shri Mahakal</span>
-</p>
-</a>
-<!-- Review 4 Duplicate -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-violet-500 text-white flex items-center justify-center font-bold text-sm">A</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Abhi Vaishnav</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">हमने पूजा कराई थी और हमारे भाई की शादी हो गईगुरु जी की कृपा से</span>
-<span class="lang-en hidden">We got the puja done and my brother got married by Guru Ji's blessings</span>
-</p>
-</a>
-<!-- Review 5 Duplicate -->
-<a class="block bg-surface-container-low border border-[#F0C060]/30 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-[#F0C060] transition-all duration-300 w-[300px] md:w-[340px] flex-shrink-0 text-left" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<div class="flex items-center justify-between mb-2.5">
-<div class="flex items-center gap-2.5">
-<div class="w-9 h-9 rounded-full bg-indigo-500 text-white flex items-center justify-center font-bold text-sm">R</div>
-<div>
-<h3 class="text-xs font-bold text-on-surface">Rohit Sharma</h3>
-<div class="flex text-[#F0C060] text-xs">★★★★★</div>
-</div>
-</div>
-<div class="bg-white p-1 rounded-full shadow-sm">
-<svg class="w-4 h-4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
-<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
-<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
-<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
-</svg>
-</div>
-</div>
-<p class="text-xs text-on-surface-variant line-clamp-3 leading-relaxed">
-<span class="lang-hi">Jay shree mahakal guru ji</span>
-<span class="lang-en hidden">Jay shree mahakal guru ji</span>
-</p>
-</a>
-</div>
-</div>
-</div>
-<!-- Add Review Button -->
-<div class="mt-8 text-center relative z-10">
-<a class="inline-flex items-center gap-2 px-6 py-3 bg-[#D87D0D] hover:bg-[#B36203] text-white font-bold text-sm tracking-wide rounded-full shadow-md hover:shadow-lg transition-all duration-200 hover:scale-105 active:scale-98" href="https://g.page/r/CQLc8jV0ei3mEAE/review" rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[18px]">rate_review</span>
-<span class="lang-hi">रिव्यू जोड़ें | Add Review</span>
-<span class="lang-en hidden">Write a Review</span>
-</a>
-</div>
+
+<section id="reviews-section" class="relative overflow-hidden bg-[#FAF7F1] py-20 md:py-28">
+
+  <style>
+    #reviews-section {
+      --review-brown: #71340F;
+      --review-orange: #D87D0D;
+      --review-gold: #E9A23B;
+      --review-muted: #82766C;
+    }
+
+    #reviews-section .review-marquee {
+      display: flex;
+      width: max-content;
+      gap: 18px;
+      animation: reviewScroll 48s linear infinite;
+    }
+
+    #reviews-section .review-marquee.reverse {
+      animation-direction: reverse;
+      animation-duration: 55s;
+    }
+
+    #reviews-section .review-marquee:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes reviewScroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    #reviews-section .review-card {
+      width: 310px;
+      flex-shrink: 0;
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    #reviews-section .review-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 45px rgba(113,52,15,.12);
+    }
+
+    #reviews-section .review-feature {
+      background:
+        radial-gradient(circle at 95% 5%, rgba(233,162,59,.17), transparent 30%),
+        linear-gradient(135deg, #71340F, #48210F);
+    }
+
+    #reviews-section .review-cta {
+      transition: all .3s ease;
+    }
+
+    #reviews-section .review-cta:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(216,125,13,.25);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #reviews-section .review-marquee {
+        animation: none;
+      }
+      #reviews-section .review-card,
+      #reviews-section .review-cta {
+        transition: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      #reviews-section .review-card {
+        width: 275px;
+      }
+      #reviews-section .review-marquee {
+        gap: 12px;
+      }
+    }
+  </style>
+
+  <!-- Decorative background -->
+  <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-[#E9A23B]/10 blur-3xl pointer-events-none"></div>
+  <div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-[#D87D0D]/10 blur-3xl pointer-events-none"></div>
+
+  <!-- Section Heading -->
+  <div class="relative z-10 max-w-7xl mx-auto px-5 md:px-10 text-center mb-14">
+
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-[#E9A23B]/30 shadow-sm mb-5">
+      <span class="text-[#D87D0D]">✦</span>
+      <span class="text-[11px] font-bold tracking-[.18em] uppercase text-[#71340F]">
+        Trusted by Devotees
+      </span>
+      <span class="text-[#D87D0D]">✦</span>
+    </div>
+
+    <div class="text-[#D87D0D] text-3xl mb-3">✺</div>
+
+    <h2 class="text-3xl md:text-5xl font-bold text-[#392519] tracking-tight">
+      <span class="lang-hi">यजमानों के अनुभव</span>
+      <span class="lang-en hidden">Devotee Experiences</span>
+    </h2>
+
+    <p class="mt-4 max-w-2xl mx-auto text-sm md:text-base leading-7 text-[#82766C]">
+      <span class="lang-hi">
+        श्रद्धा, विश्वास और संतुष्टि — पूजा में शामिल यजमानों के अनुभव।
+      </span>
+      <span class="lang-en hidden">
+        Faith, trust and devotion — hear from devotees who experienced our rituals.
+      </span>
+    </p>
+  </div>
+
+  <!-- Featured Reviews -->
+  <div class="relative z-10 max-w-6xl mx-auto px-5 md:px-10">
+
+    <div class="grid grid-cols-1 lg:grid-cols-5 gap-5">
+
+      <!-- Main Testimonial -->
+      <article class="review-feature lg:col-span-3 relative overflow-hidden rounded-[28px] p-7 md:p-10 text-white shadow-xl">
+
+        <div class="absolute -right-12 -top-12 w-56 h-56 rounded-full border border-[#E9A23B]/20"></div>
+        <div class="absolute -right-5 -top-5 w-40 h-40 rounded-full border border-[#E9A23B]/20"></div>
+
+        <div class="relative z-10">
+
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full bg-[#E9A23B] text-[#71340F] flex items-center justify-center font-bold text-lg">
+                R
+              </div>
+              <div>
+                <h3 class="font-bold text-sm md:text-base">Raghuveer Singh Rajput</h3>
+                <p class="text-xs text-white/60 mt-1">Google Review</p>
+              </div>
+            </div>
+            <span class="text-5xl text-[#E9A23B] font-serif">“</span>
+          </div>
+
+          <div class="flex gap-1 text-[#F5BD55] text-xl mt-8" aria-label="5 out of 5 stars">
+            ★★★★★
+          </div>
+
+          <blockquote class="mt-5 text-lg md:text-2xl leading-relaxed font-medium max-w-xl">
+            <span class="lang-hi">
+              जय श्री महाकाल। सौरभ शर्मा जी ने पूजा को बहुत अच्छे से संपन्न किया और हर बात को सरलता से समझाया।
+            </span>
+            <span class="lang-en hidden">
+              Jai Shree Mahakal. Sourabh Sharma Ji performed the puja beautifully and explained every part clearly.
+            </span>
+          </blockquote>
+
+          <div class="mt-8 pt-6 border-t border-white/15 flex items-center justify-between gap-3">
+            <span class="text-xs text-white/60">Verified review link</span>
+            <a href="https://g.page/r/CQLc8jV0ei3mEAE/review"
+               target="_blank" rel="noopener noreferrer"
+               class="text-sm font-bold text-[#F5C876] hover:text-white transition-colors">
+              <span class="lang-hi">पूरा रिव्यू देखें ↗</span>
+              <span class="lang-en hidden">Read full review ↗</span>
+            </a>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- Side Testimonials -->
+      <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5">
+
+        <article class="rounded-[24px] bg-white p-6 border border-[#E9A23B]/25 shadow-sm">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full bg-[#D87D0D] text-white flex items-center justify-center font-bold">A</div>
+            <div>
+              <h3 class="font-bold text-sm text-[#392519]">Abhishek Mewada</h3>
+              <div class="text-[#E9A23B] text-sm tracking-widest mt-1">★★★★★</div>
+            </div>
+          </div>
+          <p class="text-sm text-[#82766C] leading-7 mt-5">
+            <span class="lang-hi">जय श्री महाकाल। पंडित जी से पूजा करवाकर बहुत अच्छा लगा।</span>
+            <span class="lang-en hidden">Jai Shree Mahakal. It felt wonderful to have the puja performed by Pandit Ji.</span>
+          </p>
+        </article>
+
+        <article class="rounded-[24px] bg-white p-6 border border-[#E9A23B]/25 shadow-sm">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full bg-[#71340F] text-white flex items-center justify-center font-bold">S</div>
+            <div>
+              <h3 class="font-bold text-sm text-[#392519]">Sumit Chaubey</h3>
+              <div class="text-[#E9A23B] text-sm tracking-widest mt-1">★★★★★</div>
+            </div>
+          </div>
+          <p class="text-sm text-[#82766C] leading-7 mt-5">
+            <span class="lang-hi">पंडित जी से पूजा करवाकर बहुत अच्छा लगा। जय श्री महाकाल।</span>
+            <span class="lang-en hidden">It felt wonderful to have the puja performed by Pandit Ji. Jai Shree Mahakal.</span>
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Review Highlights -->
+  <div class="relative z-10 max-w-6xl mx-auto px-5 md:px-10 mt-8">
+    <div class="flex flex-wrap justify-center gap-3">
+
+      <div class="inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 border border-[#E9A23B]/25 shadow-sm">
+        <span class="text-[#E9A23B]">★★★★★</span>
+        <span class="text-xs font-bold text-[#71340F]">Google Reviews</span>
+      </div>
+
+      <div class="inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 border border-[#E9A23B]/25 shadow-sm">
+        <span class="text-[#D87D0D]">✦</span>
+        <span class="text-xs font-medium text-[#71340F]">Devotee Experiences</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Moving Reviews -->
+  <div class="relative mt-16 space-y-5 overflow-hidden">
+
+    <div class="absolute inset-y-0 left-0 w-12 md:w-28 bg-gradient-to-r from-[#FAF7F1] to-transparent z-10 pointer-events-none"></div>
+    <div class="absolute inset-y-0 right-0 w-12 md:w-28 bg-gradient-to-l from-[#FAF7F1] to-transparent z-10 pointer-events-none"></div>
+
+    <!-- Track One -->
+    <div class="overflow-hidden">
+      <div class="review-marquee">
+
+        <!-- First group -->
+        <div class="flex gap-[18px]">
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <div class="flex justify-between items-center">
+              <div>
+                <h3 class="font-bold text-sm text-[#392519]">Raghu Mewada</h3>
+                <p class="text-[#E9A23B] text-sm mt-1">★★★★★</p>
+              </div>
+              <span class="text-[#4285F4] font-bold text-xl">G</span>
+            </div>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">
+              Jai Shree Mahakal I really appreciate the service and...
+            </p>
+          </article>
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <div class="flex justify-between items-center">
+              <div>
+                <h3 class="font-bold text-sm text-[#392519]">Aviator Win</h3>
+                <p class="text-[#E9A23B] text-sm mt-1">★★★★★</p>
+              </div>
+              <span class="text-[#4285F4] font-bold text-xl">G</span>
+            </div>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">
+              Most experienced pujnjiye gurudev
+            </p>
+          </article>
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <div class="flex justify-between items-center">
+              <div>
+                <h3 class="font-bold text-sm text-[#392519]">Devisingh Mewada</h3>
+                <p class="text-[#E9A23B] text-sm mt-1">★★★★★</p>
+              </div>
+              <span class="text-[#4285F4] font-bold text-xl">G</span>
+            </div>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">
+              जय श्री महाकाल पंडित जी
+            </p>
+          </article>
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <div class="flex justify-between items-center">
+              <div>
+                <h3 class="font-bold text-sm text-[#392519]">Sumit Chaubey</h3>
+                <p class="text-[#E9A23B] text-sm mt-1">★★★★★</p>
+              </div>
+              <span class="text-[#4285F4] font-bold text-xl">G</span>
+            </div>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">
+              Bahut achha laga pandit ji aap se pujjan kara ke. Jay shree mahakal pandit ji
+            </p>
+          </article>
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <div class="flex justify-between items-center">
+              <div>
+                <h3 class="font-bold text-sm text-[#392519]">Rohit Sharma</h3>
+                <p class="text-[#E9A23B] text-sm mt-1">★★★★★</p>
+              </div>
+              <span class="text-[#4285F4] font-bold text-xl">G</span>
+            </div>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">
+              Jay shree mahakal guru ji
+            </p>
+          </article>
+
+        </div>
+
+        <!-- Duplicate group for seamless scrolling -->
+        <div class="flex gap-[18px]" aria-hidden="true">
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Raghu Mewada</h3>
+            <p class="text-[#E9A23B] text-sm mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">Jai Shree Mahakal I really appreciate the service and...</p>
+          </article>
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Aviator Win</h3>
+            <p class="text-[#E9A23B] text-sm mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">Most experienced pujnjiye gurudev</p>
+          </article>
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Devisingh Mewada</h3>
+            <p class="text-[#E9A23B] text-sm mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">जय श्री महाकाल पंडित जी</p>
+          </article>
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Sumit Chaubey</h3>
+            <p class="text-[#E9A23B] text-sm mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">Bahut achha laga pandit ji aap se pujjan kara ke.</p>
+          </article>
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Rohit Sharma</h3>
+            <p class="text-[#E9A23B] text-sm mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">Jay shree mahakal guru ji</p>
+          </article>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Track Two -->
+    <div class="overflow-hidden">
+      <div class="review-marquee reverse">
+
+        <div class="flex gap-[18px]">
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Abhishek Mewada</h3>
+            <p class="text-[#E9A23B] mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">Jai Shree Mahakal pandit ji bahut acha lga puja krwa kr</p>
+          </article>
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Kishore Kumar</h3>
+            <p class="text-[#E9A23B] mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">जय श्री महाकाल गुरु जी चरण स्पर्श</p>
+          </article>
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Jitendra Mewada</h3>
+            <p class="text-[#E9A23B] mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">Jay Shri Mahakal</p>
+          </article>
+
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Abhi Vaishnav</h3>
+            <p class="text-[#E9A23B] mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">हमने पूजा कराई थी और हमारे भाई की शादी हो गई गुरु जी की कृपा से</p>
+          </article>
+
+        </div>
+
+        <div class="flex gap-[18px]" aria-hidden="true">
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Abhishek Mewada</h3>
+            <p class="text-[#E9A23B] mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">Jai Shree Mahakal pandit ji bahut acha lga puja krwa kr</p>
+          </article>
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Kishore Kumar</h3>
+            <p class="text-[#E9A23B] mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">जय श्री महाकाल गुरु जी चरण स्पर्श</p>
+          </article>
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Jitendra Mewada</h3>
+            <p class="text-[#E9A23B] mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">Jay Shri Mahakal</p>
+          </article>
+          <article class="review-card rounded-2xl bg-white border border-[#E9A23B]/25 p-5 shadow-sm">
+            <h3 class="font-bold text-sm text-[#392519]">Abhi Vaishnav</h3>
+            <p class="text-[#E9A23B] mt-1">★★★★★</p>
+            <p class="text-sm text-[#82766C] leading-7 mt-4">हमने पूजा कराई थी और हमारे भाई की शादी हो गई गुरु जी की कृपा से</p>
+          </article>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CTA -->
+  <div class="relative z-10 text-center mt-16 px-5">
+
+    <p class="text-sm text-[#82766C] mb-5">
+      <span class="lang-hi">आपका अनुभव भी हमारे साथ साझा करें</span>
+      <span class="lang-en hidden">Share your experience with us</span>
+    </p>
+
+    <a href="https://g.page/r/CQLc8jV0ei3mEAE/review"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="review-cta inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-[#D87D0D] hover:bg-[#B36203] text-white font-bold text-sm shadow-lg">
+
+      <span class="text-lg">✍</span>
+      <span class="lang-hi">अपना रिव्यू लिखें</span>
+      <span class="lang-en hidden">Write a Google Review</span>
+      <span>↗</span>
+    </a>
+
+  </div>
+
 </section>
+
 <!-- Review scrolling styling -->
 <style>
 @keyframes review-scroll-left {
