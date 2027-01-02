@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Dedicated AI Search & Retrieval Crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Content-Signal declaration
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+# Discovery Endpoints
+Sitemap: https://mangaldoshpuja.co.in/sitemap.xml

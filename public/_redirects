@@ -1,0 +1,22 @@
+# Legacy HTML URLs
+/mangal-dosh-puja.html /mangal-dosh-puja 301
+/kaal-sarp-dosh-puja.html /kaal-sarp-dosh-puja 301
+/navgrah-shanti-puja.html /navgrah-shanti-puja 301
+/mahamrityunjay-jaap.html /mahamrityunjay-jaap 301
+/angarak-dosh-puja.html /angarak-dosh-puja 301
+/guru-chandal-dosh-puja.html /guru-chandal-dosh-puja 301
+/rudrabhishek.html /rudrabhishek 301
+/vastu-shanti-puja.html /vastu-shanti-puja 301
+/pitri-dosh-puja.html /pitri-dosh-puja 301
+/grahan-dosh-puja.html /grahan-dosh-puja 301
+/kundali-vishleshan.html /kundali-vishleshan 301
+/baglamukhi-hawan.html /baglamukhi-hawan 301
+/pujas.html /pujas 301
+/gallery.html /gallery 301
+/importance-of-ujjain.html /importance-of-ujjain 301
+/privacy-policy.html /privacy-policy 301
+/terms.html /terms 301
+/disclaimer.html /disclaimer 301
+
+# React Router fallback
+/* /index.html 200
