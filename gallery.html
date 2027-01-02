@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>पूजा गैलरी | पंडित सौरभ जी उज्जैन</title>
+  <meta name="description" content="पंडित सौरभ जी द्वारा उज्जैन में संपन्न वैदिक पूजा और अनुष्ठानों की फोटो गैलरी देखें।">
+  <link rel="canonical" href="https://mangaldoshpuja.co.in/gallery.html">
+  <link rel="stylesheet" href="premium-redesign.css">
+  <style>
+    :root { --gallery-gold: #f0c060; --gallery-maroon: #800000; }
+    body { margin: 0; background: #fffaf1; color: #2d1600; }
+    .gallery-nav { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); border-bottom: 1px solid #eadfcf; }
+    .gallery-nav-inner { max-width: 1180px; margin: auto; min-height: 76px; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .gallery-brand { display: flex; align-items: center; gap: 12px; color: var(--gallery-maroon); text-decoration: none; font-weight: 700; }
+    .gallery-brand-mark { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: linear-gradient(135deg,#d87d0d,#a3371b); color: #fff; font-size: 24px; }
+    .gallery-links { display: flex; align-items: center; gap: 24px; }
+    .gallery-links a { color: #66594d; text-decoration: none; font-size: 14px; font-weight: 600; }
+    .gallery-links a:hover, .gallery-links a[aria-current="page"] { color: var(--gallery-maroon); }
+    .gallery-menu-button { display: none; border: 0; background: transparent; color: var(--gallery-maroon); font-size: 28px; cursor: pointer; }
+    .gallery-mobile-menu { display: none; padding: 12px 20px 20px; border-top: 1px solid #eadfcf; }
+    .gallery-mobile-menu.is-open { display: grid; gap: 14px; }
+    .gallery-mobile-menu a { color: #66594d; text-decoration: none; font-weight: 600; }
+    .gallery-hero { padding: 72px 20px 54px; text-align: center; background: linear-gradient(135deg,#800000,#a3371b); color: #fff; }
+    .gallery-hero h1 { margin: 0; font-size: clamp(32px,5vw,56px); }
+    .gallery-hero p { max-width: 680px; margin: 16px auto 0; color: rgba(255,255,255,.88); line-height: 1.7; }
+    .gallery-section { max-width: 1180px; margin: auto; padding: 64px 20px 80px; }
+    .gallery-heading { text-align: center; margin-bottom: 36px; }
+    .gallery-heading h2 { margin: 0; color: var(--gallery-maroon); font-size: clamp(28px,4vw,42px); }
+    .gallery-heading p { margin: 10px 0 0; color: #776b60; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
+    .gallery-card { display: block; margin: 0; overflow: hidden; border: 2px solid var(--gallery-gold); border-radius: 16px; background: #fff; box-shadow: 0 10px 28px rgba(128,0,0,.08); }
+    .gallery-card img { display: block; width: 100%; height: 260px; object-fit: cover; transition: transform .35s ease; }
+    .gallery-card:hover img { transform: scale(1.04); }
+    .gallery-footer { padding: 28px 20px; text-align: center; background: #2d1600; color: #f7e8c8; }
+    @media (max-width: 760px) {
+      .gallery-links { display: none; }
+      .gallery-menu-button { display: block; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .gallery-card img { height: 280px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="gallery-nav" aria-label="मुख्य नेविगेशन">
+    <div class="gallery-nav-inner">
+      <a class="gallery-brand" href="index.html">
+        <span class="gallery-brand-mark">ॐ</span>
+        <span>पंडित सौरभ जी</span>
+      </a>
+      <div class="gallery-links">
+        <a href="index.html">होम</a>
+        <a href="pujas.html">पूजा सेवाएं</a>
+        <a href="gallery.html" aria-current="page">गैलरी</a>
+        <a href="index.html#contact">संपर्क करें</a>
+      </div>
+      <button class="gallery-menu-button" type="button" aria-label="मेन्यू खोलें" aria-expanded="false" onclick="toggleGalleryMenu()">☰</button>
+    </div>
+    <div class="gallery-mobile-menu" id="gallery-mobile-menu">
+      <a href="index.html">होम</a>
+      <a href="pujas.html">पूजा सेवाएं</a>
+      <a href="gallery.html" aria-current="page">गैलरी</a>
+      <a href="index.html#contact">संपर्क करें</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="gallery-hero">
+      <h1>पूजा गैलरी</h1>
+      <p>उज्जैन में संपन्न वैदिक पूजा, मंत्र जाप और पवित्र अनुष्ठानों की झलकियां।</p>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="gallery-heading">
+        <h2>पवित्र अनुष्ठानों की झलकियां</h2>
+        <p>Glimpses of Sacred Pujas in Ujjain</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card"><img src="gallery-1.webp" alt="उज्जैन वैदिक पूजा फोटो 1" loading="lazy"></figure>
+        <figure class="gallery-card"><img src="gallery-2.webp" alt="उज्जैन वैदिक पूजा फोटो 2" loading="lazy"></figure>
+        <figure class="gallery-card"><img src="gallery-3.webp" alt="उज्जैन वैदिक पूजा फोटो 3" loading="lazy"></figure>
+        <figure class="gallery-card"><img src="gallery-4.webp" alt="उज्जैन वैदिक पूजा फोटो 4" loading="lazy"></figure>
+        <figure class="gallery-card"><img src="gallery-5.webp" alt="उज्जैन वैदिक पूजा फोटो 5" loading="lazy"></figure>
+        <figure class="gallery-card"><img src="gallery-6.webp" alt="उज्जैन वैदिक पूजा फोटो 6" loading="lazy"></figure>
+        <figure class="gallery-card"><img src="gallery-7.webp" alt="उज्जैन वैदिक पूजा फोटो 7" loading="lazy"></figure>
+        <figure class="gallery-card"><img src="gallery-8.webp" alt="उज्जैन वैदिक पूजा फोटो 8" loading="lazy"></figure>
+        <figure class="gallery-card"><img src="gallery-9.webp" alt="उज्जैन वैदिक पूजा फोटो 9" loading="lazy"></figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="gallery-footer">© 2026 पंडित सौरभ जी · उज्जैन</footer>
+  <script>
+    function toggleGalleryMenu() {
+      const menu = document.getElementById('gallery-mobile-menu');
+      const button = document.querySelector('.gallery-menu-button');
+      const isOpen = menu.classList.toggle('is-open');
+      button.setAttribute('aria-expanded', String(isOpen));
+    }
+  </script>
+</body>
+</html>

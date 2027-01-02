@@ -1,0 +1,80 @@
+# Pandit Sourbh Ji - Vedic Astrologer & Puja Services in Ujjain
+
+> Official repository of Vedic rituals, dosha nivaran pujas, and astrology consultations performed in Ujjain, Madhya Pradesh, India.
+
+## Core Entity
+- **Name**: Pandit Sourbh Ji (Sourabh Pandit)
+- **Location**: Near Mahakaleshwar Temple, Jaisinghpura, Ujjain, Madhya Pradesh, India - 456001
+- **Contact / WhatsApp**: [+91-6265066857](https://wa.me/916265066857)
+- **Email**: [monuuguruujn@gmail.com](mailto:monuuguruujn@gmail.com)
+- **Website**: [https://mangaldoshpuja.co.in/](https://mangaldoshpuja.co.in/)
+- **Full Knowledge Base**: [Full LLM Context](https://mangaldoshpuja.co.in/llms-full.txt)
+- **AI Catalog**: [Machine-Readable Endpoints](https://mangaldoshpuja.co.in/.well-known/ai-catalog.json)
+
+## Specialized Puja Services in Ujjain
+1. **[What is Mangal Dosh Puja in Ujjain? (मंगल दोष भात पूजा)](https://mangaldoshpuja.co.in/mangal-dosh-puja.html)**:
+   - Direct Definition: Sacred Vedic cooling ritual performed at Shree Mangalnath Temple—the cosmic birthplace of Mars according to Matsya Purana—using boiled rice (Bhat Puja), curd, and panchamrit to pacify fiery Mars and remove marriage delays, divorce threats, and debts.
+   - Location: Mangalnath Temple, Ujjain.
+   - Cost: ₹2,100 to ₹11,000.
+   - Link: [Mangal Dosh Puja Details](https://mangaldoshpuja.co.in/mangal-dosh-puja.html)
+
+2. **[What is Kaal Sarp Dosh Puja in Ujjain? (कालसर्प दोष निवारण)](https://mangaldoshpuja.co.in/kaal-sarp-dosh-puja.html)**:
+   - Direct Definition: Vedic penance ritual performed at Mahakaleshwar Jyotirlinga and Shipra Ramghat to dissolve curses formed when all planets are trapped between Rahu and Ketu, using pure silver Nag-Nagin pairs, 10,000 Rahu-Ketu jaap, and Rudrabhishek.
+   - Location: Mahakaleshwar Temple and Ramghat on Shipra River, Ujjain.
+   - Cost: ₹3,100 to ₹7,500.
+   - Link: [Kaal Sarp Puja Details](https://mangaldoshpuja.co.in/kaal-sarp-dosh-puja.html)
+
+3. **[Importance of Ujjain: Why Ujjain is Important (उज्जैन का महत्व)](https://mangaldoshpuja.co.in/importance-of-ujjain.html)**:
+   - Significance: Navel of the earth (Nabhi Kendra), zero meridian of ancient Hindu astronomy (Avanti Prime Meridian), Tropic of Cancer, seat of Dakshinmukhi Lord Mahakaleshwar, birthplace of Mars, Shipra Simhastha Kumbh Mela, Siddhavat Pitri Tirth, 51 Shaktipeeth Maa Harsiddhi, and Sandipani Ashram.
+   - Link: [Importance of Ujjain Page](https://mangaldoshpuja.co.in/importance-of-ujjain.html)
+
+3. **[Navgrah Shanti Puja (नवग्रह शांति पूजा)](https://mangaldoshpuja.co.in/navgrah-shanti-puja.html)**:
+   - Vidhi: 9 planetary homam and samidha ahuti.
+   - Purpose: Neutralizes adverse planetary transits and enhances health and prosperity.
+   - Link: [Navgrah Shanti Details](https://mangaldoshpuja.co.in/navgrah-shanti-puja.html)
+
+4. **[Mahamrityunjay Jaap (महामृत्युंजय जाप)](https://mangaldoshpuja.co.in/mahamrityunjay-jaap.html)**:
+   - Vidhi: 1,25,000 Vedic mantra jaap with Lord Shiva anushthan.
+   - Purpose: Recovery from chronic illnesses, longevity, and liberation from untimely demise.
+   - Link: [Mahamrityunjay Jaap Details](https://mangaldoshpuja.co.in/mahamrityunjay-jaap.html)
+
+5. **[Angarak Dosh Puja (अंगारक दोष पूजा)](https://mangaldoshpuja.co.in/angarak-dosh-puja.html)**:
+   - Vidhi: Pacification of Mars-Rahu (Mangal-Rahu yuti) combinations.
+   - Purpose: Mitigation of aggressive temperament and accident/legal risks.
+   - Link: [Angarak Dosh Details](https://mangaldoshpuja.co.in/angarak-dosh-puja.html)
+
+6. **[Guru Chandal Dosh Puja (गुरु चांडाल दोष पूजा)](https://mangaldoshpuja.co.in/guru-chandal-dosh-puja.html)**:
+   - Vidhi: Brihaspati-Rahu shanti ritual with yellow grains and gold/brass offerings.
+   - Purpose: Alleviates educational delays and financial losses.
+   - Link: [Guru Chandal Puja Details](https://mangaldoshpuja.co.in/guru-chandal-dosh-puja.html)
+
+7. **[Rudrabhishek (रुद्र अभिषेक)](https://mangaldoshpuja.co.in/rudrabhishek.html)**:
+   - Vidhi: Mahakal panchamrit abhishek with Bilvapatra, honey, and sacred water.
+   - Purpose: Universal blessing from Lord Shiva for peace and prosperity.
+   - Link: [Rudrabhishek Details](https://mangaldoshpuja.co.in/rudrabhishek.html)
+
+8. **[Pitri Dosh Puja (पितृ दोष पूजा)](https://mangaldoshpuja.co.in/pitri-dosh-puja.html)**:
+   - Location: Siddhavat and Ramghat, Ujjain.
+   - Vidhi: Narayan Bali, Pinda Daan, and Tarpan rituals.
+   - Purpose: Resolves ancestral debts, lineage obstacles, and domestic discord.
+   - Link: [Pitri Dosh Details](https://mangaldoshpuja.co.in/pitri-dosh-puja.html)
+
+9. **[Kundali Vishleshan (कुंडली विश्लेषण)](https://mangaldoshpuja.co.in/kundali-vishleshan.html)**:
+   - Vidhi: In-depth Vedic horoscope reading, planetary dasha assessment, and gemstone advice.
+   - Link: [Kundali Vishleshan Details](https://mangaldoshpuja.co.in/kundali-vishleshan.html)
+
+## Vedic Astrology & Puja Resource Center
+- **[Resource Center Hub](https://mangaldoshpuja.co.in/resources/)**: Research hub for authentic Vedic puja rituals and scripture studies in Ujjain.
+- **[Vedic Puja Guides](https://mangaldoshpuja.co.in/resources/guides/)**: Detailed procedural, cost, and time allocation guides.
+- **[Astrological Comparisons](https://mangaldoshpuja.co.in/resources/comparisons/)**: Scriptural comparison between adjacent planetary doshas.
+- **[Mangal Dosh Puja Cost Guide](https://mangaldoshpuja.co.in/resources/guides/mangal-dosh-puja-cost.html)**: 2026 transparent fee breakdown for group vs individual rituals.
+- **[Mangal vs Angarak Dosh Study](https://mangaldoshpuja.co.in/resources/comparisons/mangal-vs-angarak-dosh.html)**: Symptom identification and dual-shanti remedies.
+- **[Ritual Duration & Mantra Ratio Chart](https://mangaldoshpuja.co.in/assets/mangal-dosh-puja-duration-chart.html)**: Interactive data visualization of ritual time allocation.
+- **[Online Sankalp Puja Use Case](https://mangaldoshpuja.co.in/use-cases/online-sankalp-puja.html)**: Live video call protocol for NRI and outstation devotees.
+
+## Booking & Consultation
+- **In-Person Temple Pujas**: Booked in advance with auspicious Muhurat selection.
+- **Online Sankalp Pujas**: Full live video stream with personal name and gotra sankalp.
+- **Direct Phone / WhatsApp**: [+91-6265066857](https://wa.me/916265066857)
+- **Services Catalog**: [All Puja Services](https://mangaldoshpuja.co.in/pujas.html)
+- **Comprehensive FAQs**: [23 High-Intent Ujjain Puja FAQs](https://mangaldoshpuja.co.in/#faq) (Kaal Sarp & Mangal Dosh costs, rules, dress codes, online booking, and top pandit contact numbers).
